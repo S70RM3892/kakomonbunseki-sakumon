@@ -19,8 +19,70 @@ let state = load();
 let view = { name: 'home' };
 const app = document.getElementById('app');
 
+// ---- 出題キャラクター(定義と台詞は characters.js) ----
+const CHARS = typeof CHARACTERS !== 'undefined' ? CHARACTERS : {};
+const talk = { streak: 0, ngStreak: 0, miss: {}, recent: {} }; // 連続正誤・このセッションの失敗回数・直近に使った台詞
+const charaOn = () => state.settings.chara !== false && !!CHARS.poly;
+(function charaColors() {
+  const cs = Object.values(CHARS); if (!cs.length) return;
+  const st = document.createElement('style');
+  st.textContent = cs.map(c => `.ch-${c.id}{--cc:${c.color.light}}`).join('')
+    + `@media (prefers-color-scheme: dark){${cs.map(c => `.ch-${c.id}{--cc:${c.color.dark}}`).join('')}}`;
+  document.head.appendChild(st);
+})();
+function resetTalk() { talk.streak = 0; talk.ngStreak = 0; talk.miss = {}; }
+function line(cid, cat, n) { // 同じ台詞が続かないよう、直近に使ったものを避けて選ぶ
+  const arr = CHARS[cid] && CHARS[cid].lines[cat]; if (!arr || !arr.length) return '';
+  const key = cid + ':' + cat, rec = talk.recent[key] || (talk.recent[key] = []);
+  let cand = arr.map((_, i) => i).filter(i => !rec.includes(i)); if (!cand.length) cand = arr.map((_, i) => i);
+  const k = cand[Math.floor(Math.random() * cand.length)];
+  rec.push(k); while (rec.length > Math.min(3, arr.length - 1)) rec.shift();
+  return arr[k].replace('{n}', n);
+}
+function reactTo(it, g, label) { // grade() より前に呼ぶ(前回までの記録を見るため)。g: 0/1/2
+  const prev = state.prog[it.id];
+  if (g === 2) { talk.streak++; talk.ngStreak = 0; } else if (g === 0) { talk.ngStreak++; talk.streak = 0; } else { talk.streak = 0; talk.ngStreak = 0; }
+  if (g === 0) talk.miss[it.id] = (talk.miss[it.id] || 0) + 1;
+  const relapse = g === 0 && (talk.miss[it.id] >= 2 || (prev && (prev.box >= 1 || prev.seen >= 2)));
+  const s = talk.streak;
+  const cat = relapse ? 'relapse'
+    : g === 0 && talk.ngStreak >= 3 ? 'ngStreak'
+    : g === 2 && (s === 3 || s === 5 || (s >= 10 && s % 5 === 0)) ? 'streak'
+    : g < 2 && it.hot ? 'hotMiss'
+    : g > 0 && it.src === '未出' && Math.random() < .5 ? 'unseen'
+    : g === 2 && it.hot && Math.random() < .5 ? 'hotOk'
+    : ['ng', 'mid', 'ok'][g];
+  return { cid: it.deck, g, label, front: it.front, text: line(it.deck, cat, s), fresh: true };
+}
+function charaIcon(cid, size) {
+  const c = CHARS[cid]; if (!c) return '';
+  return `<span class="ch-icon ch-${cid}" style="width:${size}px;height:${size}px" aria-hidden="true">${c.svg}</span>`;
+}
+function charaSay(cid, text, r) { // r: 解答後の反応(正誤ラベル付き)。なければ出題の一言
+  const c = CHARS[cid]; if (!c || !text) return '';
+  const pop = r && r.fresh ? ' pop' : '';
+  if (r) r.fresh = false;
+  return `<div class="chara ch-${cid}">${charaIcon(cid, 56)}<div class="bubble${pop}"><span class="ch-name">${esc(c.name)}</span>`
+    + (r ? `<span class="ch-label k-${['ng', 'mid', 'ok'][r.g]}">${['×', '△', '○'][r.g]} ${esc(r.label)}</span>` : '')
+    + `<span class="ch-text" lang="en">${esc(text)}</span></div></div>`;
+}
+function charaPrev(r) { // 学習画面: 前のカードへのコメントを次のカードの上に出す
+  if (!r || !r.text) return '';
+  const c = CHARS[r.cid], pop = r.fresh ? ' pop' : ''; r.fresh = false;
+  return `<div class="react ch-${r.cid}${pop}">${charaIcon(r.cid, 32)}<div><span class="ch-name">${esc(c.name)}<span class="muted">(前の「${esc(r.front)}」へ)</span></span>`
+    + `<span class="ch-label k-${['ng', 'mid', 'ok'][r.g]}">${['×', '△', '○'][r.g]} ${esc(r.label)}</span><span class="ch-text" lang="en">${esc(r.text)}</span></div></div>`;
+}
+function askLine(it, key) { // 出題の一言。再描画しても変わらないよう view に保持する
+  if (view.askKey !== key) { view.askKey = key; view.askText = line(it.deck, 'ask'); }
+  return view.askText;
+}
+function announce(label, text) { // 読み上げ用。#app は描画のたびに作り直すので、常設の role="status" に入れる
+  const el = document.getElementById('chara-live'); if (!el || !charaOn()) return;
+  el.innerHTML = (label ? `<span lang="ja">${esc(label)}</span> ` : '') + `<span lang="en">${esc(text)}</span>`;
+}
+
 function load() {
-  const base = { prog: {}, settings: { newPerDay: 20, scope: 'all' }, newLog: {}, tests: [] };
+  const base = { prog: {}, settings: { newPerDay: 20, scope: 'all', chara: true }, newLog: {}, tests: [] };
   try {
     const s = JSON.parse(localStorage.getItem(KEY) || 'null');
     return s ? { ...base, ...s, settings: { ...base.settings, ...(s.settings || {}) } } : base;
@@ -90,7 +152,12 @@ function home() {
       const p = pool(d.id); if (!p.length) return '';
       const k = p.filter(it => status(it) === 'known').length, l = p.filter(it => status(it) === 'learn').length;
       const du = p.filter(isDue).length;
-      return `<section class="deck"><h3>${d.name} <span class="small muted">${p.length} 項目</span></h3>
+      const c = charaOn() && CHARS[d.id];
+      const head = c
+        ? `<div class="deck-head">${charaIcon(d.id, 48)}<div><h3>${d.name} <span class="small muted">${p.length} 項目</span></h3>
+          <p class="small ch-who ch-${d.id}">出題: <b>${esc(c.name)}</b> <span class="muted">${esc(c.role)}</span></p></div></div>`
+        : `<h3>${d.name} <span class="small muted">${p.length} 項目</span></h3>`;
+      return `<section class="deck">${head}
         <p class="small muted">${d.desc}</p>
         <div class="bar" title="定着 ${k} / 学習中 ${l}"><i class="b-known" style="width:${k / p.length * 100}%"></i><i class="b-learn" style="width:${l / p.length * 100}%"></i></div>
         <div class="row"><button class="btn primary" data-study="${d.id}">学習${du ? `(復習 ${du})` : ''}</button>
@@ -108,10 +175,11 @@ function buildQueue(deck) {
   return due.concat(fresh).map(it => it.id);
 }
 function study() {
-  if (!view.queue) { view.queue = buildQueue(view.deck); view.total = view.queue.length; view.done = 0; view.open = false; }
+  if (!view.queue) { view.queue = buildQueue(view.deck); view.total = view.queue.length; view.done = 0; view.open = false; view.react = null; resetTalk(); }
+  const on = charaOn();
   if (!view.queue.length) {
     const more = pool(view.deck).some(it => !state.prog[it.id]);
-    app.innerHTML = `<h1>${view.total ? 'ここまで' : '今日やる分はない'}</h1>
+    app.innerHTML = `${on ? charaPrev(view.react) : ''}<h1>${view.total ? 'ここまで' : '今日やる分はない'}</h1>
       <p>${view.total ? `${view.done} 枚を終えた。` : ''}${more ? '新規は 1 日の上限に達している。増やしたければ設定で変えられるが、復習が積み上がるので勧めない。' : ''}</p>
       <div class="row"><button class="btn primary" data-go="home">ホームへ</button><button class="btn" data-quiz="${view.deck}">テストする</button></div>`;
     return;
@@ -120,6 +188,7 @@ function study() {
   app.innerHTML = `
     <div class="row small muted" style="justify-content:space-between"><span>${DECKS.find(d => d.id === it.deck).name}</span><span>残り ${view.queue.length}</span></div>
     <div class="progress"><i style="width:${view.done / Math.max(view.total, view.done + view.queue.length) * 100}%"></i></div>
+    ${on ? charaPrev(view.react) + charaSay(it.deck, askLine(it, 's:' + it.id)) : ''}
     <div class="card"><div>${tags(it)}</div>
       <div class="front ${it.deck === 'ja' ? 'ja' : ''}">${esc(it.front)}</div>
       ${it.deck === 'infer' && it.ex ? `<p class="ex" style="text-align:center">${esc(it.ex)}</p>` : ''}
@@ -154,14 +223,17 @@ function startQuiz() {
     const others = shuffle(items.filter(o => o.deck === it.deck && o.back !== it.back && o.id !== it.id)).slice(0, 3);
     return { id: it.id, choices: shuffle([it, ...others].map(o => o.back)) };
   });
+  resetTalk();
   go('quiz', { deck, qs, i: 0, right: 0, wrong: [], picked: null });
 }
 function quiz() {
   const q = view.qs[view.i], it = byId.get(q.id);
   const answered = view.picked !== null;
+  const r = view.react && view.react.i === view.i ? view.react : null;
   app.innerHTML = `
     <div class="row small muted" style="justify-content:space-between"><span>テスト ${view.i + 1} / ${view.qs.length}</span><span>正解 ${view.right}</span></div>
     <div class="progress"><i style="width:${view.i / view.qs.length * 100}%"></i></div>
+    ${charaOn() ? (r ? charaSay(it.deck, r.text, r) : charaSay(it.deck, askLine(it, 'q:' + view.i))) : ''}
     <div class="card"><div>${tags({ ...it, where: answered ? it.where : '' })}</div>
       <div class="front ${it.deck === 'ja' ? 'ja' : ''}">${esc(it.front)}</div>
       ${it.deck === 'infer' && it.ex ? `<p class="ex" style="text-align:center">${esc(it.ex)}</p>` : ''}
@@ -175,7 +247,8 @@ function quiz() {
     ${answered && (!q.self || view.selfGraded != null) ? `<button class="btn primary" style="width:100%" data-next>${view.i + 1 === view.qs.length ? '結果を見る' : '次へ'}</button>` : ''}
     <p class="small muted">キー操作: 1〜4 で選択、Enter で次へ</p>`;
 }
-function settle(it, g) { // g: 0/1/2
+function settle(it, g, label) { // g: 0/1/2
+  view.react = { ...reactTo(it, g, label), i: view.i };
   if (g === 2) view.right++; else view.wrong.push(it.id);
   grade(it, g);
 }
@@ -183,7 +256,18 @@ function result() {
   const t = { date: dayKey(), deck: view.deck, right: view.right, total: view.qs.length };
   if (!view.saved) { state.tests.unshift(t); state.tests = state.tests.slice(0, 30); save(); view.saved = true; }
   const pct = Math.round(view.right / view.qs.length * 100);
+  let say = '';
+  if (charaOn()) { // 出題がいちばん多かったデッキのキャラクターが、正答率に応じて総評する
+    if (!view.resultSay) {
+      const n = {}; view.qs.forEach(q => { const d = byId.get(q.id).deck; n[d] = (n[d] || 0) + 1; });
+      const cid = Object.keys(n).sort((a, b) => n[b] - n[a])[0];
+      view.resultSay = { cid, text: line(cid, pct >= 90 ? 'resultHi' : pct >= 70 ? 'resultMid' : 'resultLo') };
+      announce('', view.resultSay.text);
+    }
+    say = charaSay(view.resultSay.cid, view.resultSay.text);
+  }
   app.innerHTML = `<h1>結果</h1><p class="score">${view.right} / ${view.qs.length} <span class="small muted">${pct}%</span></p>
+    ${say}
     <p>${pct >= 90 ? 'この範囲は固まっている。未出や別のデッキに進め。' : pct >= 70 ? '落とした項目を下で確認して、明日もう一度。' : '同じ範囲を「学習」でやり直してからテストに戻れ。'}</p>
     <div class="row"><button class="btn primary" data-quiz="${view.deck}">もう一度</button><button class="btn" data-go="home">ホームへ</button></div>
     ${view.wrong.length ? `<h2>落とした項目(${view.wrong.length})</h2><div class="listwrap"><table><tbody>${view.wrong.map(id => { const it = byId.get(id); return `<tr><td><b>${esc(it.front)}</b></td><td>${esc(it.back)}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
@@ -212,6 +296,8 @@ function settings() {
   app.innerHTML = `<h1>設定</h1>
     <p><label>1 日の新規枚数 <input type="number" id="npd" min="0" max="200" value="${state.settings.newPerDay}" style="width:6em"></label></p>
     <p class="small muted">新規を増やすと数日後の復習が同じだけ増える。20 枚なら復習込みで 1 日 15 分ほどに収まる。寝る直前に詰め込むより、朝か夕方に回すほうがよい。</p>
+    <p><label><input type="checkbox" id="chara" ${state.settings.chara !== false ? 'checked' : ''}> キャラクターのコメントを表示する</label></p>
+    <p class="small muted">デッキごとの出題役が、出題時と解答後に英語で一言言う。オフにすると表示しない。</p>
     <h2>学習記録</h2>
     <p class="small muted">学習済み ${seen} 項目。記録はこの端末のブラウザにだけある。別の端末に移すときは書き出して読み込む。</p>
     <div class="row"><button class="btn" data-export>書き出す</button><label class="btn">読み込む<input type="file" id="imp" accept="application/json" hidden></label>
@@ -231,7 +317,7 @@ document.addEventListener('click', e => {
   if ('start' in d) return startQuiz();
   if (d.pick) return doPick(+d.pick);
   if ('selfopen' in d) { view.picked = -1; return render(); }
-  if (d.self) { view.selfGraded = +d.self; settle(byId.get(view.qs[view.i].id), +d.self); return render(); }
+  if (d.self) return doSelf(+d.self);
   if ('next' in d) return doNext();
   if ('export' in d) {
     const a = document.createElement('a');
@@ -240,15 +326,24 @@ document.addEventListener('click', e => {
   }
   if ('reset' in d && confirm('学習記録をすべて消す。元に戻せない。消してよいか?')) { localStorage.removeItem(KEY); state = load(); return render(); }
 });
+const SELF_LABEL = ['言えなかった', '一部だけ', '言えた'];
+function doSelf(g) {
+  const q = view.qs[view.i];
+  if (!q.self || view.picked === null || view.selfGraded != null) return;
+  view.selfGraded = g; settle(byId.get(q.id), g, SELF_LABEL[g]); render(); announce(view.react.label, view.react.text);
+}
 function doGrade(g) {
-  const id = view.queue.shift(); grade(byId.get(id), g);
+  const id = view.queue.shift(), it = byId.get(id);
+  view.react = reactTo(it, g, ['だめ', 'あやしい', '覚えた'][g]);
+  grade(it, g);
   if (g === 0) view.queue.splice(Math.min(view.queue.length, 4), 0, id); else view.done++;
-  view.open = false; render();
+  view.open = false; render(); announce(view.react.label, view.react.text);
 }
 function doPick(k) {
   const q = view.qs[view.i], it = byId.get(q.id);
   if (view.picked !== null || q.self) return;
-  view.picked = k; settle(it, q.choices[k] === it.back ? 2 : 0); render();
+  const ok = q.choices[k] === it.back;
+  view.picked = k; settle(it, ok ? 2 : 0, ok ? '正解' : '不正解'); render(); announce(view.react.label, view.react.text);
 }
 function doNext() {
   if (view.i + 1 === view.qs.length) return go('result', { ...view, name: 'result' });
@@ -258,6 +353,7 @@ document.addEventListener('change', e => {
   const t = e.target;
   if (t.id === 'ldeck') { view.deck = t.value; render(); }
   if (t.id === 'lst') { view.st = t.value; render(); }
+  if (t.id === 'chara') { state.settings.chara = t.checked; save(); }
   if (t.id === 'npd') { state.settings.newPerDay = Math.max(0, Math.min(200, +t.value || 0)); save(); }
   if (t.id === 'imp' && t.files[0]) t.files[0].text().then(txt => {
     try { const s = JSON.parse(txt); if (!s.prog) throw 0; localStorage.setItem(KEY, JSON.stringify(s)); state = load(); go('home'); }

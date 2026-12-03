@@ -72,3 +72,25 @@ input[type=search] { flex: 1; min-width: 160px; }
 .dot.learn { background: var(--mid); border-color: var(--mid); } .dot.known { background: var(--ok); border-color: var(--ok); }
 .score { font-size: 2.2rem; font-weight: 700; }
 @media (max-width: 520px) { .summary { grid-template-columns: repeat(3, 1fr); } .stat b { font-size: 1.15rem; } .card .front { font-size: 1.25rem; } }
+/* 出題キャラクター(色は app.js が characters.js から --cc として設定する) */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ch-icon { display: inline-block; flex: none; color: var(--cc, var(--accent)); line-height: 0; }
+.ch-icon svg { width: 100%; height: 100%; display: block; }
+.ch-name { display: block; font-size: .75rem; font-weight: 700; color: var(--cc, var(--accent)); line-height: 1.4; }
+.ch-name .muted { font-weight: 400; margin-left: 4px; }
+.ch-label { display: inline-block; font-size: .72rem; font-weight: 700; padding: 0 7px; border-radius: 999px; border: 1px solid; margin-right: 6px; vertical-align: 1px; white-space: nowrap; }
+.k-ok { color: var(--ok); } .k-mid { color: var(--mid); } .k-ng { color: var(--ng); }
+.ch-text { overflow-wrap: anywhere; }
+.chara { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0 0; }
+.chara .bubble { position: relative; flex: 1; min-width: 0; background: var(--card); border: 1px solid var(--cc, var(--line)); border-radius: 12px; padding: 7px 12px 8px; line-height: 1.5; }
+.chara .bubble::before { content: ''; position: absolute; left: -7px; top: 20px; width: 12px; height: 12px; background: var(--card);
+  border-left: 1px solid var(--cc, var(--line)); border-bottom: 1px solid var(--cc, var(--line)); transform: rotate(45deg); }
+.react { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0 0; padding: 6px 10px; border-left: 3px solid var(--cc, var(--line));
+  background: var(--soft); border-radius: 0 8px 8px 0; font-size: .88rem; line-height: 1.5; }
+.deck-head { display: flex; gap: 10px; align-items: center; }
+.deck-head h3 { margin: 0; }
+.deck .ch-who { margin: 0; line-height: 1.45; }
+.deck .ch-who b { color: var(--cc, var(--ink)); }
+.pop { animation: ch-pop .2s ease-out; }
+@keyframes ch-pop { from { transform: translateY(3px); opacity: .3; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } }
