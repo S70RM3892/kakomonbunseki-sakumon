@@ -1,0 +1,702 @@
+[
+ {
+  "head": "out-(動詞につく)",
+  "meaning": "〜よりまさって…する",
+  "example": "outlive, outnumber, outgrow, outlast",
+  "example_ja": "〜より長生きする、〜より数が多い、成長して〜に合わなくなる、〜より長持ちする",
+  "note": "目的語は比べる相手。「外へ」の out-(outdoor, outflow)と区別する"
+ },
+ {
+  "head": "over-(過度)",
+  "meaning": "〜しすぎる、過度の",
+  "example": "overestimate, oversimplify, overcrowded, overreact",
+  "example_ja": "過大評価する、単純化しすぎる、混雑しすぎた、過剰に反応する",
+  "note": "「上を・越えて」の over-(overflow, overlook)もある。overlook は「見落とす」"
+ },
+ {
+  "head": "under-(不足)",
+  "meaning": "十分に〜しない、〜不足の",
+  "example": "underestimate, underfunded, underrepresented, undervalue",
+  "example_ja": "過小評価する、資金不足の、割合が不当に少ない、価値を低く見すぎる",
+  "note": "over-(過度)の反対。「下」の under-(underground, underline)と区別する"
+ },
+ {
+  "head": "mis-",
+  "meaning": "誤って〜する、誤った",
+  "example": "misinterpret, misjudge, misconception, misplace",
+  "example_ja": "誤って解釈する、判断を誤る、誤った思い込み、置き忘れる",
+  "note": "mislead「誤った方向へ導く」から misleading「誤解を招く」"
+ },
+ {
+  "head": "un-(動詞につく)",
+  "meaning": "逆の動作をする、元に戻す",
+  "example": "undo, unfold, unlock, unpack",
+  "example_ja": "元に戻す、(たたんだ物を)広げる、鍵を開ける、荷をほどく",
+  "note": "「〜しない」ではなく「逆にする」。unfold は「(物語・事態が)展開する」の意味でもよく出る"
+ },
+ {
+  "head": "un-(形容詞・分詞につく)",
+  "meaning": "〜でない、〜されていない",
+  "example": "unanswered, unspoken, unforeseen, unparalleled",
+  "example_ja": "答えの出ていない、口に出されない、予見されなかった、並ぶもののない",
+  "note": "過去分詞につくと「まだ〜されていない」の意味になることが多い"
+ },
+ {
+  "head": "in- / im- / il- / ir-(否定)",
+  "meaning": "〜でない",
+  "example": "inaccurate, implausible, illogical, irreversible",
+  "example_ja": "不正確な、ありそうにない、非論理的な、元に戻せない",
+  "note": "後ろの音で形が変わる(m・p の前は im-、l の前は il-、r の前は ir-)。invaluable は例外で「非常に貴重な」"
+ },
+ {
+  "head": "in- / im-(中へ)",
+  "meaning": "中へ、中に",
+  "example": "inhale, import, implant, inland",
+  "example_ja": "吸い込む、輸入する、埋め込む、内陸の",
+  "note": "否定の in- と同じ形。語幹が動作を表すなら「中へ」を疑う"
+ },
+ {
+  "head": "non-",
+  "meaning": "非〜、〜に当たらない",
+  "example": "nonverbal, nonexistent, nonhuman, nonprofit",
+  "example_ja": "言葉によらない、存在しない、人間以外の、非営利の",
+  "note": "un- や in- より中立的で、評価を含まず単に「〜ではない」ことを示す"
+ },
+ {
+  "head": "dis-",
+  "meaning": "〜しない、逆にする、取り去る",
+  "example": "disprove, disregard, disconnect, disapprove",
+  "example_ja": "誤りであると証明する、無視する、接続を切る、賛成しない",
+  "note": "discontent「不満」、disbelief「信じられない気持ち」のように名詞にもつく"
+ },
+ {
+  "head": "de-",
+  "meaning": "取り除く、逆にする、下げる",
+  "example": "deforestation, decode, devalue, dehumanize",
+  "example_ja": "森林破壊、解読する、価値を下げる、人間性を奪う",
+  "note": "-ize / -ify の動詞と組むことが多い(decentralize「分散させる」)"
+ },
+ {
+  "head": "re-",
+  "meaning": "再び、〜し直す",
+  "example": "reconsider, redefine, rearrange, rediscover",
+  "example_ja": "考え直す、定義し直す、並べ替える、再発見する",
+  "note": "「後ろへ・元へ」の re-(recall, retreat)もある"
+ },
+ {
+  "head": "pre-",
+  "meaning": "前の、前もって",
+  "example": "prehistoric, predate, precondition, premature",
+  "example_ja": "有史以前の、〜より前から存在する、前提条件、時期尚早の",
+  "note": "post- の反対。predate は「〜より時代が前である」"
+ },
+ {
+  "head": "post-",
+  "meaning": "後の",
+  "example": "postwar, postgraduate, postindustrial, postpone",
+  "example_ja": "戦後の、大学院の、脱工業化の、延期する",
+  "note": "postpone は post + pone(置く)で「後ろに置く」"
+ },
+ {
+  "head": "fore-",
+  "meaning": "前もって、前部の",
+  "example": "foresee, forecast, foretell, forefather",
+  "example_ja": "予見する、予報する、予言する、祖先",
+  "note": "forehead「額」、foreground「前景」も同じ fore-"
+ },
+ {
+  "head": "inter-",
+  "meaning": "〜の間の、相互に",
+  "example": "interact, interdependent, interdisciplinary, intercultural",
+  "example_ja": "相互に作用する、互いに依存した、学際的な、異文化間の",
+  "note": "intra-(内部の)と対。international は「国と国の間の」"
+ },
+ {
+  "head": "trans-",
+  "meaning": "越えて、別の状態へ",
+  "example": "transatlantic, transplant, transform, transcend",
+  "example_ja": "大西洋を越える、移植する、変形させる、超越する",
+  "note": "translate は「言語を越えて移す」"
+ },
+ {
+  "head": "sub-",
+  "meaning": "下の、下位の",
+  "example": "subconscious, subdivide, subtitle, subspecies",
+  "example_ja": "潜在意識の、さらに細かく分ける、副題・字幕、亜種",
+  "note": "substandard は「標準以下の」"
+ },
+ {
+  "head": "super-",
+  "meaning": "上の、超える",
+  "example": "supernatural, superhuman, supersonic, superficial",
+  "example_ja": "超自然の、超人的な、超音速の、表面的な",
+  "note": "superficial は「表面(face)の上だけの」から"
+ },
+ {
+  "head": "co- / com- / con-",
+  "meaning": "共に",
+  "example": "coexist, coauthor, collaborate, coincide",
+  "example_ja": "共存する、共著者、協力する、同時に起こる・一致する",
+  "note": "l の前で col-、r の前で cor-(correlate「相関する」)になる"
+ },
+ {
+  "head": "counter-",
+  "meaning": "反対の、対抗する",
+  "example": "counterargument, counterattack, counterpart, counterclockwise",
+  "example_ja": "反論、反撃、対応する相手、反時計回りに",
+  "note": "counterpart は敵ではなく「別の組織・国で同じ立場にある人や物」"
+ },
+ {
+  "head": "anti-",
+  "meaning": "反〜、〜に対抗する",
+  "example": "antisocial, antiwar, antibiotic, antibody",
+  "example_ja": "反社会的な、反戦の、抗生物質、抗体",
+  "note": "pro-(賛成の)の反対。ante-(前の)と混同しない"
+ },
+ {
+  "head": "self-",
+  "meaning": "自分で、自分を",
+  "example": "self-evident, self-sufficient, self-deception, self-contained",
+  "example_ja": "自明の、自給自足の、自己欺瞞、それだけで完結した",
+  "note": "self-conscious は「自意識の強い・人目を気にする」"
+ },
+ {
+  "head": "multi-",
+  "meaning": "多くの",
+  "example": "multilingual, multicultural, multipurpose, multinational",
+  "example_ja": "多言語の、多文化の、多目的の、多国籍の",
+  "note": "数を表す接頭辞の一つ。mono-(1)、bi-(2)と並べて覚える"
+ },
+ {
+  "head": "mono- / uni-",
+  "meaning": "一つの",
+  "example": "monolingual, monotonous, unify, unilateral",
+  "example_ja": "一言語だけの、単調な、統一する、一方的な",
+  "note": "mono- はギリシャ語系、uni- はラテン語系。意味は同じ"
+ },
+ {
+  "head": "semi-",
+  "meaning": "半分の、ある程度",
+  "example": "semicircle, semiconductor, semiconscious, semifinal",
+  "example_ja": "半円、半導体、半ば意識のある、準決勝",
+  "note": "「完全ではないがある程度」の意味でも使う(semi-professional)"
+ },
+ {
+  "head": "micro-",
+  "meaning": "微小な",
+  "example": "microscope, microorganism, microclimate, microscopic",
+  "example_ja": "顕微鏡、微生物、ごく狭い地域の気候、非常に小さい",
+  "note": "macro-(大規模な)の反対"
+ },
+ {
+  "head": "mal-",
+  "meaning": "悪い、不完全な",
+  "example": "malfunction, malnutrition, maltreat, maladjusted",
+  "example_ja": "誤作動する、栄養不良、虐待する、環境に適応できない",
+  "note": "bene-(良い: beneficial)の反対"
+ },
+ {
+  "head": "en- / em-",
+  "meaning": "〜の状態にする、中に入れる",
+  "example": "enable, enlarge, empower, endanger",
+  "example_ja": "可能にする、拡大する、力・権限を与える、危険にさらす",
+  "note": "形容詞・名詞を動詞にする。b・p の前は em-"
+ },
+ {
+  "head": "a- / an-(否定)",
+  "meaning": "〜がない、〜に当たらない",
+  "example": "atypical, asymmetry, apolitical, anonymous",
+  "example_ja": "典型的でない、非対称、政治に関心のない、匿名の",
+  "note": "ギリシャ語系の語につく。asleep, alive の a-(状態)とは別"
+ },
+ {
+  "head": "ex- / e-(外へ)",
+  "meaning": "外へ",
+  "example": "exclude, extract, exhale, emit",
+  "example_ja": "締め出す、抜き出す、息を吐く、放出する",
+  "note": "in- / im-(中へ)の反対。ハイフンつきの ex- は「前の」(ex-president)"
+ },
+ {
+  "head": "hyper- / hypo-",
+  "meaning": "過度の / 下の・不足の",
+  "example": "hyperactive, hypersensitive, hypothermia, hypothesis",
+  "example_ja": "過度に活動的な、過敏な、低体温症、仮説",
+  "note": "hypothesis は「下に置いた説」、つまり議論の土台として仮に立てる説"
+ },
+ {
+  "head": "omni-",
+  "meaning": "すべての",
+  "example": "omnipresent, omnivore, omnipotent, omniscient",
+  "example_ja": "どこにでも存在する、雑食動物、全能の、全知の",
+  "note": "sci は「知る」(science)、potent は「力のある」"
+ },
+ {
+  "head": "with-",
+  "meaning": "逆らって、離して",
+  "example": "withdraw, withhold, withstand",
+  "example_ja": "引っ込める・撤退する、与えずにおく、持ちこたえる",
+  "note": "「一緒に」の意味ではない。古い with(〜に対して)の名残"
+ },
+ {
+  "head": "up-",
+  "meaning": "上へ、根本から",
+  "example": "uphold, uproot, upgrade, upheaval",
+  "example_ja": "支持する・守る、根こそぎにする、格上げする、激変",
+  "note": "upheaval は「下から持ち上げる(heave)こと」から社会の大変動"
+ },
+ {
+  "head": "down-",
+  "meaning": "下へ、小さく",
+  "example": "downplay, downsize, downgrade, downfall",
+  "example_ja": "重要でないように扱う、規模を縮小する、格下げする、失墜",
+  "note": "up- の反対。downside「欠点」も同じ"
+ },
+ {
+  "head": "by-",
+  "meaning": "副次的な、わきの",
+  "example": "by-product, bystander, bypass",
+  "example_ja": "副産物、傍観者、迂回する・迂回路",
+  "note": "by の「そばに」の意味から"
+ },
+ {
+  "head": "well- / ill-",
+  "meaning": "十分に・うまく / 悪く・不十分に",
+  "example": "well-founded, well-meaning, ill-advised, ill-equipped",
+  "example_ja": "根拠の十分な、善意から出た、賢明でない、準備や装備の足りない",
+  "note": "後ろは過去分詞か現在分詞。ill は「病気の」ではなく badly の意味"
+ },
+ {
+  "head": "ever-",
+  "meaning": "常に、絶えず",
+  "example": "ever-changing, ever-present, ever-growing, ever-increasing",
+  "example_ja": "絶えず変化する、常に存在する、増え続ける、増加し続ける",
+  "note": "後ろは現在分詞か形容詞"
+ },
+ {
+  "head": "long- / much-",
+  "meaning": "長い間 / 大いに",
+  "example": "long-standing, long-held, much-needed, much-debated",
+  "example_ja": "長年続いている、長く信じられてきた、大いに必要とされる、盛んに議論されている",
+  "note": "副詞+分詞の複合形容詞。名詞の前に置く"
+ },
+ {
+  "head": "-able / -ible",
+  "meaning": "〜できる、〜されうる",
+  "example": "measurable, predictable, negligible, reversible",
+  "example_ja": "測定できる、予測できる、無視できるほど小さい、元に戻せる",
+  "note": "意味は受け身(〜されうる)。否定は un- / in- をつける"
+ },
+ {
+  "head": "-less",
+  "meaning": "〜のない",
+  "example": "countless, effortless, groundless, priceless",
+  "example_ja": "数えきれない、楽々とした、根拠のない、値段がつけられないほど貴重な",
+  "note": "priceless は「無価値」ではない(「無価値」は worthless)"
+ },
+ {
+  "head": "-ful(量を表す名詞)",
+  "meaning": "〜一杯分の量",
+  "example": "handful, mouthful, spoonful, armful",
+  "example_ja": "一握り、一口分、スプーン一杯分、一抱え",
+  "note": "a handful of ~ は「ごく少数の〜」の意味でよく出る"
+ },
+ {
+  "head": "-ness",
+  "meaning": "〜であること(形容詞を名詞にする)",
+  "example": "awareness, vagueness, togetherness, connectedness",
+  "example_ja": "意識・認識、あいまいさ、一体感、つながっていること",
+  "note": "形容詞だけでなく副詞・分詞にもつく"
+ },
+ {
+  "head": "-hood",
+  "meaning": "〜の時期、〜である状態",
+  "example": "childhood, adulthood, parenthood, likelihood",
+  "example_ja": "子ども時代、成人期、親であること、可能性",
+  "note": "likelihood は likely「ありそうな」から"
+ },
+ {
+  "head": "-ship",
+  "meaning": "〜の身分、技量、関係",
+  "example": "authorship, citizenship, ownership, craftsmanship",
+  "example_ja": "著者であること、市民権、所有、職人の技",
+  "note": "hardship「苦難」は形容詞につく例"
+ },
+ {
+  "head": "-dom",
+  "meaning": "〜の状態、領域",
+  "example": "freedom, boredom, stardom, kingdom",
+  "example_ja": "自由、退屈、スターの地位、王国",
+  "note": "wisdom は wise「賢い」から"
+ },
+ {
+  "head": "-ism / -ist",
+  "meaning": "〜主義・〜という考え方 / その立場の人",
+  "example": "individualism, skepticism, materialism, environmentalist",
+  "example_ja": "個人主義、懐疑的な態度、物質主義、環境保護論者",
+  "note": "-ist は専門家も表す(linguist「言語学者」)"
+ },
+ {
+  "head": "-ize / -ise",
+  "meaning": "〜にする、〜化する",
+  "example": "generalize, prioritize, visualize, standardize",
+  "example_ja": "一般化する、優先する、思い描く、標準化する",
+  "note": "名詞形は -ization。-ise はイギリス式の綴り"
+ },
+ {
+  "head": "-ify",
+  "meaning": "〜にする",
+  "example": "simplify, clarify, intensify, classify",
+  "example_ja": "単純にする、明確にする、強める、分類する",
+  "note": "名詞形は -ification(simplification)"
+ },
+ {
+  "head": "-en(動詞を作る)",
+  "meaning": "〜にする、〜になる",
+  "example": "strengthen, broaden, deepen, lessen",
+  "example_ja": "強くする、広げる、深める、減らす・減る",
+  "note": "形容詞・名詞につく。lessen は less から"
+ },
+ {
+  "head": "-ate(動詞を作る)",
+  "meaning": "〜させる、〜する",
+  "example": "activate, differentiate, originate, motivate",
+  "example_ja": "作動させる、区別する、始まる・由来する、やる気を起こさせる",
+  "note": "形容詞の -ate(accurate, delicate)は発音が弱い"
+ },
+ {
+  "head": "-ish",
+  "meaning": "〜っぽい、〜がかった",
+  "example": "childish, reddish, foolish, thirtyish",
+  "example_ja": "子どもじみた、赤みがかった、愚かな、30 歳くらいの",
+  "note": "childish は否定的、childlike は肯定的な評価を含む"
+ },
+ {
+  "head": "-like",
+  "meaning": "〜のような",
+  "example": "childlike, lifelike, dreamlike, humanlike",
+  "example_ja": "子どものように純真な、生きているような、夢のような、人間のような",
+  "note": "ほぼどんな名詞にもつけられるので、初見でも分解できる"
+ },
+ {
+  "head": "-wise",
+  "meaning": "〜の方向に、〜に関して",
+  "example": "clockwise, lengthwise, likewise, otherwise",
+  "example_ja": "時計回りに、縦方向に、同様に、そうでなければ",
+  "note": "口語では「〜の点では」の意味で名詞に自由につく(time-wise)"
+ },
+ {
+  "head": "-ward(s)",
+  "meaning": "〜の方へ",
+  "example": "outward, inward, homeward, skyward",
+  "example_ja": "外側へ、内側へ、家路へ、空へ",
+  "note": "outward には「外見上の」の意味もある"
+ },
+ {
+  "head": "-proof",
+  "meaning": "〜を防ぐ、〜に耐える",
+  "example": "waterproof, fireproof, soundproof, foolproof",
+  "example_ja": "防水の、耐火の、防音の、誰がやっても失敗しない",
+  "note": "foolproof は「愚か者でも大丈夫な」から"
+ },
+ {
+  "head": "-free",
+  "meaning": "〜のない",
+  "example": "sugar-free, carefree, risk-free, error-free",
+  "example_ja": "無糖の、気楽な、リスクのない、誤りのない",
+  "note": "「自由」ではなく「〜がない」。-less より肯定的な評価を含む"
+ },
+ {
+  "head": "-worthy",
+  "meaning": "〜に値する",
+  "example": "trustworthy, noteworthy, newsworthy, praiseworthy",
+  "example_ja": "信頼できる、注目に値する、報道する価値のある、称賛に値する",
+  "note": "worth「価値がある」から"
+ },
+ {
+  "head": "-some",
+  "meaning": "〜を引き起こす、〜しがちな",
+  "example": "troublesome, burdensome, tiresome, worrisome",
+  "example_ja": "面倒な、重荷になる、うんざりさせる、心配な",
+  "note": "「いくつかの」の some とは無関係"
+ },
+ {
+  "head": "-fold",
+  "meaning": "〜倍の、〜重の",
+  "example": "twofold, tenfold, manifold",
+  "example_ja": "2 倍の・二重の、10 倍の、多種多様な",
+  "note": "副詞としても使う(increase tenfold「10 倍に増える」)"
+ },
+ {
+  "head": "-ee",
+  "meaning": "〜される人",
+  "example": "employee, interviewee, trainee, nominee",
+  "example_ja": "従業員、面接を受ける人、研修生、候補に指名された人",
+  "note": "-er(する人)と対。refugee「難民」、absentee「欠席者」は受け身ではない"
+ },
+ {
+  "head": "-most",
+  "meaning": "最も〜の位置にある",
+  "example": "innermost, outermost, uppermost, foremost",
+  "example_ja": "最も内側の、最も外側の、最も上の、第一の・最も重要な",
+  "note": "one's innermost feelings「心の奥底の気持ち」"
+ },
+ {
+  "head": "-scape",
+  "meaning": "〜の景観",
+  "example": "landscape, cityscape, seascape, soundscape",
+  "example_ja": "風景、都市の景観、海の風景、音の環境",
+  "note": "landscape からの類推で新しい語が作られる"
+ },
+ {
+  "head": "-vore / -vorous",
+  "meaning": "〜を食べるもの / 〜食の",
+  "example": "carnivore, herbivore, omnivore, insectivorous",
+  "example_ja": "肉食動物、草食動物、雑食動物、昆虫を食べる",
+  "note": "devour「むさぼり食う」と同じ語源"
+ },
+ {
+  "head": "名詞 + -based",
+  "meaning": "〜に基づく、〜を拠点・原料とする",
+  "example": "evidence-based, plant-based, community-based, Tokyo-based",
+  "example_ja": "証拠に基づく、植物由来の、地域に根ざした、東京に拠点を置く",
+  "note": "前の名詞が「土台」になっている"
+ },
+ {
+  "head": "名詞 + -driven / -oriented",
+  "meaning": "〜に動かされた / 〜を志向する",
+  "example": "data-driven, market-driven, profit-driven, goal-oriented",
+  "example_ja": "データに基づいて進める、市場主導の、利益追求型の、目標志向の",
+  "note": "-driven は原動力、-oriented は向いている方向を表す"
+ },
+ {
+  "head": "形容詞 + -minded",
+  "meaning": "〜な考え方をする",
+  "example": "open-minded, narrow-minded, like-minded, absent-minded",
+  "example_ja": "偏見のない、心の狭い、同じ考えを持つ、うわの空の",
+  "note": "名詞につくと「〜に関心が高い」(safety-minded)"
+ },
+ {
+  "head": "名詞 + -wide",
+  "meaning": "〜全体にわたる",
+  "example": "worldwide, nationwide, citywide, industry-wide",
+  "example_ja": "世界的な、全国的な、市全体の、業界全体の",
+  "note": "形容詞にも副詞にもなる"
+ },
+ {
+  "head": "名詞 + -friendly",
+  "meaning": "〜にやさしい、〜が使いやすい",
+  "example": "user-friendly, eco-friendly, child-friendly, reader-friendly",
+  "example_ja": "利用者が使いやすい、環境にやさしい、子どもに配慮した、読者に読みやすい",
+  "note": "前の名詞は「恩恵を受ける側」"
+ },
+ {
+  "head": "名詞 + -prone",
+  "meaning": "〜を起こしやすい、〜に遭いやすい",
+  "example": "accident-prone, error-prone, flood-prone, earthquake-prone",
+  "example_ja": "事故を起こしやすい、誤りが生じやすい、洪水の起きやすい、地震の多い",
+  "note": "be prone to ~「〜の傾向がある」から。悪いことに使う"
+ },
+ {
+  "head": "名詞 + -intensive",
+  "meaning": "〜を大量に必要とする",
+  "example": "labor-intensive, energy-intensive, capital-intensive, time-intensive",
+  "example_ja": "人手のかかる、エネルギーを大量に使う、多額の資本を要する、時間のかかる",
+  "note": "前の名詞は「たくさん要るもの」"
+ },
+ {
+  "head": "名詞 + -specific",
+  "meaning": "〜に特有の、〜に限った",
+  "example": "species-specific, culture-specific, context-specific, age-specific",
+  "example_ja": "その種に特有の、その文化に固有の、文脈によって決まる、年齢別の",
+  "note": "be specific to ~「〜に特有である」から"
+ },
+ {
+  "head": "名詞 + -centered / -centric",
+  "meaning": "〜を中心に置いた",
+  "example": "human-centered, child-centered, Eurocentric, egocentric",
+  "example_ja": "人間中心の、子ども中心の、ヨーロッパ中心の、自己中心的な",
+  "note": "-centric は批判的な文脈で使われることが多い"
+ },
+ {
+  "head": "名詞 + 過去分詞",
+  "meaning": "〜によって…された",
+  "example": "man-made, handwritten, state-owned, wind-powered",
+  "example_ja": "人工の、手書きの、国有の、風力で動く",
+  "note": "前の名詞は動作主か手段(made by man, written by hand)"
+ },
+ {
+  "head": "形容詞 + 名詞 + -ed",
+  "meaning": "〜な…を持った",
+  "example": "kind-hearted, cold-blooded, long-legged, short-tempered",
+  "example_ja": "心のやさしい、冷血の・変温の、脚の長い、短気な",
+  "note": "-ed は過去分詞ではなく「〜を持つ」の意味"
+ },
+ {
+  "head": "副詞・形容詞 + 現在分詞",
+  "meaning": "〜に…する",
+  "example": "far-reaching, long-lasting, fast-growing, hard-working",
+  "example_ja": "広範囲に影響の及ぶ、長続きする、急成長している、勤勉な",
+  "note": "後ろから読んで reach far, last long と戻す"
+ },
+ {
+  "head": "名詞 + 現在分詞",
+  "meaning": "〜を…する",
+  "example": "time-consuming, labor-saving, life-threatening, eye-opening",
+  "example_ja": "時間のかかる、労力を省く、命にかかわる、目を開かせるような",
+  "note": "前の名詞は目的語(consume time, save labor)"
+ },
+ {
+  "head": "動詞 + 副詞(名詞化)",
+  "meaning": "句動詞が表す出来事・結果",
+  "example": "breakthrough, setback, breakdown, drawback",
+  "example_ja": "飛躍的な進歩、後退・つまずき、故障・決裂、欠点",
+  "note": "元の句動詞(break through, set back)に戻して考える"
+ },
+ {
+  "head": "副詞 + 動詞(名詞化)",
+  "meaning": "句動詞が表す出来事・結果",
+  "example": "outbreak, outcome, input, downpour",
+  "example_ja": "発生・勃発、結果、投入・入力、土砂降り",
+  "note": "break out, come out, put in, pour down と語順を戻す"
+ },
+ {
+  "head": "数詞 + 名詞(単数形)",
+  "meaning": "〜の長さ・量を持つ",
+  "example": "a five-year plan, a two-hour delay, a ten-page report, a three-story house",
+  "example_ja": "5 か年計画、2 時間の遅れ、10 ページの報告書、3 階建ての家",
+  "note": "ハイフンで結ぶと名詞は複数形にしない"
+ },
+ {
+  "head": "spect / spic(語根)",
+  "meaning": "見る",
+  "example": "inspect, retrospect, spectator, conspicuous",
+  "example_ja": "検査する、回想、観客、目立つ",
+  "note": "perspective「見方・観点」、prospect「見通し」も同じ"
+ },
+ {
+  "head": "scrib / script(語根)",
+  "meaning": "書く",
+  "example": "describe, inscription, manuscript, prescribe",
+  "example_ja": "記述する、刻まれた文字、手書きの原稿、処方する・規定する",
+  "note": "subscribe は「下に名前を書く」から「定期購読する」"
+ },
+ {
+  "head": "dict(語根)",
+  "meaning": "言う",
+  "example": "predict, contradict, dictate, verdict",
+  "example_ja": "予測する、矛盾する、書き取らせる・命じる、評決",
+  "note": "contradict は contra(反対に)+ dict"
+ },
+ {
+  "head": "vis / vid(語根)",
+  "meaning": "見る",
+  "example": "visible, revise, envision, evident",
+  "example_ja": "目に見える、修正する、思い描く、明白な",
+  "note": "supervise は「上から見る」で「監督する」"
+ },
+ {
+  "head": "port(語根)",
+  "meaning": "運ぶ",
+  "example": "transport, portable, export, deport",
+  "example_ja": "輸送する、持ち運びできる、輸出する、国外へ追放する",
+  "note": "support は「下から運ぶ」で「支える」"
+ },
+ {
+  "head": "duc / duct(語根)",
+  "meaning": "導く",
+  "example": "induce, deduce, conduct, abduct",
+  "example_ja": "引き起こす、推論する、導く・行う、連れ去る",
+  "note": "introduce は「中へ導く」、reduce は「後ろへ導く」"
+ },
+ {
+  "head": "ject(語根)",
+  "meaning": "投げる",
+  "example": "reject, inject, eject, project",
+  "example_ja": "拒絶する、注入する、外へ出す、投影する・見積もる",
+  "note": "subject は「下に投げる」で「従わせる・さらす」"
+ },
+ {
+  "head": "tract(語根)",
+  "meaning": "引く",
+  "example": "attract, extract, distract, subtract",
+  "example_ja": "引きつける、抜き出す、気をそらす、引き算する",
+  "note": "abstract は「引き離した」から「抽象的な」"
+ },
+ {
+  "head": "mit / miss(語根)",
+  "meaning": "送る",
+  "example": "transmit, emit, dismiss, omit",
+  "example_ja": "伝える、放出する、退ける・解雇する、省く",
+  "note": "名詞形は -mission(transmission, emission)"
+ },
+ {
+  "head": "ced / ceed / cess(語根)",
+  "meaning": "行く、進む",
+  "example": "precede, exceed, recede, proceed",
+  "example_ja": "〜に先行する、超える、後退する、進む",
+  "note": "predecessor「前任者」、unprecedented「前例のない」も同じ"
+ },
+ {
+  "head": "vert / vers(語根)",
+  "meaning": "向きを変える、回る",
+  "example": "convert, reverse, divert, invert",
+  "example_ja": "変換する、逆にする、そらす、逆さにする",
+  "note": "versatile は「向きを変えやすい」から「多才な・用途の広い」"
+ },
+ {
+  "head": "pos / pon(語根)",
+  "meaning": "置く",
+  "example": "compose, expose, impose, dispose",
+  "example_ja": "構成する、さらす、押しつける、配置する・処分する",
+  "note": "component「構成要素」、opponent「相手・敵対者」は pon の形"
+ },
+ {
+  "head": "cred(語根)",
+  "meaning": "信じる",
+  "example": "credible, incredible, credulous, discredit",
+  "example_ja": "信用できる、信じられない、だまされやすい、信用を失わせる",
+  "note": "credit「信用」、creed「信条」も同じ"
+ },
+ {
+  "head": "path(語根)",
+  "meaning": "感情、苦しみ",
+  "example": "sympathy, empathy, apathy, antipathy",
+  "example_ja": "同情、共感、無関心、反感",
+  "note": "a-(ない)+ path で apathy、anti-(反)+ path で antipathy"
+ },
+ {
+  "head": "chron(語根)",
+  "meaning": "時間",
+  "example": "chronological, chronic, synchronize, chronicle",
+  "example_ja": "年代順の、慢性の、同時に動かす、年代記",
+  "note": "chronic は「長い時間続く」から。acute「急性の」と対"
+ },
+ {
+  "head": "gen(語根)",
+  "meaning": "生む、生まれ、種類",
+  "example": "generate, genetic, indigenous, degenerate",
+  "example_ja": "生み出す、遺伝の、その土地に固有の、退化する・悪化する",
+  "note": "hydrogen「水素」は「水を生むもの」"
+ },
+ {
+  "head": "rupt(語根)",
+  "meaning": "破る、壊す",
+  "example": "interrupt, erupt, disrupt, rupture",
+  "example_ja": "中断させる、噴火する、混乱させる、破裂",
+  "note": "bankrupt は「両替商の台(bank)が壊された」から「破産した」"
+ },
+ {
+  "head": "struct(語根)",
+  "meaning": "建てる、組み立てる",
+  "example": "construct, infrastructure, destructive, restructure",
+  "example_ja": "建設する、社会基盤、破壊的な、再編する",
+  "note": "instruct は「中に組み立てる」から「教える」"
+ },
+ {
+  "head": "voc / vok(語根)",
+  "meaning": "声、呼ぶ",
+  "example": "vocal, advocate, evoke, provoke",
+  "example_ja": "声の・はっきり意見を言う、主張する・擁護者、呼び起こす、引き起こす・怒らせる",
+  "note": "revoke は「呼び戻す」から「取り消す」"
+ }
+]
