@@ -4,14 +4,16 @@
     python3 build.py
 
 出力:
-    tango.md   読む用(A 多義語・熟語、B 推測語、C 和文英訳の表現)
-    anki.tsv   Anki などに取り込む用(表<TAB>裏<TAB>タグ)
+    tango.md   読む用(A 多義語・熟語、B 推測語、C 和文英訳の表現)。既出のみ
+    anki.tsv   Anki などに取り込む用(表<TAB>裏<TAB>タグ)。既出のみ
+    ../../docs/data.json  単語帳アプリ(GitHub Pages)用。既出+未出(extra/*.json)
 
 A と C の内容は年度別分析で記録した語句そのまま。B の「意味」だけはこのファイルの MEANING で補っている
 (分析データには推測の手がかりしか記録していないため)。
 """
 import collections
 import glob
+import hashlib
 import json
 import os
 import re
@@ -151,10 +153,64 @@ def main():
         for r in rows:
             f.write('\t'.join(x.replace('\t', ' ').replace('\n', ' ') for x in r) + '\n')
 
+    export_app(poly, vocab, ja, count)
     missing = sorted({v['word'] for v in vocab} - set(MEANING))
     print(f'A: 頻出 {len(repeat)} / 多義語 {len(single)} / 熟語 {len(phrase)}  B: {len(vocab)}  C: {len(ja)}  cards: {len(rows)}')
     if missing:
         print('MEANING にない語:', missing)
+
+
+def export_app(poly, vocab, ja, count):
+    """既出(分析データ)と未出(extra/*.json、自作の予想)をまとめて docs/data.json に書く。"""
+    items, ids = [], set()
+
+    def add(deck, src, front, back, **kw):
+        key = f"{deck}|{src}|{front}|{kw.get('where', '')}"
+        it = {'id': hashlib.sha1(key.encode()).hexdigest()[:10], 'deck': deck, 'src': src, 'front': front, 'back': back}
+        it.update({k: v for k, v in kw.items() if v})
+        if it['id'] not in ids:  # 同じ年度・大問で同じ語が 2 回記録されている場合は 1 つにする
+            ids.add(it['id'])
+            items.append(it)
+
+    seen = set()
+    for p in sorted(poly, key=lambda p: (-count[p['key']], p['key'])):
+        if count[p['key']] >= 2:
+            if p['key'] in seen:
+                continue
+            seen.add(p['key'])
+            same = [q for q in poly if q['key'] == p['key']]
+            add('poly' if ' ' not in p['key'] else 'phrase', '既出', p['head'], ' / '.join(dict.fromkeys(q['meaning'] for q in same)),
+                where='、'.join(q['where'] for q in same), hot=True)
+        else:
+            add('phrase' if (' ' in p['key'] or '~' in p['key']) else 'poly', '既出', p['head'], p['meaning'], where=p['where'])
+    for v in vocab:
+        add('infer', '既出', v['word'], MEANING.get(v['word'], ''), clue=v['clue'], cat=clue_type(v['clue']), where=v['where'])
+    for k in sorted(ja, key=lambda k: -int(k['where'][:4])):
+        add('ja', '既出', k['ja'], k['approach'], where=k['where'])
+
+    def extra(name):
+        f = os.path.join(HERE, 'extra', name)
+        return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else []
+
+    have = {(it['deck'], it['front'].lower()) for it in items}
+    for name, deck in [('polysemy.json', 'poly'), ('phrases.json', 'phrase'), ('affixes.json', 'affix'), ('inference.json', 'infer')]:
+        for e in extra(name):
+            if (deck, e['head'].lower()) in have:
+                continue
+            have.add((deck, e['head'].lower()))
+            add(deck, '未出', e['head'], e['meaning'], ex=e.get('example'), exja=e.get('example_ja'),
+                note=e.get('note'), cat=e.get('clue_type'))
+    for e in extra('ja.json'):
+        if ('ja', e['ja'].lower()) in have:
+            continue
+        have.add(('ja', e['ja'].lower()))
+        add('ja', '未出', e['ja'], e['approach'], ex=e.get('example_en'), exja=e.get('example_ja'), cat=e.get('category'))
+
+    out = os.path.join(HERE, '..', '..', 'docs', 'data.json')
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    json.dump({'items': items}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    c = collections.Counter((it['deck'], it['src']) for it in items)
+    print('app:', len(items), dict(sorted(c.items())))
 
 
 if __name__ == '__main__':
