@@ -1,0 +1,1752 @@
+[
+ {
+  "head": "if anything",
+  "meaning": "(否定の後で)むしろ・どちらかと言えば",
+  "example": "The reform did not reduce inequality; if anything, it made matters worse.",
+  "example_ja": "その改革は不平等を減らさなかった。むしろ事態を悪化させた。",
+  "note": "「もし何かあれば」ではない"
+ },
+ {
+  "head": "as it were",
+  "meaning": "いわば",
+  "example": "Language is, as it were, the memory of a whole community.",
+  "example_ja": "言語は、いわば共同体全体の記憶である。",
+  "note": "挿入句。so to speak と同義"
+ },
+ {
+  "head": "so to speak",
+  "meaning": "いわば・言ってみれば",
+  "example": "The brain is, so to speak, constantly rewriting its own history.",
+  "example_ja": "脳は、言ってみれば、自らの歴史を絶えず書き換えている。",
+  "note": "比喩であることを断る挿入"
+ },
+ {
+  "head": "all but ~",
+  "meaning": "ほとんど〜・〜も同然",
+  "example": "The dialect had all but disappeared by the end of the century.",
+  "example_ja": "その方言は世紀末までにほとんど消滅していた。",
+  "note": "名詞の前では「〜以外すべて」の意もある"
+ },
+ {
+  "head": "anything but ~",
+  "meaning": "決して〜ではない",
+  "example": "The process of scientific discovery is anything but straightforward.",
+  "example_ja": "科学的発見の過程は決して単純なものではない。",
+  "note": "nothing but(〜にすぎない)と逆"
+ },
+ {
+  "head": "much less ~",
+  "meaning": "(否定の後で)まして〜ない",
+  "example": "Few people have read the report, much less understood its implications.",
+  "example_ja": "その報告書を読んだ人は少なく、ましてその含意を理解した人はなおさら少ない。",
+  "note": "still less も同じ"
+ },
+ {
+  "head": "nothing short of ~",
+  "meaning": "まさに〜にほかならない",
+  "example": "The recovery of the lost manuscript was nothing short of a miracle.",
+  "example_ja": "失われた写本の発見はまさに奇跡にほかならなかった。",
+  "note": "強調。否定の意味ではない"
+ },
+ {
+  "head": "little short of ~",
+  "meaning": "ほとんど〜に等しい",
+  "example": "To ignore this evidence would be little short of irresponsible.",
+  "example_ja": "この証拠を無視することは無責任も同然であろう。",
+  "note": "nothing short of より一段弱い"
+ },
+ {
+  "head": "short of ~",
+  "meaning": "〜を除いて・〜しない限り",
+  "example": "Short of rewriting the whole constitution, little can be done.",
+  "example_ja": "憲法全体を書き直しでもしない限り、できることはほとんどない。",
+  "note": "文頭で条件を表す"
+ },
+ {
+  "head": "fall short of ~",
+  "meaning": "(期待・基準に)達しない",
+  "example": "The results fell far short of what the theory had predicted.",
+  "example_ja": "結果は理論が予測していたものにはるかに及ばなかった。",
+  "note": ""
+ },
+ {
+  "head": "stop short of doing",
+  "meaning": "〜するまでには至らない",
+  "example": "The report criticizes the policy but stops short of calling for its repeal.",
+  "example_ja": "その報告書は政策を批判しているが、廃止を求めるまでには至っていない。",
+  "note": ""
+ },
+ {
+  "head": "so much so that ~",
+  "meaning": "その程度が甚だしいので〜",
+  "example": "The method became popular, so much so that rival approaches were forgotten.",
+  "example_ja": "その方法は人気を博し、あまりの人気に競合する手法は忘れ去られた。",
+  "note": "前の内容を so で受ける"
+ },
+ {
+  "head": "so much for ~",
+  "meaning": "〜についてはここまで",
+  "example": "So much for the theory; let us now turn to the evidence.",
+  "example_ja": "理論についてはここまでとして、次に証拠に目を向けよう。",
+  "note": "「〜はその程度のものだ」という皮肉の用法もある"
+ },
+ {
+  "head": "for that matter",
+  "meaning": "それを言うなら・ついでに言えば",
+  "example": "Few politicians, or journalists for that matter, understood the technical details.",
+  "example_ja": "その技術的な詳細を理解していた政治家は少なく、さらに言えば記者も少なかった。",
+  "note": "追加して範囲を広げる"
+ },
+ {
+  "head": "what with A and B",
+  "meaning": "AやらBやらで",
+  "example": "What with rising costs and falling demand, many small publishers closed.",
+  "example_ja": "経費の上昇やら需要の減少やらで、多くの小さな出版社が廃業した。",
+  "note": "理由を並べる"
+ },
+ {
+  "head": "not least",
+  "meaning": "とりわけ・特に",
+  "example": "The project failed for many reasons, not least a lack of funding.",
+  "example_ja": "その事業は多くの理由で失敗したが、とりわけ資金不足が大きかった。",
+  "note": "not least because ~ も頻出"
+ },
+ {
+  "head": "be it A or B",
+  "meaning": "AであれBであれ",
+  "example": "Every society, be it ancient or modern, has rules about food.",
+  "example_ja": "古代のものであれ現代のものであれ、どの社会にも食に関する決まりがある。",
+  "note": "whether it be A or B の倒置"
+ },
+ {
+  "head": "to the extent that ~",
+  "meaning": "〜する程度まで・〜する限りにおいて",
+  "example": "A theory is useful only to the extent that it can be tested.",
+  "example_ja": "理論は、検証できる限りにおいてのみ有用である。",
+  "note": ""
+ },
+ {
+  "head": "insofar as ~",
+  "meaning": "〜する限りにおいて",
+  "example": "The comparison is valid insofar as both systems rely on memory.",
+  "example_ja": "その比較は、両方の体系が記憶に依存している限りにおいて妥当である。",
+  "note": "in so far as とも綴る"
+ },
+ {
+  "head": "inasmuch as ~",
+  "meaning": "〜であるからには・〜という点で",
+  "example": "The study is limited inasmuch as it examined only male subjects.",
+  "example_ja": "その研究は、男性の被験者しか調べなかったという点で限界がある。",
+  "note": "理由・限定を表す硬い表現"
+ },
+ {
+  "head": "in that ~",
+  "meaning": "〜という点で",
+  "example": "Humans differ from other primates in that they teach their young deliberately.",
+  "example_ja": "人間は、子に意図的に教えるという点で他の霊長類と異なる。",
+  "note": "「その中に」ではない"
+ },
+ {
+  "head": "except that ~",
+  "meaning": "〜という点を除けば",
+  "example": "The two experiments were identical except that the second used older children.",
+  "example_ja": "二つの実験は、2回目が年長の子どもを対象にした点を除けば同一だった。",
+  "note": ""
+ },
+ {
+  "head": "as opposed to ~",
+  "meaning": "〜とは対照的に・〜ではなく",
+  "example": "The study focuses on spoken, as opposed to written, language.",
+  "example_ja": "その研究は書き言葉ではなく話し言葉に焦点を当てている。",
+  "note": ""
+ },
+ {
+  "head": "as distinct from ~",
+  "meaning": "〜とは別のものとして",
+  "example": "We are concerned here with knowledge as distinct from mere belief.",
+  "example_ja": "ここで問題にしているのは、単なる信念とは区別されるものとしての知識である。",
+  "note": ""
+ },
+ {
+  "head": "as with ~",
+  "meaning": "〜の場合と同様に",
+  "example": "As with any new technology, the early versions were unreliable.",
+  "example_ja": "どんな新技術の場合とも同様に、初期の型は信頼性が低かった。",
+  "note": "文頭に置かれることが多い"
+ },
+ {
+  "head": "as to ~",
+  "meaning": "〜については・〜に関して",
+  "example": "Opinions differ as to whether the manuscript is genuine.",
+  "example_ja": "その写本が本物かどうかについては意見が分かれている。",
+  "note": "as to whether / how など疑問詞節を伴う"
+ },
+ {
+  "head": "as yet",
+  "meaning": "今のところまだ(〜ない)",
+  "example": "There is as yet no agreed definition of consciousness.",
+  "example_ja": "意識についての合意された定義は、今のところまだ存在しない。",
+  "note": "否定文で用いる"
+ },
+ {
+  "head": "as good as ~",
+  "meaning": "〜も同然",
+  "example": "Without regular use, a language is as good as dead.",
+  "example_ja": "日常的に使われなければ、言語は死んだも同然である。",
+  "note": "「〜と同じくらい良い」ではない"
+ },
+ {
+  "head": "as it is",
+  "meaning": "実情は・現状でも",
+  "example": "The archive is already overcrowded as it is.",
+  "example_ja": "その文書館は現状でもすでに手狭である。",
+  "note": "仮定の話と対比して「実際には」の意も"
+ },
+ {
+  "head": "much as S V",
+  "meaning": "〜ではあるけれども",
+  "example": "Much as we admire the theory, we cannot ignore its weaknesses.",
+  "example_ja": "その理論には感心するけれども、その弱点を無視することはできない。",
+  "note": "譲歩。「〜と同じように」の意の場合もある"
+ },
+ {
+  "head": "without so much as doing",
+  "meaning": "〜さえしないで",
+  "example": "The committee rejected the plan without so much as reading the summary.",
+  "example_ja": "委員会は要約を読むことさえせずにその計画を却下した。",
+  "note": "not so much as do「〜さえしない」"
+ },
+ {
+  "head": "in so doing",
+  "meaning": "そうすることで",
+  "example": "The author simplifies the argument and, in so doing, distorts it.",
+  "example_ja": "著者は議論を単純化し、そうすることでそれを歪めている。",
+  "note": "in doing so も同じ"
+ },
+ {
+  "head": "or rather",
+  "meaning": "いやむしろ・より正確には",
+  "example": "The theory was abandoned, or rather quietly forgotten.",
+  "example_ja": "その理論は放棄された、いやむしろ、静かに忘れ去られた。",
+  "note": "直前の表現を言い直す"
+ },
+ {
+  "head": "if any",
+  "meaning": "たとえあるとしても",
+  "example": "There is little evidence, if any, to support this popular belief.",
+  "example_ja": "この通説を裏づける証拠は、たとえあるとしても、ほとんどない。",
+  "note": "few / little とともに用いる"
+ },
+ {
+  "head": "if ever",
+  "meaning": "たとえあるとしても(めったに〜ない)",
+  "example": "Such assumptions are rarely, if ever, stated openly.",
+  "example_ja": "そのような前提は、明言されることがあるとしてもごくまれである。",
+  "note": "seldom / rarely とともに用いる"
+ },
+ {
+  "head": "if at all",
+  "meaning": "たとえそうだとしても",
+  "example": "The change, if it occurred at all, happened very slowly.",
+  "example_ja": "その変化は、仮に起こったとしても、非常にゆっくり進んだ。",
+  "note": "if ~ at all の形にもなる"
+ },
+ {
+  "head": "if only because ~",
+  "meaning": "たとえ〜という理由だけにせよ",
+  "example": "The book deserves attention, if only because it asks unusual questions.",
+  "example_ja": "その本は、風変わりな問いを立てているという理由だけでも注目に値する。",
+  "note": "if only to do「〜するためだけにでも」"
+ },
+ {
+  "head": "if you will",
+  "meaning": "いわば・言ってみれば",
+  "example": "The museum is, if you will, a kind of collective memory.",
+  "example_ja": "博物館は、いわば、一種の集合的記憶である。",
+  "note": "表現を断る挿入句"
+ },
+ {
+  "head": "were it not for ~",
+  "meaning": "もし〜がなければ",
+  "example": "Were it not for writing, most of this knowledge would have vanished.",
+  "example_ja": "もし文字がなかったら、この知識の大半は消えてしまっていただろう。",
+  "note": "if の省略による倒置"
+ },
+ {
+  "head": "but for ~",
+  "meaning": "〜がなければ",
+  "example": "But for a chance discovery, the site would still be unknown.",
+  "example_ja": "ある偶然の発見がなかったら、その遺跡はいまだに知られていないだろう。",
+  "note": "仮定法とともに用いる"
+ },
+ {
+  "head": "what little ~",
+  "meaning": "わずかながらの〜すべて",
+  "example": "What little evidence survives suggests that the city was abandoned suddenly.",
+  "example_ja": "残っているわずかな証拠はどれも、その都市が突然放棄されたことを示している。",
+  "note": "what + 名詞 =「(少ないながら)すべての」"
+ },
+ {
+  "head": "A is to B what C is to D",
+  "meaning": "AとBの関係はCとDの関係に等しい",
+  "example": "Grammar is to language what rules are to a game.",
+  "example_ja": "文法と言語の関係は、規則と試合の関係に等しい。",
+  "note": ""
+ },
+ {
+  "head": "such as it is",
+  "meaning": "大したものではないが",
+  "example": "The evidence, such as it is, points to a much earlier date.",
+  "example_ja": "証拠は、乏しいものではあるが、はるかに早い年代を示している。",
+  "note": "価値や量が十分でないことを断る"
+ },
+ {
+  "head": "such that ~",
+  "meaning": "〜するようなもの(である)",
+  "example": "The structure of the test was such that guessing rarely helped.",
+  "example_ja": "その試験の構造は、当て推量がめったに役立たないようなものだった。",
+  "note": ""
+ },
+ {
+  "head": "that said",
+  "meaning": "とはいえ",
+  "example": "That said, the model does explain a surprising range of cases.",
+  "example_ja": "とはいえ、そのモデルは驚くほど広範な事例を確かに説明する。",
+  "note": "having said that も同じ"
+ },
+ {
+  "head": "be that as it may",
+  "meaning": "それはともかく・いずれにせよ",
+  "example": "Be that as it may, the central question remains unanswered.",
+  "example_ja": "それはともかく、中心的な問いは答えが出ないままである。",
+  "note": "譲歩の定型"
+ },
+ {
+  "head": "suffice it to say that ~",
+  "meaning": "〜と言えば十分だろう",
+  "example": "Suffice it to say that the two scholars never worked together again.",
+  "example_ja": "二人の学者が二度と共同研究をしなかった、と言えば十分だろう。",
+  "note": ""
+ },
+ {
+  "head": "to say nothing of ~",
+  "meaning": "〜は言うまでもなく",
+  "example": "The project demanded enormous time, to say nothing of the expense.",
+  "example_ja": "その事業は、費用は言うまでもなく、膨大な時間を要した。",
+  "note": ""
+ },
+ {
+  "head": "not to mention ~",
+  "meaning": "〜は言うまでもなく",
+  "example": "The task requires patience, not to mention a good knowledge of Latin.",
+  "example_ja": "その作業には、ラテン語の十分な知識は言うまでもなく、忍耐が必要である。",
+  "note": ""
+ },
+ {
+  "head": "by no means",
+  "meaning": "決して〜ない",
+  "example": "It is by no means certain that the trend will continue.",
+  "example_ja": "その傾向が続くかどうかは決して確実ではない。",
+  "note": "「手段」とは無関係"
+ },
+ {
+  "head": "on no account",
+  "meaning": "決して〜ない",
+  "example": "On no account should these findings be applied directly to humans.",
+  "example_ja": "これらの研究結果を人間に直接当てはめることは決してあってはならない。",
+  "note": "文頭に出ると倒置が起こる"
+ },
+ {
+  "head": "not in the least",
+  "meaning": "少しも〜ない",
+  "example": "The author is not in the least troubled by this contradiction.",
+  "example_ja": "著者はこの矛盾を少しも気にしていない。",
+  "note": ""
+ },
+ {
+  "head": "nothing less than ~",
+  "meaning": "まさに〜にほかならない",
+  "example": "What the author proposes is nothing less than a new theory of mind.",
+  "example_ja": "著者が提案しているのは、まさに新しい心の理論にほかならない。",
+  "note": ""
+ },
+ {
+  "head": "no more A than B",
+  "meaning": "Bでないのと同様にAでない",
+  "example": "A dictionary is no more a language than a map is a country.",
+  "example_ja": "地図が国でないのと同様に、辞書は言語ではない。",
+  "note": "両方とも否定される"
+ },
+ {
+  "head": "more A than B",
+  "meaning": "BというよりむしろA",
+  "example": "The final decision was more political than scientific.",
+  "example_ja": "最終的な決定は科学的というよりむしろ政治的なものだった。",
+  "note": "同一物の二つの性質を比べる用法"
+ },
+ {
+  "head": "no doubt ~, but ...",
+  "meaning": "確かに〜だが…",
+  "example": "No doubt the plan has its merits, but the costs are too high.",
+  "example_ja": "確かにその計画には長所があるが、費用が高すぎる。",
+  "note": "譲歩。「疑いなく」で止めない"
+ },
+ {
+  "head": "to be sure",
+  "meaning": "確かに(〜だが)",
+  "example": "The theory has its critics, to be sure, but none offers an alternative.",
+  "example_ja": "確かにその理論には批判者がいるが、代案を示す者はいない。",
+  "note": "譲歩。後に but が続く"
+ },
+ {
+  "head": "It is true (that) ~, but ...",
+  "meaning": "確かに〜だが…",
+  "example": "It is true that prices fell, but wages fell even faster.",
+  "example_ja": "確かに物価は下がったが、賃金はそれ以上の速さで下がった。",
+  "note": "譲歩の定型"
+ },
+ {
+  "head": "granted (that) ~",
+  "meaning": "仮に〜だとしても・〜は認めるとして",
+  "example": "Granted that the data are incomplete, the overall trend is still clear.",
+  "example_ja": "データが不完全であることは認めるとしても、全体の傾向はなお明らかである。",
+  "note": ""
+ },
+ {
+  "head": "given (that) ~",
+  "meaning": "〜を考慮すると・〜である以上",
+  "example": "Given that resources are limited, some form of selection is unavoidable.",
+  "example_ja": "資源が限られている以上、何らかの形の選別は避けられない。",
+  "note": "a given ~(ある特定の)と区別"
+ },
+ {
+  "head": "provided (that) ~",
+  "meaning": "〜という条件で・〜しさえすれば",
+  "example": "The method works well, provided that the sample is large enough.",
+  "example_ja": "その方法は、標本が十分に大きければうまく機能する。",
+  "note": ""
+ },
+ {
+  "head": "for all we know",
+  "meaning": "よくは知らないが・もしかすると",
+  "example": "For all we know, the original version may have been much longer.",
+  "example_ja": "もしかすると、原典ははるかに長かったのかもしれない。",
+  "note": "「知る限りでは」ではない"
+ },
+ {
+  "head": "in any event",
+  "meaning": "いずれにせよ",
+  "example": "In any event, the experiment could not be repeated.",
+  "example_ja": "いずれにせよ、その実験を再現することはできなかった。",
+  "note": "at any rate / in any case と同義"
+ },
+ {
+  "head": "at any rate",
+  "meaning": "ともかく・少なくとも",
+  "example": "The theory is elegant, or at any rate simpler than its rivals.",
+  "example_ja": "その理論は洗練されている、あるいは少なくとも競合する理論より単純である。",
+  "note": "前言をより確かな形に言い直す"
+ },
+ {
+  "head": "in itself",
+  "meaning": "それ自体としては",
+  "example": "The discovery was not important in itself, but it opened new questions.",
+  "example_ja": "その発見はそれ自体としては重要ではなかったが、新たな問いを開いた。",
+  "note": "in and of itself も同じ"
+ },
+ {
+  "head": "per se",
+  "meaning": "それ自体は",
+  "example": "The problem is not technology per se but the use we make of it.",
+  "example_ja": "問題は技術それ自体ではなく、私たちによるその使い方である。",
+  "note": "ラテン語由来。in itself と同義"
+ },
+ {
+  "head": "in its own right",
+  "meaning": "それ自体の価値で・独自に",
+  "example": "Translation deserves to be studied as an art in its own right.",
+  "example_ja": "翻訳は、それ自体独立した一つの技芸として研究されるに値する。",
+  "note": ""
+ },
+ {
+  "head": "for its own sake",
+  "meaning": "それ自体のために",
+  "example": "Knowledge was pursued for its own sake, not for any practical benefit.",
+  "example_ja": "知識は実用的な利益のためではなく、それ自体のために追求された。",
+  "note": ""
+ },
+ {
+  "head": "for the sake of argument",
+  "meaning": "議論を進めるために仮に",
+  "example": "Let us assume, for the sake of argument, that the figures are accurate.",
+  "example_ja": "議論を進めるために、仮にその数値が正確だとしてみよう。",
+  "note": ""
+ },
+ {
+  "head": "in effect",
+  "meaning": "事実上・実質的には",
+  "example": "The new rule was, in effect, a ban on independent research.",
+  "example_ja": "新しい規則は、事実上、独立した研究の禁止であった。",
+  "note": "「効力のある」の意もある"
+ },
+ {
+  "head": "in principle",
+  "meaning": "原理的には・原則として",
+  "example": "In principle, every step of the proof can be checked by a machine.",
+  "example_ja": "原理的には、その証明のあらゆる段階を機械で検証できる。",
+  "note": "「実際には別だが」の含みを持つことが多い"
+ },
+ {
+  "head": "at large",
+  "meaning": "全体としての・一般の",
+  "example": "Such views were not shared by society at large.",
+  "example_ja": "そのような見方は社会全般には共有されていなかった。",
+  "note": "名詞の後に置く。「逃亡中で」の意もある"
+ },
+ {
+  "head": "in part",
+  "meaning": "部分的には・ある程度は",
+  "example": "The decline was caused in part by changes in the climate.",
+  "example_ja": "その衰退は、ある程度は気候の変化によって引き起こされた。",
+  "note": ""
+ },
+ {
+  "head": "in no small part",
+  "meaning": "少なからず・大いに",
+  "example": "The success of the theory was due in no small part to luck.",
+  "example_ja": "その理論の成功は、少なからず運によるものだった。",
+  "note": "二重否定的な強調"
+ },
+ {
+  "head": "to a degree",
+  "meaning": "ある程度は",
+  "example": "Every translation is, to a degree, an act of interpretation.",
+  "example_ja": "どんな翻訳も、ある程度は解釈という行為である。",
+  "note": ""
+ },
+ {
+  "head": "in due course",
+  "meaning": "やがて・しかるべき時に",
+  "example": "The hypothesis was in due course confirmed by independent researchers.",
+  "example_ja": "その仮説はやがて、別の研究者たちによって確認された。",
+  "note": ""
+ },
+ {
+  "head": "in the course of ~",
+  "meaning": "〜の過程で・〜の間に",
+  "example": "In the course of the investigation, several earlier errors were discovered.",
+  "example_ja": "その調査の過程で、以前の誤りがいくつか発見された。",
+  "note": ""
+ },
+ {
+  "head": "in the wake of ~",
+  "meaning": "〜の結果として・〜に続いて",
+  "example": "In the wake of the scandal, public trust in science fell sharply.",
+  "example_ja": "その不祥事の後、科学に対する社会の信頼は急落した。",
+  "note": ""
+ },
+ {
+  "head": "in the face of ~",
+  "meaning": "〜に直面して・〜にもかかわらず",
+  "example": "The theory survived in the face of mounting contrary evidence.",
+  "example_ja": "その理論は、増え続ける反証にもかかわらず生き残った。",
+  "note": ""
+ },
+ {
+  "head": "in (the) light of ~",
+  "meaning": "〜を考慮して・〜に照らして",
+  "example": "The original estimate was revised in the light of new information.",
+  "example_ja": "当初の見積もりは新しい情報に照らして修正された。",
+  "note": ""
+ },
+ {
+  "head": "in view of ~",
+  "meaning": "〜を考慮して",
+  "example": "In view of these difficulties, the committee postponed its decision.",
+  "example_ja": "これらの困難を考慮して、委員会は決定を延期した。",
+  "note": ""
+ },
+ {
+  "head": "with a view to doing",
+  "meaning": "〜する目的で",
+  "example": "The survey was conducted with a view to improving science education.",
+  "example_ja": "その調査は理科教育を改善する目的で行われた。",
+  "note": "to の後は動名詞"
+ },
+ {
+  "head": "on the part of ~",
+  "meaning": "〜の側の・〜による",
+  "example": "The delay reflects a lack of interest on the part of publishers.",
+  "example_ja": "その遅れは、出版社側の関心の欠如を反映している。",
+  "note": ""
+ },
+ {
+  "head": "on the grounds that ~",
+  "meaning": "〜という理由で",
+  "example": "The proposal was rejected on the grounds that it was too costly.",
+  "example_ja": "その提案は、費用がかかりすぎるという理由で却下された。",
+  "note": ""
+ },
+ {
+  "head": "by virtue of ~",
+  "meaning": "〜のおかげで・〜の理由で",
+  "example": "Certain rights belong to us simply by virtue of being human.",
+  "example_ja": "ある種の権利は、人間であるというだけの理由で私たちに備わっている。",
+  "note": ""
+ },
+ {
+  "head": "by way of ~",
+  "meaning": "〜として・〜のつもりで",
+  "example": "By way of illustration, consider the case of medieval trade.",
+  "example_ja": "例示として、中世の交易の事例を考えてみよう。",
+  "note": "「〜を経由して」の意もある"
+ },
+ {
+  "head": "for want of ~",
+  "meaning": "〜が不足して・〜がないので",
+  "example": "The project was abandoned for want of reliable data.",
+  "example_ja": "その事業は信頼できるデータがないために放棄された。",
+  "note": "want は「欠乏」"
+ },
+ {
+  "head": "lest S (should) do",
+  "meaning": "〜しないように・〜するといけないので",
+  "example": "The terms must be defined carefully lest the argument be misunderstood.",
+  "example_ja": "議論が誤解されないように、用語は注意深く定義されなければならない。",
+  "note": "節内は原形または should"
+ },
+ {
+  "head": "with respect to ~",
+  "meaning": "〜に関して",
+  "example": "The two groups differed sharply with respect to their attitudes toward risk.",
+  "example_ja": "二つの集団は、危険に対する態度に関して大きく異なっていた。",
+  "note": ""
+ },
+ {
+  "head": "in keeping with ~",
+  "meaning": "〜と一致して・〜に沿って",
+  "example": "In keeping with tradition, the ceremony was conducted in Latin.",
+  "example_ja": "伝統に従って、その儀式はラテン語で執り行われた。",
+  "note": ""
+ },
+ {
+  "head": "in line with ~",
+  "meaning": "〜と一致して・〜に沿って",
+  "example": "These findings are in line with the results of earlier studies.",
+  "example_ja": "これらの研究結果は、先行研究の結果と一致している。",
+  "note": ""
+ },
+ {
+  "head": "at odds with ~",
+  "meaning": "〜と食い違って・対立して",
+  "example": "The official account is at odds with the testimony of several witnesses.",
+  "example_ja": "公式の説明は、数人の目撃者の証言と食い違っている。",
+  "note": ""
+ },
+ {
+  "head": "at variance with ~",
+  "meaning": "〜と矛盾して・食い違って",
+  "example": "His later statements are at variance with what he wrote at the time.",
+  "example_ja": "彼の後年の発言は、当時彼が書いたことと矛盾している。",
+  "note": ""
+ },
+ {
+  "head": "hand in hand with ~",
+  "meaning": "〜と密接に関連して",
+  "example": "Economic growth has often gone hand in hand with environmental damage.",
+  "example_ja": "経済成長はしばしば環境破壊と表裏一体で進んできた。",
+  "note": "go hand in hand の形が多い"
+ },
+ {
+  "head": "notwithstanding ~",
+  "meaning": "〜にもかかわらず",
+  "example": "Notwithstanding these objections, the theory remains widely accepted.",
+  "example_ja": "これらの反論にもかかわらず、その理論は依然として広く受け入れられている。",
+  "note": "名詞の後に置くこともある"
+ },
+ {
+  "head": "albeit ~",
+  "meaning": "〜ではあるが",
+  "example": "The reform was a success, albeit a limited and temporary one.",
+  "example_ja": "その改革は、限定的で一時的なものではあったが、成功だった。",
+  "note": "発音は /ɔːlbíːɪt/。語句をつなぐ"
+ },
+ {
+  "head": "whereby ~",
+  "meaning": "それによって〜する(ところの)",
+  "example": "They devised a system whereby each member could vote in secret.",
+  "example_ja": "彼らは、各構成員が秘密に投票できる仕組みを考案した。",
+  "note": "= by which。関係副詞"
+ },
+ {
+  "head": "thereby doing",
+  "meaning": "それによって〜する",
+  "example": "The dam flooded the valley, thereby destroying dozens of ancient sites.",
+  "example_ja": "ダムは谷を水没させ、それによって数十の古代遺跡を破壊した。",
+  "note": "分詞構文の前に置かれる"
+ },
+ {
+  "head": "hence ~",
+  "meaning": "それゆえ〜が生じる・だから〜なのだ",
+  "example": "The evidence was incomplete; hence the caution of the final report.",
+  "example_ja": "証拠は不完全だった。最終報告書が慎重なのはそのためである。",
+  "note": "名詞句だけを伴う用法"
+ },
+ {
+  "head": "A and B alike",
+  "meaning": "AもBも同様に",
+  "example": "The decision was criticized by supporters and opponents alike.",
+  "example_ja": "その決定は支持者からも反対者からも同様に批判された。",
+  "note": ""
+ },
+ {
+  "head": "nor + 助動詞 + S",
+  "meaning": "〜もまた…ない",
+  "example": "The theory cannot explain this result, nor can any of its rivals.",
+  "example_ja": "その理論はこの結果を説明できず、競合する理論のどれにもできない。",
+  "note": "倒置が起こる"
+ },
+ {
+  "head": "only when ~ + 倒置",
+  "meaning": "〜して初めて…する",
+  "example": "Only when the archives were opened did the full story become known.",
+  "example_ja": "公文書館が公開されて初めて、事の全容が知られるようになった。",
+  "note": "主節が疑問文の語順になる"
+ },
+ {
+  "head": "little + 倒置",
+  "meaning": "少しも〜ない",
+  "example": "Little did the inventors imagine how their device would be used.",
+  "example_ja": "発明者たちは、自分たちの装置がどう使われるかを夢にも思わなかった。",
+  "note": "「少しは〜した」ではない"
+ },
+ {
+  "head": "never ~ without doing",
+  "meaning": "〜すれば必ず…する",
+  "example": "He never wrote a paper without consulting the original sources.",
+  "example_ja": "彼は論文を書くときは必ず原典に当たった。",
+  "note": "二重否定"
+ },
+ {
+  "head": "cannot ~ too ...",
+  "meaning": "いくら〜してもしすぎることはない",
+  "example": "The importance of this distinction cannot be stressed too strongly.",
+  "example_ja": "この区別の重要性は、いくら強調してもしすぎることはない。",
+  "note": "否定に訳さない"
+ },
+ {
+  "head": "cannot but do",
+  "meaning": "〜せざるをえない",
+  "example": "One cannot but admire the patience with which the data were collected.",
+  "example_ja": "そのデータが集められた際の忍耐強さには感心せざるをえない。",
+  "note": "cannot help doing と同義"
+ },
+ {
+  "head": "there is no doing",
+  "meaning": "〜することはできない",
+  "example": "There is no denying that the internet has changed how we read.",
+  "example_ja": "インターネットが私たちの読み方を変えたことは否定できない。",
+  "note": ""
+ },
+ {
+  "head": "there is more to A than B",
+  "meaning": "AにはB以上のものがある",
+  "example": "There is more to intelligence than the ability to solve puzzles.",
+  "example_ja": "知能には、パズルを解く能力以上のものがある。",
+  "note": ""
+ },
+ {
+  "head": "it is not until ~ that ...",
+  "meaning": "〜して初めて…する",
+  "example": "It was not until the 1950s that the structure of DNA was understood.",
+  "example_ja": "1950年代になって初めて、DNAの構造が理解された。",
+  "note": ""
+ },
+ {
+  "head": "It is one thing to do; it is another to do",
+  "meaning": "〜するのと…するのは別のことだ",
+  "example": "It is one thing to collect data; it is quite another to interpret them.",
+  "example_ja": "データを集めることと、それを解釈することはまったく別のことである。",
+  "note": ""
+ },
+ {
+  "head": "it stands to reason that ~",
+  "meaning": "〜は理にかなっている・当然だ",
+  "example": "It stands to reason that larger samples give more reliable results.",
+  "example_ja": "標本が大きいほど信頼できる結果が得られるのは当然である。",
+  "note": ""
+ },
+ {
+  "head": "remain to be done",
+  "meaning": "まだ〜されていない",
+  "example": "Whether the same pattern holds elsewhere remains to be seen.",
+  "example_ja": "同じ傾向がほかの場所でも成り立つかどうかは、まだわからない。",
+  "note": "remain to be seen「まだわからない」"
+ },
+ {
+  "head": "it is no accident that ~",
+  "meaning": "〜は偶然ではない",
+  "example": "It is no accident that writing first appeared in large trading cities.",
+  "example_ja": "文字が最初に大きな交易都市に現れたのは偶然ではない。",
+  "note": ""
+ },
+ {
+  "head": "it is all very well to do, but ...",
+  "meaning": "〜するのは結構だが…",
+  "example": "It is all very well to criticize, but no one has proposed an alternative.",
+  "example_ja": "批判するのは結構だが、誰も代案を出していない。",
+  "note": "不満・留保を表す"
+ },
+ {
+  "head": "(the) chances are (that) ~",
+  "meaning": "おそらく〜だろう",
+  "example": "Chances are that most of these languages will vanish within a century.",
+  "example_ja": "おそらく、これらの言語の大半は一世紀以内に消滅するだろう。",
+  "note": ""
+ },
+ {
+  "head": "the fact remains that ~",
+  "meaning": "〜という事実に変わりはない",
+  "example": "The fact remains that no one has reproduced the original result.",
+  "example_ja": "誰も当初の結果を再現できていないという事実に変わりはない。",
+  "note": "譲歩の後で用いる"
+ },
+ {
+  "head": "to say the least",
+  "meaning": "控えめに言っても",
+  "example": "The evidence for this claim is, to say the least, rather thin.",
+  "example_ja": "この主張の証拠は、控えめに言っても、かなり乏しい。",
+  "note": ""
+ },
+ {
+  "head": "to put it another way",
+  "meaning": "別の言い方をすれば",
+  "example": "To put it another way, memory is a process rather than a store.",
+  "example_ja": "別の言い方をすれば、記憶は貯蔵庫ではなく過程である。",
+  "note": ""
+ },
+ {
+  "head": "in retrospect",
+  "meaning": "振り返ってみると",
+  "example": "In retrospect, the warning signs had been visible for years.",
+  "example_ja": "振り返ってみると、警告の兆候は何年も前から見えていた。",
+  "note": ""
+ },
+ {
+  "head": "with hindsight",
+  "meaning": "後から振り返ると",
+  "example": "With hindsight, it is easy to see where the planners went wrong.",
+  "example_ja": "後から振り返れば、立案者たちがどこで誤ったかを見てとるのはたやすい。",
+  "note": "with the benefit of hindsight とも"
+ },
+ {
+  "head": "on closer inspection",
+  "meaning": "詳しく調べてみると",
+  "example": "On closer inspection, the two cases are less similar than they seem.",
+  "example_ja": "詳しく調べてみると、二つの事例は見かけほど似ていない。",
+  "note": "on closer examination も同じ"
+ },
+ {
+  "head": "to the contrary",
+  "meaning": "それとは反対の(に)",
+  "example": "Despite much evidence to the contrary, the myth still persists.",
+  "example_ja": "それとは反対の証拠が多くあるにもかかわらず、その神話はいまだに根強い。",
+  "note": "名詞の後に置く。on the contrary と区別"
+ },
+ {
+  "head": "for the most part",
+  "meaning": "大部分は・たいていは",
+  "example": "The early settlers were, for the most part, farmers and fishermen.",
+  "example_ja": "初期の入植者は、大部分が農民と漁師だった。",
+  "note": ""
+ },
+ {
+  "head": "at once A and B",
+  "meaning": "Aであると同時にBでもある",
+  "example": "The novel is at once a love story and a political satire.",
+  "example_ja": "その小説は恋愛物語であると同時に政治風刺でもある。",
+  "note": "「すぐに」ではない"
+ },
+ {
+  "head": "at best",
+  "meaning": "せいぜい・よくても",
+  "example": "The evidence for the claim is at best inconclusive.",
+  "example_ja": "その主張の証拠は、よくても決定的とは言えない。",
+  "note": "at worst「最悪でも」"
+ },
+ {
+  "head": "at length",
+  "meaning": "詳細に・長々と",
+  "example": "The author discusses this problem at length in the third chapter.",
+  "example_ja": "著者は第3章でこの問題を詳しく論じている。",
+  "note": "文頭では「ついに」の意が多い"
+ },
+ {
+  "head": "at issue",
+  "meaning": "問題となっている・論争中の",
+  "example": "The point at issue is whether the test measures anything real.",
+  "example_ja": "問題となっている点は、その検査が何か実在するものを測っているかどうかである。",
+  "note": "名詞の後に置く"
+ },
+ {
+  "head": "at the same time",
+  "meaning": "それでもやはり・とはいえ",
+  "example": "The risks are real; at the same time, they should not be exaggerated.",
+  "example_ja": "危険は現実のものである。とはいえ、誇張すべきではない。",
+  "note": "「同時に」と訳すと譲歩が出ない"
+ },
+ {
+  "head": "at the heart of ~",
+  "meaning": "〜の核心に",
+  "example": "The question of trust lies at the heart of the whole debate.",
+  "example_ja": "信頼という問題が、その論争全体の核心にある。",
+  "note": ""
+ },
+ {
+  "head": "of necessity",
+  "meaning": "必然的に・やむをえず",
+  "example": "Any account of so large a subject must of necessity be selective.",
+  "example_ja": "これほど大きな主題についての記述は、必然的に取捨選択せざるをえない。",
+  "note": ""
+ },
+ {
+  "head": "out of proportion to ~",
+  "meaning": "〜と不釣り合いなほど",
+  "example": "The public reaction was out of all proportion to the actual risk.",
+  "example_ja": "世間の反応は、実際の危険とはまったく不釣り合いなほど大きかった。",
+  "note": "out of all proportion と強調することも"
+ },
+ {
+  "head": "to the effect that ~",
+  "meaning": "〜という趣旨の",
+  "example": "He left a note to the effect that the experiment had failed.",
+  "example_ja": "彼は実験が失敗したという趣旨のメモを残した。",
+  "note": ""
+ },
+ {
+  "head": "to the point",
+  "meaning": "要領を得た・適切な",
+  "example": "Her reply to the critics was brief and to the point.",
+  "example_ja": "批判者たちに対する彼女の返答は簡潔で要領を得ていた。",
+  "note": ""
+ },
+ {
+  "head": "beside the point",
+  "meaning": "的外れの・無関係の",
+  "example": "Whether the story is literally true is beside the point.",
+  "example_ja": "その話が文字どおり真実かどうかは問題ではない。",
+  "note": ""
+ },
+ {
+  "head": "to no avail",
+  "meaning": "無駄に・効果なく",
+  "example": "Scholars searched for the missing volumes for decades, but to no avail.",
+  "example_ja": "学者たちは失われた巻を数十年探したが、無駄だった。",
+  "note": ""
+ },
+ {
+  "head": "to this end",
+  "meaning": "この目的のために",
+  "example": "To this end, the team interviewed more than two hundred farmers.",
+  "example_ja": "この目的のために、チームは200人を超える農民に聞き取りを行った。",
+  "note": "end は「目的」"
+ },
+ {
+  "head": "an end in itself",
+  "meaning": "それ自体が目的であるもの",
+  "example": "For these scholars, collecting facts had become an end in itself.",
+  "example_ja": "これらの学者にとって、事実を集めることはそれ自体が目的になっていた。",
+  "note": "a means to an end と対比"
+ },
+ {
+  "head": "up to a point",
+  "meaning": "ある程度までは",
+  "example": "The comparison with a computer is useful, but only up to a point.",
+  "example_ja": "コンピュータとの比較は有用だが、それはある程度までにすぎない。",
+  "note": ""
+ },
+ {
+  "head": "a case in point",
+  "meaning": "好例・適例",
+  "example": "The history of the potato in Europe is a case in point.",
+  "example_ja": "ヨーロッパにおけるジャガイモの歴史がその好例である。",
+  "note": ""
+ },
+ {
+  "head": "to all intents and purposes",
+  "meaning": "事実上・実質的には",
+  "example": "By 1900 the old trade routes were, to all intents and purposes, abandoned.",
+  "example_ja": "1900年までに、古い交易路は事実上放棄されていた。",
+  "note": ""
+ },
+ {
+  "head": "by design",
+  "meaning": "意図的に・計画的に",
+  "example": "The ambiguity in the text is there by design, not by accident.",
+  "example_ja": "その文章の曖昧さは、偶然ではなく意図的にそこにある。",
+  "note": "by accident と対"
+ },
+ {
+  "head": "on balance",
+  "meaning": "すべてを考慮すると",
+  "example": "On balance, the benefits of the reform were greater than its costs.",
+  "example_ja": "すべてを考慮すると、その改革の利益は費用より大きかった。",
+  "note": ""
+ },
+ {
+  "head": "on the face of it",
+  "meaning": "一見したところ",
+  "example": "On the face of it, the two proposals look almost identical.",
+  "example_ja": "一見したところ、二つの提案はほとんど同じに見える。",
+  "note": "実際は違うという含み"
+ },
+ {
+  "head": "come to terms with ~",
+  "meaning": "(困難な事実を)受け入れる・折り合いをつける",
+  "example": "It took the nation decades to come to terms with its defeat.",
+  "example_ja": "その国が敗戦を受け入れるには数十年かかった。",
+  "note": ""
+ },
+ {
+  "head": "have yet to do",
+  "meaning": "まだ〜していない",
+  "example": "Researchers have yet to find a reliable way of measuring creativity.",
+  "example_ja": "研究者たちは創造性を測る信頼できる方法をまだ見つけていない。",
+  "note": "否定語がないが否定の意味"
+ },
+ {
+  "head": "take account of ~",
+  "meaning": "〜を考慮に入れる",
+  "example": "Any serious theory must take account of these exceptions.",
+  "example_ja": "まともな理論なら、これらの例外を考慮に入れなければならない。",
+  "note": ""
+ },
+ {
+  "head": "account for ~",
+  "meaning": "(割合を)占める",
+  "example": "Agriculture accounts for nearly a third of global emissions.",
+  "example_ja": "農業は世界全体の排出量のほぼ3分の1を占めている。",
+  "note": "「説明する」「〜の原因となる」の意もある"
+ },
+ {
+  "head": "be subject to ~",
+  "meaning": "〜を受けやすい・〜に左右される",
+  "example": "All such estimates are subject to a considerable margin of error.",
+  "example_ja": "そのような推定値はすべて、かなりの誤差を伴いうる。",
+  "note": "subject A to B と区別"
+ },
+ {
+  "head": "be a function of ~",
+  "meaning": "〜によって決まる・〜次第である",
+  "example": "Success in school is partly a function of family background.",
+  "example_ja": "学校での成功は、ある程度は家庭環境によって決まる。",
+  "note": "function は「関数」"
+ },
+ {
+  "head": "be contingent on ~",
+  "meaning": "〜次第である・〜を条件とする",
+  "example": "Further funding is contingent on the success of the first trial.",
+  "example_ja": "追加の資金は最初の試験の成功を条件としている。",
+  "note": ""
+ },
+ {
+  "head": "hinge on ~",
+  "meaning": "〜にかかっている・〜次第である",
+  "example": "The whole argument hinges on a single disputed passage.",
+  "example_ja": "議論全体が、解釈の分かれるたった一つの一節にかかっている。",
+  "note": ""
+ },
+ {
+  "head": "turn on ~",
+  "meaning": "〜にかかっている・〜を中心に展開する",
+  "example": "The case turned on the meaning of a single word.",
+  "example_ja": "その訴訟は、たった一つの語の意味にかかっていた。",
+  "note": "「スイッチを入れる」ではない"
+ },
+ {
+  "head": "rest on ~",
+  "meaning": "〜に基づいている・依拠している",
+  "example": "The entire theory rests on an assumption that has never been tested.",
+  "example_ja": "その理論全体が、一度も検証されたことのない前提に基づいている。",
+  "note": ""
+ },
+ {
+  "head": "rest with ~",
+  "meaning": "(責任・決定権が)〜にある",
+  "example": "The final decision rests with the editors of the journal.",
+  "example_ja": "最終的な決定権はその学術誌の編集者にある。",
+  "note": ""
+ },
+ {
+  "head": "be bound up with ~",
+  "meaning": "〜と密接に結びついている",
+  "example": "The history of the language is bound up with that of the church.",
+  "example_ja": "その言語の歴史は教会の歴史と密接に結びついている。",
+  "note": ""
+ },
+ {
+  "head": "be at pains to do",
+  "meaning": "〜しようと苦心する・わざわざ〜する",
+  "example": "The author is at pains to distinguish her view from earlier theories.",
+  "example_ja": "著者は自分の見解を以前の理論と区別しようと苦心している。",
+  "note": "take pains to do も同じ"
+ },
+ {
+  "head": "be meant to do",
+  "meaning": "〜することになっている・〜するためのものだ",
+  "example": "The survey was meant to measure attitudes, not actual behavior.",
+  "example_ja": "その調査は実際の行動ではなく態度を測るためのものだった。",
+  "note": ""
+ },
+ {
+  "head": "be true of ~",
+  "meaning": "〜に当てはまる",
+  "example": "What is true of individuals is not always true of groups.",
+  "example_ja": "個人に当てはまることが、常に集団に当てはまるとは限らない。",
+  "note": ""
+ },
+ {
+  "head": "be nothing if not ~",
+  "meaning": "何よりもまず〜だ・実に〜だ",
+  "example": "The author is nothing if not thorough in her use of sources.",
+  "example_ja": "その著者は、史料の扱いに関しては実に徹底している。",
+  "note": "否定に訳さない"
+ },
+ {
+  "head": "all the more ~ for ...",
+  "meaning": "…のためにいっそう〜",
+  "example": "The achievement is all the more remarkable for having been made alone.",
+  "example_ja": "その業績は、独力で成し遂げられたがゆえにいっそう注目に値する。",
+  "note": "because 節が続く形もある"
+ },
+ {
+  "head": "none the + 比較級 (for ~)",
+  "meaning": "(〜だからといって)少しも…ない",
+  "example": "The theory is none the worse for being simple.",
+  "example_ja": "その理論は、単純だからといって少しも劣るものではない。",
+  "note": ""
+ },
+ {
+  "head": "know better than to do",
+  "meaning": "〜するほど愚かではない",
+  "example": "Experienced editors know better than to trust a single source.",
+  "example_ja": "経験を積んだ編集者は、単一の情報源を信用するほど愚かではない。",
+  "note": ""
+ },
+ {
+  "head": "make much of ~",
+  "meaning": "〜を重視する・大げさに扱う",
+  "example": "Too much has been made of the differences between the two schools.",
+  "example_ja": "二つの学派の違いはあまりにも強調されすぎてきた。",
+  "note": "make little of「軽視する」"
+ },
+ {
+  "head": "make allowance(s) for ~",
+  "meaning": "〜を考慮に入れる・大目に見る",
+  "example": "Even when we make allowances for inflation, the increase is striking.",
+  "example_ja": "物価上昇を考慮に入れても、その増加は際立っている。",
+  "note": ""
+ },
+ {
+  "head": "make sense of ~",
+  "meaning": "〜を理解する・〜の意味をつかむ",
+  "example": "Children use stories to make sense of the world around them.",
+  "example_ja": "子どもは物語を使って身の回りの世界を理解する。",
+  "note": "make sense(意味をなす)と区別"
+ },
+ {
+  "head": "make a case for ~",
+  "meaning": "〜を支持する論を張る",
+  "example": "The book makes a strong case for teaching philosophy in schools.",
+  "example_ja": "その本は学校で哲学を教えることを強く主張している。",
+  "note": ""
+ },
+ {
+  "head": "give way to ~",
+  "meaning": "〜に取って代わられる・屈する",
+  "example": "Oral tradition gradually gave way to the written word.",
+  "example_ja": "口承の伝統は次第に書き言葉に取って代わられた。",
+  "note": ""
+ },
+ {
+  "head": "give rise to ~",
+  "meaning": "〜を引き起こす・生じさせる",
+  "example": "The new evidence gave rise to a number of competing theories.",
+  "example_ja": "その新しい証拠はいくつもの競合する理論を生んだ。",
+  "note": ""
+ },
+ {
+  "head": "give A pause",
+  "meaning": "Aをためらわせる・考え込ませる",
+  "example": "These figures should give pause to anyone who favors rapid reform.",
+  "example_ja": "これらの数値を見れば、急速な改革を支持する人は誰でも立ち止まって考えるはずだ。",
+  "note": "give pause to A の形も"
+ },
+ {
+  "head": "take issue with ~",
+  "meaning": "〜に異議を唱える",
+  "example": "Several reviewers took issue with the author's use of statistics.",
+  "example_ja": "数人の書評者が著者の統計の使い方に異議を唱えた。",
+  "note": ""
+ },
+ {
+  "head": "take on ~",
+  "meaning": "(性質・意味を)帯びる",
+  "example": "In this context the word takes on a quite different meaning.",
+  "example_ja": "この文脈では、その語はまったく違う意味を帯びる。",
+  "note": "「引き受ける」の意もある"
+ },
+ {
+  "head": "take ~ at face value",
+  "meaning": "〜を額面どおりに受け取る",
+  "example": "Such official statistics should never be taken at face value.",
+  "example_ja": "そのような公式統計は決して額面どおりに受け取るべきではない。",
+  "note": ""
+ },
+ {
+  "head": "take hold",
+  "meaning": "定着する・根づく",
+  "example": "The idea took hold only after the war had ended.",
+  "example_ja": "その考えは、戦争が終わってからようやく定着した。",
+  "note": ""
+ },
+ {
+  "head": "take precedence over ~",
+  "meaning": "〜より優先される",
+  "example": "In wartime, security tends to take precedence over individual freedom.",
+  "example_ja": "戦時には、安全が個人の自由より優先されがちである。",
+  "note": ""
+ },
+ {
+  "head": "come into play",
+  "meaning": "作用し始める・関わってくる",
+  "example": "Other factors come into play when the decision affects one's own family.",
+  "example_ja": "その決定が自分の家族に影響する場合には、別の要因が関わってくる。",
+  "note": ""
+ },
+ {
+  "head": "come into being",
+  "meaning": "生じる・誕生する",
+  "example": "Nobody knows exactly when the custom came into being.",
+  "example_ja": "その慣習がいつ生まれたのかを正確に知る者はいない。",
+  "note": ""
+ },
+ {
+  "head": "come to light",
+  "meaning": "明るみに出る",
+  "example": "The error came to light only when the data were reanalyzed.",
+  "example_ja": "その誤りは、データが再分析されて初めて明るみに出た。",
+  "note": ""
+ },
+ {
+  "head": "come at a price",
+  "meaning": "代償を伴う",
+  "example": "Greater efficiency often comes at a price in human terms.",
+  "example_ja": "効率の向上は、人間の面でしばしば代償を伴う。",
+  "note": "come at a cost も同じ"
+ },
+ {
+  "head": "come down to ~",
+  "meaning": "結局〜に帰着する",
+  "example": "In the end, the dispute comes down to a question of definition.",
+  "example_ja": "結局のところ、その論争は定義の問題に帰着する。",
+  "note": ""
+ },
+ {
+  "head": "boil down to ~",
+  "meaning": "要するに〜ということになる",
+  "example": "The many objections boil down to a single complaint about cost.",
+  "example_ja": "数多くの反対意見は、要するに費用についての一つの不満に帰着する。",
+  "note": ""
+ },
+ {
+  "head": "go un-p.p.",
+  "meaning": "〜されないままである",
+  "example": "For years the warnings of the engineers went unheeded.",
+  "example_ja": "何年もの間、技術者たちの警告は顧みられないままだった。",
+  "note": "go unnoticed / unchallenged など"
+ },
+ {
+  "head": "run counter to ~",
+  "meaning": "〜に反する・逆行する",
+  "example": "The results run counter to what most economists had assumed.",
+  "example_ja": "その結果は、大半の経済学者が想定していたことに反する。",
+  "note": ""
+ },
+ {
+  "head": "fall back on ~",
+  "meaning": "(最後の手段として)〜に頼る",
+  "example": "When the theory fails, its defenders fall back on vague metaphors.",
+  "example_ja": "その理論が行き詰まると、擁護者たちは曖昧な比喩に頼る。",
+  "note": ""
+ },
+ {
+  "head": "fall into ~",
+  "meaning": "(部類・区分に)分けられる",
+  "example": "Explanations of this phenomenon fall into three broad categories.",
+  "example_ja": "この現象の説明は三つの大きな範疇に分けられる。",
+  "note": "「落ちる」ではない"
+ },
+ {
+  "head": "lose sight of ~",
+  "meaning": "〜を見失う・忘れる",
+  "example": "In debating the details, we should not lose sight of the main question.",
+  "example_ja": "細部を議論するうちに、主要な問いを見失ってはならない。",
+  "note": ""
+ },
+ {
+  "head": "hold true",
+  "meaning": "当てはまる・有効である",
+  "example": "The same principle holds true for almost every known language.",
+  "example_ja": "同じ原理が、知られているほとんどすべての言語に当てはまる。",
+  "note": "hold good も同じ"
+ },
+ {
+  "head": "hold sway",
+  "meaning": "支配する・影響力を持つ",
+  "example": "This view of the mind held sway for most of the twentieth century.",
+  "example_ja": "この心の捉え方は、20世紀の大半にわたって支配的だった。",
+  "note": ""
+ },
+ {
+  "head": "lay claim to ~",
+  "meaning": "〜の権利を主張する・〜を自称する",
+  "example": "No single discipline can lay claim to a complete understanding of memory.",
+  "example_ja": "記憶を完全に理解していると主張できる学問分野は一つもない。",
+  "note": ""
+ },
+ {
+  "head": "lay bare ~",
+  "meaning": "〜を暴く・あらわにする",
+  "example": "The crisis laid bare the weaknesses of the existing system.",
+  "example_ja": "その危機は既存の制度の弱点をあらわにした。",
+  "note": ""
+ },
+ {
+  "head": "pave the way for ~",
+  "meaning": "〜への道を開く",
+  "example": "These early experiments paved the way for modern genetics.",
+  "example_ja": "これらの初期の実験が現代遺伝学への道を開いた。",
+  "note": ""
+ },
+ {
+  "head": "set out to do",
+  "meaning": "〜しようと試みる・着手する",
+  "example": "The author sets out to show that the traditional account is mistaken.",
+  "example_ja": "著者は、従来の説明が誤りであることを示そうと試みている。",
+  "note": ""
+ },
+ {
+  "head": "set A apart from B",
+  "meaning": "AをBから際立たせる・区別する",
+  "example": "What sets humans apart from other animals is the use of symbols.",
+  "example_ja": "人間を他の動物から区別するのは、記号の使用である。",
+  "note": ""
+ },
+ {
+  "head": "put ~ into perspective",
+  "meaning": "〜を広い視野で正しく捉える",
+  "example": "A comparison with earlier periods helps to put these changes into perspective.",
+  "example_ja": "以前の時代と比較すると、これらの変化を正しく位置づけやすくなる。",
+  "note": ""
+ },
+ {
+  "head": "put A down to B",
+  "meaning": "AをBのせいにする・Bに帰する",
+  "example": "Early observers put the difference down to climate rather than culture.",
+  "example_ja": "初期の観察者たちは、その違いを文化ではなく気候のせいだと考えた。",
+  "note": ""
+ },
+ {
+  "head": "bring ~ home to A",
+  "meaning": "〜をAに痛感させる",
+  "example": "The disaster brought home to the public the fragility of the system.",
+  "example_ja": "その災害は、その仕組みのもろさを世間に痛感させた。",
+  "note": "目的語が長いと後置される"
+ },
+ {
+  "head": "bring ~ to bear on ...",
+  "meaning": "(力・知識を)…に向ける・活用する",
+  "example": "She brought her training in statistics to bear on a historical problem.",
+  "example_ja": "彼女は統計学の素養を歴史上の問題に活用した。",
+  "note": ""
+ },
+ {
+  "head": "call ~ into question",
+  "meaning": "〜に疑問を投げかける",
+  "example": "Recent findings have called the reliability of the method into question.",
+  "example_ja": "近年の研究結果は、その方法の信頼性に疑問を投げかけている。",
+  "note": ""
+ },
+ {
+  "head": "call for ~",
+  "meaning": "〜を必要とする・求める",
+  "example": "A problem of this scale calls for international cooperation.",
+  "example_ja": "これほどの規模の問題は国際協力を必要とする。",
+  "note": "「〜を呼びに行く」ではない"
+ },
+ {
+  "head": "point to ~",
+  "meaning": "〜を示唆する・〜の証拠となる",
+  "example": "All the available evidence points to a much earlier origin.",
+  "example_ja": "入手できる証拠はすべて、はるかに早い起源を示唆している。",
+  "note": "「指さす」の比喩的用法"
+ },
+ {
+  "head": "speak for itself",
+  "meaning": "おのずと明らかである",
+  "example": "The decline in the number of speakers speaks for itself.",
+  "example_ja": "話者数の減少が、おのずと事態を物語っている。",
+  "note": ""
+ },
+ {
+  "head": "do justice to ~",
+  "meaning": "〜を正当に扱う・十分に表現する",
+  "example": "No short summary can do justice to the richness of the book.",
+  "example_ja": "どんな短い要約も、その本の豊かさを十分に伝えることはできない。",
+  "note": ""
+ },
+ {
+  "head": "do well to do",
+  "meaning": "〜するのが賢明である",
+  "example": "Policy makers would do well to remember this lesson.",
+  "example_ja": "政策立案者はこの教訓を覚えておくのが賢明だろう。",
+  "note": ""
+ },
+ {
+  "head": "have a bearing on ~",
+  "meaning": "〜に関係・影響がある",
+  "example": "These findings have a direct bearing on how we teach reading.",
+  "example_ja": "これらの研究結果は、読みの教え方に直接関係する。",
+  "note": "bearing は「関連」"
+ },
+ {
+  "head": "owe A to B",
+  "meaning": "AはBのおかげである",
+  "example": "Modern astronomy owes much to observations made centuries ago.",
+  "example_ja": "現代天文学は、数世紀前になされた観測に多くを負っている。",
+  "note": "「借りがある」の比喩的用法"
+ },
+ {
+  "head": "lend itself to ~",
+  "meaning": "〜に適している・〜されやすい",
+  "example": "The story lends itself to more than one interpretation.",
+  "example_ja": "その物語は複数の解釈を許す。",
+  "note": "悪い意味(誤用されやすい)にも使う"
+ },
+ {
+  "head": "lend weight to ~",
+  "meaning": "〜を裏づける・〜に重みを加える",
+  "example": "The discovery lends weight to the view that the site was a temple.",
+  "example_ja": "その発見は、その遺跡が神殿だったという見方を裏づける。",
+  "note": "lend support / credence to も同じ"
+ },
+ {
+  "head": "find oneself doing",
+  "meaning": "気がつくと〜している",
+  "example": "Readers may find themselves agreeing with a position they once rejected.",
+  "example_ja": "読者は、かつて退けた立場にいつの間にか同意していることに気づくかもしれない。",
+  "note": "「自分を見つける」ではない"
+ },
+ {
+  "head": "see fit to do",
+  "meaning": "〜するのが適切だと判断する",
+  "example": "The editors did not see fit to mention the earlier controversy.",
+  "example_ja": "編集者たちは以前の論争に触れるのが適切だとは考えなかった。",
+  "note": ""
+ },
+ {
+  "head": "see to it that ~",
+  "meaning": "〜するよう取り計らう",
+  "example": "The council saw to it that every school received a copy.",
+  "example_ja": "評議会は、すべての学校に一部ずつ届くよう取り計らった。",
+  "note": ""
+ },
+ {
+  "head": "strike A as B",
+  "meaning": "AにBという印象を与える",
+  "example": "The conclusion will strike many readers as surprisingly cautious.",
+  "example_ja": "その結論は、多くの読者に意外なほど慎重だという印象を与えるだろう。",
+  "note": "主語は物事、Aは人"
+ },
+ {
+  "head": "credit A with B",
+  "meaning": "Bの功績をAに帰する",
+  "example": "Historians usually credit the Sumerians with the invention of writing.",
+  "example_ja": "歴史家はふつう、文字の発明をシュメール人の功績としている。",
+  "note": "be credited with ~ の形が多い"
+ },
+ {
+  "head": "equate A with B",
+  "meaning": "AをBと同一視する",
+  "example": "It would be a mistake to equate economic growth with human progress.",
+  "example_ja": "経済成長を人類の進歩と同一視するのは誤りであろう。",
+  "note": ""
+ },
+ {
+  "head": "identify A with B",
+  "meaning": "AをBと同一視する・結びつけて考える",
+  "example": "Ancient thinkers often identified the soul with the breath.",
+  "example_ja": "古代の思想家はしばしば魂を息と同一視した。",
+  "note": "identify with ~ は「〜に共感する」"
+ },
+ {
+  "head": "substitute A for B",
+  "meaning": "Bの代わりにAを用いる",
+  "example": "Many writers substitute strong opinions for careful argument.",
+  "example_ja": "多くの書き手は、慎重な議論の代わりに強い意見を持ち出す。",
+  "note": "AとBの順序に注意"
+ },
+ {
+  "head": "reduce A to B",
+  "meaning": "AをBに単純化する・還元する",
+  "example": "The mind cannot simply be reduced to a set of chemical reactions.",
+  "example_ja": "心を単なる一連の化学反応に還元することはできない。",
+  "note": "「減らす」ではない"
+ },
+ {
+  "head": "reconcile A with B",
+  "meaning": "AをBと両立・調和させる",
+  "example": "It is hard to reconcile this account with the archaeological evidence.",
+  "example_ja": "この説明を考古学的証拠と両立させるのは難しい。",
+  "note": ""
+ },
+ {
+  "head": "subscribe to ~",
+  "meaning": "(意見・説に)賛成する",
+  "example": "Few linguists today subscribe to this view of language change.",
+  "example_ja": "今日、言語変化についてのこの見方に賛成する言語学者はほとんどいない。",
+  "note": "「定期購読する」ではない"
+ },
+ {
+  "head": "attend to ~",
+  "meaning": "〜に注意を払う・対処する",
+  "example": "We tend to attend to information that confirms our existing beliefs.",
+  "example_ja": "私たちは、自分がすでに持っている信念を裏づける情報に注意を向けがちである。",
+  "note": "attend(出席する)と区別"
+ },
+ {
+  "head": "contribute to ~",
+  "meaning": "〜の一因となる",
+  "example": "Poor record-keeping contributed to the confusion that followed.",
+  "example_ja": "ずさんな記録管理が、その後の混乱の一因となった。",
+  "note": "悪い結果にも使う。「貢献する」とは限らない"
+ },
+ {
+  "head": "yield to ~",
+  "meaning": "〜に屈する・取って代わられる",
+  "example": "The old certainty of the experts eventually yielded to doubt.",
+  "example_ja": "専門家たちのかつての確信は、やがて疑いに取って代わられた。",
+  "note": "yield(もたらす)と区別"
+ },
+ {
+  "head": "dispense with ~",
+  "meaning": "〜なしで済ませる・省く",
+  "example": "No science can dispense with assumptions that cannot themselves be proved.",
+  "example_ja": "どんな科学も、それ自体は証明できない前提なしで済ませることはできない。",
+  "note": ""
+ },
+ {
+  "head": "dwell on ~",
+  "meaning": "〜を長々と論じる・くよくよ考える",
+  "example": "There is no need to dwell on the technical details here.",
+  "example_ja": "ここで技術的な詳細を長々と論じる必要はない。",
+  "note": ""
+ },
+ {
+  "head": "draw on ~",
+  "meaning": "〜を利用する・拠り所とする",
+  "example": "The study draws on interviews conducted over a period of ten years.",
+  "example_ja": "その研究は10年間にわたって行われた聞き取りに基づいている。",
+  "note": ""
+ },
+ {
+  "head": "border on ~",
+  "meaning": "ほとんど〜に近い",
+  "example": "His confidence in the method borders on blind faith.",
+  "example_ja": "その方法に対する彼の信頼は、ほとんど盲信に近い。",
+  "note": "「〜に隣接する」の比喩的用法"
+ },
+ {
+  "head": "stand to do",
+  "meaning": "〜しそうである・〜する立場にある",
+  "example": "Those who stand to gain most from the reform are large landowners.",
+  "example_ja": "その改革から最も得をしそうなのは大地主である。",
+  "note": "stand to gain / lose"
+ },
+ {
+  "head": "bear out ~",
+  "meaning": "〜を裏づける・実証する",
+  "example": "Later excavations bore out his suspicion that the tomb had been robbed.",
+  "example_ja": "その後の発掘は、墓が盗掘されていたという彼の疑いを裏づけた。",
+  "note": ""
+ },
+ {
+  "head": "pass for ~",
+  "meaning": "〜として通用する",
+  "example": "Much of what passes for common sense is merely inherited prejudice.",
+  "example_ja": "常識として通用しているものの多くは、受け継がれた偏見にすぎない。",
+  "note": "what passes for ~ の形が多い"
+ },
+ {
+  "head": "purport to do",
+  "meaning": "〜すると称する・主張する",
+  "example": "The document purports to be a letter written by the king himself.",
+  "example_ja": "その文書は、王自身が書いた手紙だと称している。",
+  "note": "真偽が疑わしいという含み"
+ },
+ {
+  "head": "shed light on ~",
+  "meaning": "〜を解明する手がかりを与える",
+  "example": "The newly found diaries shed light on the author's final years.",
+  "example_ja": "新たに見つかった日記は、その著者の晩年を知る手がかりを与える。",
+  "note": "throw / cast light on も同じ"
+ },
+ {
+  "head": "rule out ~",
+  "meaning": "〜を除外する・排除する",
+  "example": "The researchers could not rule out the possibility of contamination.",
+  "example_ja": "研究者たちは汚染の可能性を排除できなかった。",
+  "note": ""
+ },
+ {
+  "head": "the last ~ to do",
+  "meaning": "最も〜しそうにない…",
+  "example": "He would be the last person to claim that his theory is complete.",
+  "example_ja": "彼は、自分の理論が完成していると主張するような人では決してない。",
+  "note": "「最後の」と訳さない"
+ },
+ {
+  "head": "more often than not",
+  "meaning": "たいていは",
+  "example": "More often than not, such predictions prove to be mistaken.",
+  "example_ja": "たいていの場合、そのような予測は誤りだとわかる。",
+  "note": ""
+ },
+ {
+  "head": "little more than ~",
+  "meaning": "〜にすぎない・〜も同然",
+  "example": "At that time the city was little more than a fishing village.",
+  "example_ja": "当時、その都市は漁村も同然だった。",
+  "note": ""
+ },
+ {
+  "head": "less than + 形容詞",
+  "meaning": "決して〜ではない",
+  "example": "The committee's explanation of the delay was less than convincing.",
+  "example_ja": "遅延についての委員会の説明は、決して説得力のあるものではなかった。",
+  "note": "控えめな否定"
+ },
+ {
+  "head": "admit of ~",
+  "meaning": "(解釈・疑いなどの)余地がある",
+  "example": "The passage admits of more than one interpretation.",
+  "example_ja": "その一節は複数の解釈を許す。",
+  "note": "主語は物事。「認める」ではない"
+ },
+ {
+  "head": "serve to do",
+  "meaning": "〜する働きをする・〜する結果になる",
+  "example": "The incident served only to deepen public distrust of experts.",
+  "example_ja": "その事件は、専門家に対する世間の不信を深める結果にしかならなかった。",
+  "note": ""
+ },
+ {
+  "head": "at play",
+  "meaning": "作用して・働いて",
+  "example": "Several different forces are at play in the spread of a rumor.",
+  "example_ja": "うわさの広がりには、いくつかの異なる力が働いている。",
+  "note": "「遊んでいる」ではない"
+ },
+ {
+  "head": "make A of B",
+  "meaning": "BをAだと解釈する・理解する",
+  "example": "Scholars still do not know what to make of these strange symbols.",
+  "example_ja": "学者たちは、これらの奇妙な記号をどう解釈すべきかいまだにわからずにいる。",
+  "note": "what to make of ~ の形が多い"
+ },
+ {
+  "head": "say(挿入)",
+  "meaning": "たとえば・仮に",
+  "example": "Compare a novel written in, say, 1850 with one written today.",
+  "example_ja": "たとえば1850年に書かれた小説を、今日書かれた小説と比べてみよう。",
+  "note": "コンマで挟む。「言う」と訳さない"
+ },
+ {
+  "head": "take exception to ~",
+  "meaning": "〜に異議を唱える・腹を立てる",
+  "example": "Many historians took exception to his description of the period.",
+  "example_ja": "多くの歴史家が、その時代についての彼の記述に異議を唱えた。",
+  "note": "「例外とする」ではない"
+ },
+ {
+  "head": "the exception rather than the rule",
+  "meaning": "通例ではなく例外",
+  "example": "In that period, formal schooling was the exception rather than the rule.",
+  "example_ja": "その時代には、正規の学校教育は通例ではなく例外だった。",
+  "note": ""
+ },
+ {
+  "head": "a measure of ~",
+  "meaning": "ある程度の〜",
+  "example": "The reforms brought a measure of stability to the region.",
+  "example_ja": "その改革はその地域にある程度の安定をもたらした。",
+  "note": "「〜の尺度」の意もある"
+ },
+ {
+  "head": "divorce A from B",
+  "meaning": "AをBから切り離す",
+  "example": "Language cannot be divorced from the culture in which it is used.",
+  "example_ja": "言語は、それが使われる文化から切り離すことはできない。",
+  "note": "「離婚する」の比喩的用法"
+ },
+ {
+  "head": "usher in ~",
+  "meaning": "(新時代の)到来を告げる・先駆けとなる",
+  "example": "The invention of the telescope ushered in a new age of astronomy.",
+  "example_ja": "望遠鏡の発明は天文学の新時代の到来を告げた。",
+  "note": ""
+ },
+ {
+  "head": "cast doubt on ~",
+  "meaning": "〜に疑いを投げかける",
+  "example": "New measurements cast doubt on the accepted age of the universe.",
+  "example_ja": "新しい測定結果は、定説となっている宇宙の年齢に疑いを投げかけている。",
+  "note": ""
+ },
+ {
+  "head": "spell out ~",
+  "meaning": "〜を詳しく説明する・明記する",
+  "example": "The report fails to spell out how the plan would be funded.",
+  "example_ja": "その報告書は、計画の資金をどう賄うのかを詳しく説明していない。",
+  "note": ""
+ },
+ {
+  "head": "stem from ~",
+  "meaning": "〜に由来する・〜から生じる",
+  "example": "Much of the confusion stems from a careless use of terms.",
+  "example_ja": "混乱の多くは、用語の不注意な使い方から生じている。",
+  "note": ""
+ },
+ {
+  "head": "stand for ~",
+  "meaning": "〜を表す・象徴する",
+  "example": "In this notation each symbol stands for a whole syllable.",
+  "example_ja": "この表記法では、それぞれの記号が一つの音節全体を表す。",
+  "note": "「〜を支持する」の意もある"
+ },
+ {
+  "head": "in place",
+  "meaning": "実施されて・整って",
+  "example": "By 1900 a national system of schools was firmly in place.",
+  "example_ja": "1900年までに、全国的な学校制度がしっかりと整っていた。",
+  "note": "in place of ~(〜の代わりに)と区別"
+ },
+ {
+  "head": "conceive of A as B",
+  "meaning": "AをBとして考える",
+  "example": "The Greeks conceived of time as a circle rather than a line.",
+  "example_ja": "ギリシア人は時間を直線ではなく円として考えた。",
+  "note": ""
+ }
+]

@@ -1,0 +1,1752 @@
+[
+ {
+  "head": "subject",
+  "meaning": "被験者・実験対象者",
+  "example": "Each subject was asked to recall the words after ten minutes.",
+  "example_ja": "各被験者は10分後にその単語を思い出すよう求められた。",
+  "note": "「主題・科目」ではない。実験の文脈で頻出"
+ },
+ {
+  "head": "figure",
+  "meaning": "数値・数字",
+  "example": "The official figures understate the true scale of the problem.",
+  "example_ja": "公式の数値は問題の本当の規模を実際より小さく示している。",
+  "note": "「人物」「図」の意もある"
+ },
+ {
+  "head": "figure(動詞)",
+  "meaning": "重要な位置を占める・登場する",
+  "example": "Religion figures prominently in his account of early modern science.",
+  "example_ja": "彼の近世科学の説明では宗教が重要な位置を占めている。",
+  "note": "figure in ~ の形が多い"
+ },
+ {
+  "head": "term",
+  "meaning": "用語・術語",
+  "example": "The term has acquired a much wider meaning in recent decades.",
+  "example_ja": "その用語はここ数十年ではるかに広い意味を持つようになった。",
+  "note": "「期間・学期」と区別"
+ },
+ {
+  "head": "term(動詞)",
+  "meaning": "〜と名づける・呼ぶ",
+  "example": "This tendency is often termed confirmation bias by psychologists.",
+  "example_ja": "この傾向は心理学者によってしばしば確証バイアスと呼ばれる。",
+  "note": "term O C の受動態が多い"
+ },
+ {
+  "head": "body",
+  "meaning": "(情報・証拠などの)集積・大量",
+  "example": "A large body of evidence now supports this once controversial theory.",
+  "example_ja": "今では大量の証拠が、かつて論争の的だったこの理論を裏づけている。",
+  "note": "a body of ~ で「一群の・多量の」"
+ },
+ {
+  "head": "yield",
+  "meaning": "(結果・利益を)もたらす・生む",
+  "example": "The experiment yielded results that nobody on the team had expected.",
+  "example_ja": "その実験はチームの誰も予想していなかった結果をもたらした。",
+  "note": "「屈する」は yield to"
+ },
+ {
+  "head": "qualify",
+  "meaning": "(発言・主張を)限定する・条件をつける",
+  "example": "She later qualified her claim by adding several important exceptions.",
+  "example_ja": "彼女はのちに重要な例外をいくつか加えて自分の主張を限定した。",
+  "note": "「資格を与える」ではない"
+ },
+ {
+  "head": "entertain",
+  "meaning": "(考え・疑いなどを)心に抱く",
+  "example": "Few historians now seriously entertain the possibility of a single cause.",
+  "example_ja": "単一の原因という可能性を真剣に考慮する歴史家は今やほとんどいない。",
+  "note": "「楽しませる」と区別"
+ },
+ {
+  "head": "assume",
+  "meaning": "(様相・重要性を)帯びる",
+  "example": "The question assumed a new importance after the war ended.",
+  "example_ja": "その問題は戦争が終わった後、新たな重要性を帯びた。",
+  "note": "「(役割・責任を)引き受ける」の意もある"
+ },
+ {
+  "head": "bear",
+  "meaning": "(検証・吟味などに)耐える",
+  "example": "His central claim does not bear close examination.",
+  "example_ja": "彼の中心的な主張は綿密な検討に耐えない。",
+  "note": "否定文で使われることが多い"
+ },
+ {
+  "head": "hold",
+  "meaning": "(〜という)見解をとる・考える",
+  "example": "Plato held that true knowledge could not come from the senses.",
+  "example_ja": "プラトンは、真の知識は感覚からは得られないと考えた。",
+  "note": "hold that 節。「持つ」と訳さない"
+ },
+ {
+  "head": "maintain",
+  "meaning": "(〜だと)主張する",
+  "example": "The author maintains that language shapes the way we perceive time.",
+  "example_ja": "著者は、言語が私たちの時間の捉え方を形づくると主張している。",
+  "note": "「維持する」ではない"
+ },
+ {
+  "head": "contend",
+  "meaning": "(〜だと)強く主張する",
+  "example": "Critics contend that the study ignored several important variables.",
+  "example_ja": "批判者たちは、その研究がいくつかの重要な変数を無視したと主張している。",
+  "note": "contend with ~ は「〜と闘う・に対処する」"
+ },
+ {
+  "head": "submit",
+  "meaning": "(意見として)述べる・具申する",
+  "example": "I submit that this distinction is far less clear than it appears.",
+  "example_ja": "この区別は見かけほど明確ではないと私は申し上げたい。",
+  "note": "I submit that ~ の形。「提出する」ではない"
+ },
+ {
+  "head": "advance",
+  "meaning": "(説・考えを)提唱する",
+  "example": "Darwin advanced a theory that challenged the beliefs of his age.",
+  "example_ja": "ダーウィンは当時の信念に異議を唱える理論を提唱した。",
+  "note": "「前進する」ではない"
+ },
+ {
+  "head": "observe",
+  "meaning": "(意見として)述べる",
+  "example": "As one critic observed, the novel has no real hero.",
+  "example_ja": "ある批評家が述べたように、その小説には本当の主人公がいない。",
+  "note": "「観察する」「(規則を)守る」と区別"
+ },
+ {
+  "head": "approach(動詞)",
+  "meaning": "(問題・課題に)取り組む",
+  "example": "Philosophers have approached this problem from two very different directions.",
+  "example_ja": "哲学者たちはこの問題に二つのまったく異なる方向から取り組んできた。",
+  "note": "「近づく」と訳すと不自然"
+ },
+ {
+  "head": "object",
+  "meaning": "目的・対象",
+  "example": "The object of the exercise is to test our own assumptions.",
+  "example_ja": "この作業の目的は私たち自身の前提を検証することである。",
+  "note": "「物体」ではない。the object of study は「研究対象」"
+ },
+ {
+  "head": "end",
+  "meaning": "目的",
+  "example": "For Kant, human beings must be treated as ends, never merely as means.",
+  "example_ja": "カントにとって、人間は目的として扱われねばならず、決して単なる手段として扱われてはならない。",
+  "note": "means(手段)と対で使われる"
+ },
+ {
+  "head": "cause",
+  "meaning": "大義・主張・運動",
+  "example": "She devoted her whole life to the cause of women's education.",
+  "example_ja": "彼女は生涯を女子教育という大義に捧げた。",
+  "note": "「原因」ではない"
+ },
+ {
+  "head": "case",
+  "meaning": "(賛否の)論拠・主張",
+  "example": "The economic case for the reform is stronger than the moral one.",
+  "example_ja": "その改革を支持する経済面の論拠は道徳面の論拠より強い。",
+  "note": "the case for / against ~"
+ },
+ {
+  "head": "interest",
+  "meaning": "利害・利益",
+  "example": "It is in the interest of every nation to reduce emissions.",
+  "example_ja": "排出量を減らすことはすべての国の利益になる。",
+  "note": "「興味」ではない。interests は「利害関係者」も"
+ },
+ {
+  "head": "party",
+  "meaning": "当事者・関係者",
+  "example": "Both parties to the dispute claimed that history was on their side.",
+  "example_ja": "その紛争の当事者双方が、歴史は自分たちの味方だと主張した。",
+  "note": "「政党」「一行」の意もある"
+ },
+ {
+  "head": "character",
+  "meaning": "文字",
+  "example": "The script contains thousands of characters, each representing a word.",
+  "example_ja": "その文字体系には数千の文字があり、それぞれが一語を表す。",
+  "note": "「性格・登場人物」と区別"
+ },
+ {
+  "head": "line",
+  "meaning": "境界線・区別",
+  "example": "The line between observation and interpretation is harder to draw than we think.",
+  "example_ja": "観察と解釈の境界線は私たちが思うより引きにくい。",
+  "note": "draw a line between A and B"
+ },
+ {
+  "head": "grounds",
+  "meaning": "根拠・理由",
+  "example": "There are good grounds for doubting the accuracy of these records.",
+  "example_ja": "これらの記録の正確さを疑う十分な根拠がある。",
+  "note": "複数形で用いる"
+ },
+ {
+  "head": "ground(動詞)",
+  "meaning": "〜に基づかせる・根拠を置く",
+  "example": "His ethics is grounded in a particular view of human nature.",
+  "example_ja": "彼の倫理学は人間本性についてのある特定の見方に基づいている。",
+  "note": "be grounded in / on ~"
+ },
+ {
+  "head": "reason(動詞)",
+  "meaning": "推論する・論理的に考える",
+  "example": "Children begin to reason about other people's beliefs at around four.",
+  "example_ja": "子どもは4歳頃に他人の信念について推論し始める。",
+  "note": "名詞「理由」と区別"
+ },
+ {
+  "head": "reason",
+  "meaning": "理性",
+  "example": "The Enlightenment placed its faith in reason rather than in tradition.",
+  "example_ja": "啓蒙主義は伝統ではなく理性に信頼を置いた。",
+  "note": "無冠詞・不可算。「理由」ではない"
+ },
+ {
+  "head": "will",
+  "meaning": "意志",
+  "example": "The philosopher argued that the will is not as free as it feels.",
+  "example_ja": "その哲学者は、意志は感じられるほど自由ではないと論じた。",
+  "note": "名詞。助動詞と取り違えない"
+ },
+ {
+  "head": "mind",
+  "meaning": "(優れた知性を持つ)人",
+  "example": "Some of the finest minds of the century worked on this problem.",
+  "example_ja": "その世紀の最も優れた知性の持ち主たちがこの問題に取り組んだ。",
+  "note": "人を指す用法"
+ },
+ {
+  "head": "faculty",
+  "meaning": "(精神的・身体的)能力",
+  "example": "Memory is not a single faculty but a set of distinct systems.",
+  "example_ja": "記憶は単一の能力ではなく、別々の体系の集まりである。",
+  "note": "「教授陣・学部」の意もある"
+ },
+ {
+  "head": "school",
+  "meaning": "学派",
+  "example": "This school of thought dominated economics for nearly half a century.",
+  "example_ja": "この学派はほぼ半世紀にわたって経済学を支配した。",
+  "note": "school of thought「学派・考え方」"
+ },
+ {
+  "head": "order",
+  "meaning": "種類・等級・次元",
+  "example": "Climate change presents a challenge of an entirely different order.",
+  "example_ja": "気候変動はまったく別次元の難題を突きつけている。",
+  "note": "of a different order / of the highest order"
+ },
+ {
+  "head": "culture",
+  "meaning": "培養(菌)",
+  "example": "The bacteria were grown in culture for several weeks.",
+  "example_ja": "その細菌は数週間にわたって培養された。",
+  "note": "生物学の文脈。「文化」ではない"
+ },
+ {
+  "head": "agent",
+  "meaning": "行為主体・作用を及ぼすもの",
+  "example": "Each individual is treated as a rational agent pursuing clear goals.",
+  "example_ja": "個人はそれぞれ明確な目標を追求する合理的な行為主体として扱われる。",
+  "note": "「代理人」のほか、化学では「〜剤」"
+ },
+ {
+  "head": "agency",
+  "meaning": "作用・主体的な働き",
+  "example": "The theory leaves little room for human agency in historical change.",
+  "example_ja": "その理論は歴史の変化において人間の主体的な働きが入る余地をほとんど残さない。",
+  "note": "「代理店・機関」ではない"
+ },
+ {
+  "head": "vehicle",
+  "meaning": "(伝達・実現の)手段・媒体",
+  "example": "Language is the main vehicle for the transmission of culture.",
+  "example_ja": "言語は文化を伝える主要な手段である。",
+  "note": "「乗り物」の比喩的用法"
+ },
+ {
+  "head": "medium",
+  "meaning": "媒体・手段",
+  "example": "Television was then the dominant medium for political communication.",
+  "example_ja": "当時テレビは政治的な情報伝達の支配的な媒体だった。",
+  "note": "複数形は media"
+ },
+ {
+  "head": "channel(動詞)",
+  "meaning": "(資金・精力などを)向ける",
+  "example": "Much of the funding was channeled into military research.",
+  "example_ja": "資金の多くは軍事研究に向けられた。",
+  "note": "channel A into B"
+ },
+ {
+  "head": "instrument",
+  "meaning": "手段・道具",
+  "example": "Education was seen as an instrument of social reform.",
+  "example_ja": "教育は社会改革の手段と見なされていた。",
+  "note": "「楽器・器具」の比喩的用法"
+ },
+ {
+  "head": "engine",
+  "meaning": "原動力",
+  "example": "Trade was the main engine of growth in the medieval city.",
+  "example_ja": "交易は中世都市における成長の主要な原動力だった。",
+  "note": "「エンジン」の比喩的用法"
+ },
+ {
+  "head": "power",
+  "meaning": "強国・大国",
+  "example": "The treaty was signed by all the major European powers.",
+  "example_ja": "その条約はヨーロッパの主要な強国すべてによって署名された。",
+  "note": "可算名詞。「力」ではない"
+ },
+ {
+  "head": "authority",
+  "meaning": "権威者・大家",
+  "example": "She is widely regarded as a leading authority on medieval law.",
+  "example_ja": "彼女は中世法の第一人者と広く見なされている。",
+  "note": "an authority on ~。the authorities は「当局」"
+ },
+ {
+  "head": "position",
+  "meaning": "見解・立場",
+  "example": "The author's position on this issue has shifted over the years.",
+  "example_ja": "この問題に関する著者の見解は年月とともに変わってきた。",
+  "note": "「位置・地位」と区別"
+ },
+ {
+  "head": "stand",
+  "meaning": "(決定・記録などが)有効である",
+  "example": "The court ruled that the original decision should stand.",
+  "example_ja": "裁判所は当初の決定が有効であるべきだと裁定した。",
+  "note": "自動詞。「立つ」と訳さない"
+ },
+ {
+  "head": "sphere",
+  "meaning": "領域・範囲",
+  "example": "Women were largely excluded from the public sphere at that time.",
+  "example_ja": "当時、女性は公的領域からおおむね排除されていた。",
+  "note": "「球」の比喩的用法"
+ },
+ {
+  "head": "province",
+  "meaning": "(学問・活動の)領分・専門分野",
+  "example": "Such questions were once the exclusive province of theologians.",
+  "example_ja": "そのような問いはかつて神学者だけの領分だった。",
+  "note": "「州・地方」ではない"
+ },
+ {
+  "head": "quarter",
+  "meaning": "方面・(情報などの)筋",
+  "example": "The proposal met with resistance from an unexpected quarter.",
+  "example_ja": "その提案は予想外の方面から抵抗に遭った。",
+  "note": "「4分の1」「地区」と区別"
+ },
+ {
+  "head": "circles",
+  "meaning": "仲間・〜界",
+  "example": "The idea was already familiar in academic circles by the 1960s.",
+  "example_ja": "その考えは1960年代にはすでに学界でよく知られていた。",
+  "note": "複数形で「〜界」"
+ },
+ {
+  "head": "current",
+  "meaning": "潮流・風潮",
+  "example": "Several intellectual currents came together in the movement.",
+  "example_ja": "その運動ではいくつかの知的潮流が合流した。",
+  "note": "名詞。形容詞「現在の」と区別"
+ },
+ {
+  "head": "landscape",
+  "meaning": "(ある分野の)状況・全体像",
+  "example": "The internet has transformed the media landscape beyond recognition.",
+  "example_ja": "インターネットはメディアの状況を見分けがつかないほど変えた。",
+  "note": "「風景」の比喩的用法"
+ },
+ {
+  "head": "picture",
+  "meaning": "状況・全体像",
+  "example": "These figures give a misleading picture of rural poverty.",
+  "example_ja": "これらの数値は農村の貧困について誤解を招く像を与える。",
+  "note": "「絵・写真」ではない"
+ },
+ {
+  "head": "fabric",
+  "meaning": "(社会などの)構造・基盤",
+  "example": "Such inequalities threaten the very fabric of society.",
+  "example_ja": "そのような不平等は社会の構造そのものを脅かす。",
+  "note": "「布地」の比喩的用法"
+ },
+ {
+  "head": "host",
+  "meaning": "宿主",
+  "example": "The parasite cannot survive for long outside its host.",
+  "example_ja": "その寄生生物は宿主の外では長く生きられない。",
+  "note": "「主催者」と区別"
+ },
+ {
+  "head": "volume",
+  "meaning": "量・分量",
+  "example": "The sheer volume of data makes careful analysis difficult.",
+  "example_ja": "データの量そのものが、丁寧な分析を難しくしている。",
+  "note": "「巻・冊」「音量」の意もある"
+ },
+ {
+  "head": "measure",
+  "meaning": "対策・措置",
+  "example": "The government introduced new measures to protect endangered languages.",
+  "example_ja": "政府は消滅の危機にある言語を保護する新たな対策を導入した。",
+  "note": "複数形が多い。「尺度・測定」と区別"
+ },
+ {
+  "head": "rate(動詞)",
+  "meaning": "評価する・見積もる",
+  "example": "Participants rated their own performance far higher than observers did.",
+  "example_ja": "参加者は自分の成績を観察者よりはるかに高く評価した。",
+  "note": "名詞「割合・速度」と区別"
+ },
+ {
+  "head": "count",
+  "meaning": "重要である・価値がある",
+  "example": "In such negotiations, reputation counts for more than wealth.",
+  "example_ja": "そのような交渉では、財産よりも評判のほうがものを言う。",
+  "note": "自動詞。count for much / little"
+ },
+ {
+  "head": "tell",
+  "meaning": "わかる・見分ける",
+  "example": "It is often impossible to tell whether a memory is genuine.",
+  "example_ja": "記憶が本物かどうかを見分けるのはしばしば不可能である。",
+  "note": "can tell の形が多い。「言う」ではない"
+ },
+ {
+  "head": "see",
+  "meaning": "(時代・場所が)〜を経験する",
+  "example": "The nineteenth century saw a dramatic rise in urban populations.",
+  "example_ja": "19世紀には都市人口が劇的に増加した。",
+  "note": "無生物主語。時代・場所を副詞的に訳す"
+ },
+ {
+  "head": "witness",
+  "meaning": "(時代・場所が)〜の舞台となる",
+  "example": "The last decade has witnessed rapid advances in brain imaging.",
+  "example_ja": "この10年で脳画像技術は急速に進歩した。",
+  "note": "無生物主語。see と同じ処理"
+ },
+ {
+  "head": "meet",
+  "meaning": "(要求・条件・基準を)満たす",
+  "example": "Few of the existing theories meet all three of these conditions.",
+  "example_ja": "既存の理論でこれら三つの条件をすべて満たすものはほとんどない。",
+  "note": "「会う」ではない"
+ },
+ {
+  "head": "run",
+  "meaning": "(話・議論が)〜という内容である",
+  "example": "The argument runs as follows: all knowledge begins with experience.",
+  "example_ja": "その議論は次のようなものである。すなわち、すべての知識は経験から始まる。",
+  "note": "The story runs that ~ も同じ"
+ },
+ {
+  "head": "make",
+  "meaning": "(素質があって)〜になる",
+  "example": "A good observer does not always make a good theorist.",
+  "example_ja": "優れた観察者が必ずしも優れた理論家になるとは限らない。",
+  "note": "make + 名詞。「作る」ではない"
+ },
+ {
+  "head": "do",
+  "meaning": "用が足りる・間に合う",
+  "example": "For our present purposes, a rough definition will do.",
+  "example_ja": "当面の目的には、大まかな定義で用が足りる。",
+  "note": "will do の形。自動詞"
+ },
+ {
+  "head": "pay",
+  "meaning": "割に合う・得になる",
+  "example": "In the long term, it pays to invest in basic research.",
+  "example_ja": "長期的には、基礎研究に投資することは割に合う。",
+  "note": "自動詞。It pays to do"
+ },
+ {
+  "head": "last",
+  "meaning": "持ちこたえる・存続する",
+  "example": "No empire built on force alone has lasted very long.",
+  "example_ja": "力だけで築かれた帝国で長く存続したものはない。",
+  "note": "動詞。「最後の」と取り違えない"
+ },
+ {
+  "head": "spare",
+  "meaning": "(人に苦労などを)免れさせる",
+  "example": "The new method spared researchers months of tedious calculation.",
+  "example_ja": "新しい方法のおかげで研究者は何か月もの退屈な計算をせずに済んだ。",
+  "note": "spare A B。「(時間を)割く」の意もある"
+ },
+ {
+  "head": "save(前置詞)",
+  "meaning": "〜を除いて",
+  "example": "All the manuscripts, save one, were destroyed in the fire.",
+  "example_ja": "写本は一つを除いてすべて火災で失われた。",
+  "note": "save for ~ も同じ。「救う」ではない"
+ },
+ {
+  "head": "even",
+  "meaning": "均等な・対等の",
+  "example": "The distribution of wealth across the country has never been even.",
+  "example_ja": "国内の富の分配が均等であったことは一度もない。",
+  "note": "形容詞。副詞「〜でさえ」と区別"
+ },
+ {
+  "head": "odds",
+  "meaning": "見込み・可能性",
+  "example": "The odds of finding life on such a planet are extremely low.",
+  "example_ja": "そのような惑星で生命が見つかる見込みは極めて低い。",
+  "note": "against all odds「あらゆる困難に逆らって」"
+ },
+ {
+  "head": "mean",
+  "meaning": "平均(の)",
+  "example": "The mean age of the participants was just over thirty.",
+  "example_ja": "参加者の平均年齢は30歳を少し超えていた。",
+  "note": "動詞「意味する」、形容詞「卑劣な」と区別"
+ },
+ {
+  "head": "fine",
+  "meaning": "細かい・微妙な",
+  "example": "There is a fine distinction between persuasion and manipulation.",
+  "example_ja": "説得と操作の間には微妙な違いがある。",
+  "note": "「立派な」ではない"
+ },
+ {
+  "head": "fair",
+  "meaning": "かなりの・相当な",
+  "example": "A fair number of these predictions turned out to be wrong.",
+  "example_ja": "これらの予測のかなりの数が誤りだと判明した。",
+  "note": "a fair amount / number of ~"
+ },
+ {
+  "head": "good(名詞)",
+  "meaning": "利益・善",
+  "example": "Individual freedom must sometimes be limited for the common good.",
+  "example_ja": "個人の自由は時として公共の利益のために制限されねばならない。",
+  "note": "the common good「公益」"
+ },
+ {
+  "head": "acute",
+  "meaning": "深刻な・(感覚が)鋭い",
+  "example": "The shortage of clean water is most acute in rural areas.",
+  "example_ja": "きれいな水の不足は農村部で最も深刻である。",
+  "note": "「急性の」の意もある"
+ },
+ {
+  "head": "gross",
+  "meaning": "甚だしい・全体の",
+  "example": "To call this a failure would be a gross oversimplification.",
+  "example_ja": "これを失敗と呼ぶのは甚だしい単純化であろう。",
+  "note": "gross income は「総収入」"
+ },
+ {
+  "head": "crude",
+  "meaning": "大ざっぱな・粗雑な",
+  "example": "Even a crude estimate suggests that the costs would be enormous.",
+  "example_ja": "大ざっぱな見積もりでさえ、費用が莫大になることを示している。",
+  "note": "crude oil は「原油」"
+ },
+ {
+  "head": "hard",
+  "meaning": "(証拠・事実が)確かな・厳然たる",
+  "example": "There is still no hard evidence that the treatment actually works.",
+  "example_ja": "その治療法が実際に効くという確かな証拠はまだない。",
+  "note": "「難しい・固い」ではない"
+ },
+ {
+  "head": "liberal",
+  "meaning": "(解釈などが)厳密でない・自由な",
+  "example": "The court adopted a liberal interpretation of the original text.",
+  "example_ja": "裁判所は原文について緩やかな解釈を採用した。",
+  "note": "「気前のよい」「自由主義の」の意もある"
+ },
+ {
+  "head": "conservative",
+  "meaning": "控えめな",
+  "example": "Even by conservative estimates, half the species will disappear.",
+  "example_ja": "控えめな見積もりでも、種の半分は姿を消すことになる。",
+  "note": "「保守的な」と訳さない"
+ },
+ {
+  "head": "modest",
+  "meaning": "(量・程度が)ささやかな・わずかな",
+  "example": "The reform produced only a modest improvement in test scores.",
+  "example_ja": "その改革は試験の点数にささやかな改善をもたらしただけだった。",
+  "note": "「謙虚な」ではない"
+ },
+ {
+  "head": "marginal",
+  "meaning": "わずかな・重要でない",
+  "example": "The new drug offers only marginal benefits over existing treatments.",
+  "example_ja": "新薬は既存の治療法と比べてわずかな利点しかもたらさない。",
+  "note": "「周縁の」から転じた意味"
+ },
+ {
+  "head": "radical",
+  "meaning": "根本的な・徹底的な",
+  "example": "The discovery forced a radical revision of the accepted chronology.",
+  "example_ja": "その発見は、定説となっていた年代の根本的な見直しを迫った。",
+  "note": "「過激な」とは限らない"
+ },
+ {
+  "head": "novel",
+  "meaning": "新奇な・今までにない",
+  "example": "The team proposed a novel approach to an old problem.",
+  "example_ja": "そのチームは古い問題に対する斬新な取り組み方を提案した。",
+  "note": "形容詞。「小説」ではない"
+ },
+ {
+  "head": "academic",
+  "meaning": "非現実的な・実際的意味のない",
+  "example": "Without funding, the whole question remains purely academic.",
+  "example_ja": "資金がなければ、その問題全体が机上の空論にとどまる。",
+  "note": "「学問の」から転じた意味"
+ },
+ {
+  "head": "abstract(名詞)",
+  "meaning": "要旨・摘要",
+  "example": "The abstract summarizes the main findings in fewer than 200 words.",
+  "example_ja": "要旨は主な研究結果を200語未満でまとめている。",
+  "note": "形容詞「抽象的な」と区別"
+ },
+ {
+  "head": "material(形容詞)",
+  "meaning": "物質的な・実質的な",
+  "example": "Material comfort does not necessarily bring a sense of fulfillment.",
+  "example_ja": "物質的な快適さが必ずしも充足感をもたらすわけではない。",
+  "note": "名詞「材料・資料」と区別"
+ },
+ {
+  "head": "immaterial",
+  "meaning": "重要でない・無関係な",
+  "example": "Whether the author intended this effect is immaterial to our reading.",
+  "example_ja": "著者がこの効果を意図したかどうかは、私たちの解釈には関係がない。",
+  "note": "「非物質的な」の意もある"
+ },
+ {
+  "head": "significant",
+  "meaning": "(統計的に)有意な",
+  "example": "The difference between the two groups was not statistically significant.",
+  "example_ja": "二つの集団の差は統計的に有意ではなかった。",
+  "note": "「重要な」と訳すと誤りになる文脈"
+ },
+ {
+  "head": "positive",
+  "meaning": "確信している",
+  "example": "Nobody can be positive that the same pattern will continue.",
+  "example_ja": "同じ傾向が続くと確信できる者はいない。",
+  "note": "「肯定的な」「陽性の」と区別"
+ },
+ {
+  "head": "particulars",
+  "meaning": "詳細・細目",
+  "example": "The two accounts agree in general but differ in their particulars.",
+  "example_ja": "二つの記述は大筋では一致するが、細部で異なっている。",
+  "note": "複数形の名詞"
+ },
+ {
+  "head": "peculiar",
+  "meaning": "特有の・固有の",
+  "example": "This way of counting is peculiar to a few mountain communities.",
+  "example_ja": "この数え方はいくつかの山間の共同体に特有のものである。",
+  "note": "peculiar to ~。「奇妙な」ではない"
+ },
+ {
+  "head": "proper",
+  "meaning": "(名詞の後で)厳密な意味での・本来の",
+  "example": "The essay proper begins only after a long historical introduction.",
+  "example_ja": "論文の本論は、長い歴史的な序論のあとにようやく始まる。",
+  "note": "名詞の直後に置く用法"
+ },
+ {
+  "head": "due",
+  "meaning": "当然の・しかるべき",
+  "example": "The risks were not given due consideration at the planning stage.",
+  "example_ja": "計画段階でその危険性はしかるべき考慮を払われなかった。",
+  "note": "due to ~(〜のせいで)と区別"
+ },
+ {
+  "head": "just",
+  "meaning": "公正な・正当な",
+  "example": "Whether the war was just remains a matter of debate.",
+  "example_ja": "その戦争が正当なものだったかどうかは今も議論の的である。",
+  "note": "形容詞。副詞「ちょうど」と区別"
+ },
+ {
+  "head": "minute",
+  "meaning": "微細な・綿密な",
+  "example": "Even minute changes in temperature can alter the outcome.",
+  "example_ja": "温度のごくわずかな変化でさえ結果を変えることがある。",
+  "note": "発音は /maɪnjúːt/。「分」ではない"
+ },
+ {
+  "head": "back",
+  "meaning": "支持する・裏づける",
+  "example": "None of these claims is backed by reliable evidence.",
+  "example_ja": "これらの主張はどれも信頼できる証拠に裏づけられていない。",
+  "note": "動詞。back up も同じ"
+ },
+ {
+  "head": "champion(動詞)",
+  "meaning": "擁護する・支持して闘う",
+  "example": "He championed the rights of minority language speakers throughout his career.",
+  "example_ja": "彼は生涯を通じて少数言語話者の権利を擁護した。",
+  "note": "名詞「優勝者」ではない"
+ },
+ {
+  "head": "harbor",
+  "meaning": "(感情・考えを)心に抱く",
+  "example": "Many voters still harbor doubts about the fairness of the system.",
+  "example_ja": "多くの有権者はいまだにその制度の公平性に疑いを抱いている。",
+  "note": "「港」ではない。英綴りは harbour"
+ },
+ {
+  "head": "embrace",
+  "meaning": "(考え・変化を)進んで受け入れる",
+  "example": "The younger generation embraced the new technology without hesitation.",
+  "example_ja": "若い世代は新しい技術をためらうことなく受け入れた。",
+  "note": "「抱きしめる」の比喩的用法"
+ },
+ {
+  "head": "invite",
+  "meaning": "(批判・危険などを)招く",
+  "example": "Such a vague definition invites misunderstanding from the start.",
+  "example_ja": "そのような曖昧な定義は最初から誤解を招く。",
+  "note": "「招待する」ではない"
+ },
+ {
+  "head": "command",
+  "meaning": "(尊敬・注目などを)集める",
+  "example": "Her work commands respect even among those who reject her conclusions.",
+  "example_ja": "彼女の研究は、その結論を退ける人々の間でさえ尊敬を集めている。",
+  "note": "「命令する」ではない"
+ },
+ {
+  "head": "command(名詞)",
+  "meaning": "自在に使いこなす力",
+  "example": "His command of classical Chinese astonished even specialists in the field.",
+  "example_ja": "彼の漢文を使いこなす力は、その分野の専門家さえ驚かせた。",
+  "note": "command of ~「〜の運用能力」"
+ },
+ {
+  "head": "claim",
+  "meaning": "(人命を)奪う",
+  "example": "The epidemic claimed more lives than the war that preceded it.",
+  "example_ja": "その疫病は先行する戦争よりも多くの人命を奪った。",
+  "note": "「主張する」ではない"
+ },
+ {
+  "head": "spell",
+  "meaning": "(悪い結果を)意味する・招く",
+  "example": "A further rise in temperature could spell disaster for coastal cities.",
+  "example_ja": "気温がさらに上昇すれば沿岸都市にとって破滅を意味しかねない。",
+  "note": "「つづる」ではない"
+ },
+ {
+  "head": "mark",
+  "meaning": "(節目・転換を)示す・特徴づける",
+  "example": "The invention of writing marked a turning point in human history.",
+  "example_ja": "文字の発明は人類史における転換点となった。",
+  "note": "「印をつける」より広い"
+ },
+ {
+  "head": "feature(動詞)",
+  "meaning": "〜を特徴とする・大きく扱う",
+  "example": "The exhibition features letters that had never been shown in public.",
+  "example_ja": "その展覧会は、これまで公開されたことのない手紙を目玉にしている。",
+  "note": "名詞「特徴」と区別"
+ },
+ {
+  "head": "stock(形容詞)",
+  "meaning": "ありきたりの・決まりきった",
+  "example": "The speech was full of stock phrases and empty promises.",
+  "example_ja": "その演説は決まり文句と空約束ばかりだった。",
+  "note": "名詞「在庫・株・家系」"
+ },
+ {
+  "head": "reservation",
+  "meaning": "留保・疑念",
+  "example": "Many scientists expressed reservations about the design of the study.",
+  "example_ja": "多くの科学者がその研究の設計に疑念を表明した。",
+  "note": "「予約」ではない。複数形が多い"
+ },
+ {
+  "head": "suspend",
+  "meaning": "(判断・規則を)保留する・一時停止する",
+  "example": "Readers are asked to suspend judgment until the final chapter.",
+  "example_ja": "読者は最終章まで判断を保留するよう求められる。",
+  "note": "「つるす」ではない"
+ },
+ {
+  "head": "dismiss",
+  "meaning": "(考え・意見を)退ける",
+  "example": "The idea was dismissed as nonsense by most of his contemporaries.",
+  "example_ja": "その考えは彼の同時代人の大半から、ばかげたものとして退けられた。",
+  "note": "「解雇する」ではない"
+ },
+ {
+  "head": "discount",
+  "meaning": "割り引いて考える・軽視する",
+  "example": "We should not discount the possibility that the records were altered.",
+  "example_ja": "記録が改ざんされた可能性を軽視すべきではない。",
+  "note": "「値引きする」の比喩的用法"
+ },
+ {
+  "head": "govern",
+  "meaning": "(法則・原理が)支配する・左右する",
+  "example": "The same principles govern the behavior of planets and falling apples.",
+  "example_ja": "同じ原理が惑星の動きと落下するリンゴの動きを支配している。",
+  "note": "「統治する」より広い"
+ },
+ {
+  "head": "dictate",
+  "meaning": "決定づける・左右する",
+  "example": "Geography largely dictated where the first cities could develop.",
+  "example_ja": "最初の都市がどこに発達しうるかは、主に地理によって決まった。",
+  "note": "「書き取らせる」ではない"
+ },
+ {
+  "head": "determine",
+  "meaning": "突き止める・特定する",
+  "example": "Researchers have not yet determined the exact cause of the decline.",
+  "example_ja": "研究者たちはその減少の正確な原因をまだ突き止めていない。",
+  "note": "「決心する・決定する」と区別"
+ },
+ {
+  "head": "establish",
+  "meaning": "立証する・確定する",
+  "example": "It has never been established that the two events were connected.",
+  "example_ja": "二つの出来事に関連があったことは一度も立証されていない。",
+  "note": "「設立する」ではない"
+ },
+ {
+  "head": "settle",
+  "meaning": "(論争・問題に)決着をつける",
+  "example": "The new evidence did little to settle the long-running debate.",
+  "example_ja": "新しい証拠は長く続く論争に決着をつけるのにほとんど役立たなかった。",
+  "note": "「定住する」ではない"
+ },
+ {
+  "head": "resolve(名詞)",
+  "meaning": "決意",
+  "example": "Each setback only strengthened her resolve to continue the experiment.",
+  "example_ja": "挫折のたびに、実験を続けようという彼女の決意はかえって強まった。",
+  "note": "動詞「解決する・決意する」"
+ },
+ {
+  "head": "contract(動詞)",
+  "meaning": "縮小する・収縮する",
+  "example": "The economy contracted sharply in the years following the crisis.",
+  "example_ja": "危機に続く数年間、経済は急激に縮小した。",
+  "note": "名詞「契約」と区別。「(病気に)かかる」の意もある"
+ },
+ {
+  "head": "compromise",
+  "meaning": "損なう・危うくする",
+  "example": "Any conflict of interest could compromise the independence of the research.",
+  "example_ja": "利益相反があれば、研究の独立性が損なわれかねない。",
+  "note": "「妥協する」ではない。他動詞"
+ },
+ {
+  "head": "betray",
+  "meaning": "(感情・無知などを)うっかり表す",
+  "example": "His choice of words betrays a deep distrust of ordinary voters.",
+  "example_ja": "彼の言葉の選び方には、一般の有権者への深い不信が表れている。",
+  "note": "「裏切る」ではない"
+ },
+ {
+  "head": "exhibit(動詞)",
+  "meaning": "(性質・徴候を)示す",
+  "example": "Infants exhibit a clear preference for faces over other shapes.",
+  "example_ja": "乳児は他の形よりも顔に対する明確な好みを示す。",
+  "note": "「展示する」より広い"
+ },
+ {
+  "head": "project(動詞)",
+  "meaning": "見積もる・予測する",
+  "example": "The population is projected to reach ten billion by the end of the century.",
+  "example_ja": "人口は今世紀末までに100億に達すると予測されている。",
+  "note": "be projected to do"
+ },
+ {
+  "head": "anticipate",
+  "meaning": "先取りする・先んじる",
+  "example": "In several respects, his notebooks anticipated discoveries made a century later.",
+  "example_ja": "いくつかの点で、彼のノートは一世紀後になされた発見を先取りしていた。",
+  "note": "「予期する」ではない"
+ },
+ {
+  "head": "realize",
+  "meaning": "実現する",
+  "example": "The plan was never fully realized because of a lack of funds.",
+  "example_ja": "その計画は資金不足のために完全には実現されなかった。",
+  "note": "「気づく」ではない"
+ },
+ {
+  "head": "recognize",
+  "meaning": "(正式に)認める・承認する",
+  "example": "The new state was not recognized by any of its neighbors.",
+  "example_ja": "その新しい国家は隣国のどこからも承認されなかった。",
+  "note": "「見分ける」と区別"
+ },
+ {
+  "head": "allow",
+  "meaning": "(〜だと)認める",
+  "example": "Even his critics allow that the book is beautifully written.",
+  "example_ja": "彼を批判する人々でさえ、その本が見事な文章で書かれていることは認めている。",
+  "note": "allow that 節。「許す」ではない"
+ },
+ {
+  "head": "credit",
+  "meaning": "功績・称賛",
+  "example": "Much of the credit for the discovery belongs to her assistants.",
+  "example_ja": "その発見の功績の多くは彼女の助手たちのものである。",
+  "note": "「信用」「単位」と区別"
+ },
+ {
+  "head": "attribute(名詞)",
+  "meaning": "属性・特質",
+  "example": "Curiosity is perhaps the most important attribute of a good scientist.",
+  "example_ja": "好奇心はおそらく優れた科学者の最も重要な特質である。",
+  "note": "アクセントは第1音節。動詞と区別"
+ },
+ {
+  "head": "property",
+  "meaning": "特性・属性",
+  "example": "The physical properties of water make life on Earth possible.",
+  "example_ja": "水の物理的特性が地球上の生命を可能にしている。",
+  "note": "「財産」ではない"
+ },
+ {
+  "head": "capacity",
+  "meaning": "資格・立場",
+  "example": "She attended the conference in her capacity as editor of the journal.",
+  "example_ja": "彼女はその学術誌の編集長という立場でその会議に出席した。",
+  "note": "in one's capacity as ~。「能力・容量」と区別"
+ },
+ {
+  "head": "product",
+  "meaning": "所産・結果",
+  "example": "Our sense of fairness is partly a product of evolution.",
+  "example_ja": "私たちの公平感は、部分的には進化の所産である。",
+  "note": "a product of ~「〜の産物」"
+ },
+ {
+  "head": "return",
+  "meaning": "収益・見返り",
+  "example": "Investment in early education brings a high return for society.",
+  "example_ja": "幼児教育への投資は社会に高い見返りをもたらす。",
+  "note": "名詞。「戻ること」ではない"
+ },
+ {
+  "head": "price",
+  "meaning": "代償・犠牲",
+  "example": "Loss of privacy is the price we pay for convenience.",
+  "example_ja": "プライバシーの喪失は、私たちが便利さのために払う代償である。",
+  "note": "pay a price for ~"
+ },
+ {
+  "head": "charge",
+  "meaning": "非難・告発",
+  "example": "The author rejects the charge that her theory ignores cultural differences.",
+  "example_ja": "著者は、自分の理論が文化の違いを無視しているという非難を退けている。",
+  "note": "「料金」「責任」の意もある"
+ },
+ {
+  "head": "trial",
+  "meaning": "試験・試行",
+  "example": "The drug has not yet been tested in large clinical trials.",
+  "example_ja": "その薬はまだ大規模な臨床試験で検証されていない。",
+  "note": "「裁判」ではない。trial and error「試行錯誤」"
+ },
+ {
+  "head": "control",
+  "meaning": "対照(群)",
+  "example": "The control group received no training during the same period.",
+  "example_ja": "対照群は同じ期間中に何の訓練も受けなかった。",
+  "note": "実験の文脈。「支配」ではない"
+ },
+ {
+  "head": "population",
+  "meaning": "母集団・個体群",
+  "example": "The sample was too small to represent the wider population.",
+  "example_ja": "その標本は小さすぎて、より大きな母集団を代表できなかった。",
+  "note": "統計・生物の文脈。「人口」とは限らない"
+ },
+ {
+  "head": "constant(名詞)",
+  "meaning": "不変のもの・定数",
+  "example": "Change has been the one constant in the history of the language.",
+  "example_ja": "変化こそが、その言語の歴史における唯一不変のものであった。",
+  "note": "形容詞「絶え間ない」と区別"
+ },
+ {
+  "head": "treatment",
+  "meaning": "扱い方・論じ方",
+  "example": "The book offers a balanced treatment of a highly controversial subject.",
+  "example_ja": "その本は極めて論争の多い主題をバランスよく論じている。",
+  "note": "「治療」ではない"
+ },
+ {
+  "head": "cover",
+  "meaning": "(範囲・主題を)扱う・含む",
+  "example": "The survey covers the period from 1850 to the present day.",
+  "example_ja": "その調査は1850年から現在までの期間を扱っている。",
+  "note": "「覆う」より広い。「(費用を)まかなう」の意も"
+ },
+ {
+  "head": "bounds",
+  "meaning": "限界・範囲",
+  "example": "Such questions lie beyond the bounds of what science can answer.",
+  "example_ja": "そのような問いは科学が答えうる範囲を超えている。",
+  "note": "複数形。within the bounds of ~"
+ },
+ {
+  "head": "margin",
+  "meaning": "差・余裕・余地",
+  "example": "The proposal was rejected by a very narrow margin.",
+  "example_ja": "その提案はごくわずかな差で否決された。",
+  "note": "「余白」のほか margin of error「誤差の範囲」"
+ },
+ {
+  "head": "edge",
+  "meaning": "優位・強み",
+  "example": "Early access to writing gave these societies an edge over their rivals.",
+  "example_ja": "早くから文字を手にしたことで、これらの社会は競争相手より優位に立った。",
+  "note": "have an edge over ~。「端」ではない"
+ },
+ {
+  "head": "lead(名詞)",
+  "meaning": "先例・手本",
+  "example": "Other countries soon followed the lead of the Scandinavian states.",
+  "example_ja": "他の国々もすぐに北欧諸国の先例にならった。",
+  "note": "follow the lead of ~"
+ },
+ {
+  "head": "break",
+  "meaning": "断絶・決別",
+  "example": "The movement represented a clean break with the artistic past.",
+  "example_ja": "その運動は芸術上の過去とのきっぱりとした決別を意味した。",
+  "note": "a break with ~。「休憩」ではない"
+ },
+ {
+  "head": "departure",
+  "meaning": "(慣例からの)逸脱・新機軸",
+  "example": "The decision marked a sharp departure from previous policy.",
+  "example_ja": "その決定は従来の政策からの大きな転換となった。",
+  "note": "a departure from ~。「出発」ではない"
+ },
+ {
+  "head": "course",
+  "meaning": "進路・成り行き",
+  "example": "A single discovery can change the course of an entire science.",
+  "example_ja": "たった一つの発見が一つの科学全体の進路を変えることがある。",
+  "note": "「講座」ではない"
+ },
+ {
+  "head": "passage",
+  "meaning": "(時の)経過",
+  "example": "With the passage of time, the original meaning was forgotten.",
+  "example_ja": "時の経過とともに、元の意味は忘れ去られた。",
+  "note": "「(文章の)一節」「通路」と区別"
+ },
+ {
+  "head": "succeed",
+  "meaning": "後を継ぐ・〜の後に来る",
+  "example": "The Bronze Age was succeeded by a period of rapid change.",
+  "example_ja": "青銅器時代の後には急速な変化の時期が続いた。",
+  "note": "他動詞。「成功する」ではない"
+ },
+ {
+  "head": "follow",
+  "meaning": "(話・議論を)理解する",
+  "example": "Few readers can follow the argument without some knowledge of logic.",
+  "example_ja": "論理学の知識がいくらかなければ、その議論を理解できる読者はほとんどいない。",
+  "note": "「後に続く」ではない"
+ },
+ {
+  "head": "lie",
+  "meaning": "(原因・問題・答えが)存在する",
+  "example": "The real difficulty lies not in the theory but in its application.",
+  "example_ja": "本当の困難は理論にではなく、その応用にある。",
+  "note": "lie in ~。「横たわる」と訳さない"
+ },
+ {
+  "head": "escape",
+  "meaning": "(注意・記憶などから)逃れる",
+  "example": "The significance of this passage has escaped most commentators.",
+  "example_ja": "この一節の重要性は、大半の注釈者に見落とされてきた。",
+  "note": "物事が主語、人が目的語になる"
+ },
+ {
+  "head": "defy",
+  "meaning": "(説明・分類などを)受けつけない",
+  "example": "The painting defies any simple classification by style or period.",
+  "example_ja": "その絵は様式や時代による単純な分類をいっさい受けつけない。",
+  "note": "「反抗する」の比喩的用法"
+ },
+ {
+  "head": "challenge(動詞)",
+  "meaning": "異議を唱える",
+  "example": "Recent studies have challenged the view that memory declines steadily with age.",
+  "example_ja": "近年の研究は、記憶力が年齢とともに着実に衰えるという見方に異議を唱えている。",
+  "note": "「挑戦する」と訳すと不自然"
+ },
+ {
+  "head": "question(動詞)",
+  "meaning": "疑う・疑問視する",
+  "example": "Nobody at the time questioned the accuracy of these early maps.",
+  "example_ja": "当時、これらの初期の地図の正確さを疑う者はいなかった。",
+  "note": "「質問する」ではない"
+ },
+ {
+  "head": "suspect",
+  "meaning": "〜ではないかと思う",
+  "example": "Many researchers suspect that the true figure is considerably higher.",
+  "example_ja": "多くの研究者は、実際の数値はかなり高いのではないかと考えている。",
+  "note": "doubt(〜ではないと思う)と逆方向"
+ },
+ {
+  "head": "mirror(動詞)",
+  "meaning": "反映する・よく似ている",
+  "example": "Changes in vocabulary often mirror changes in social attitudes.",
+  "example_ja": "語彙の変化はしばしば社会の意識の変化を反映する。",
+  "note": "名詞「鏡」と区別"
+ },
+ {
+  "head": "voice(動詞)",
+  "meaning": "(意見・懸念を)表明する",
+  "example": "Several experts voiced concern about the speed of the reforms.",
+  "example_ja": "数人の専門家が改革の速さについて懸念を表明した。",
+  "note": "名詞「声」と区別"
+ },
+ {
+  "head": "air",
+  "meaning": "様子・雰囲気",
+  "example": "The building has an air of quiet authority.",
+  "example_ja": "その建物には静かな威厳の雰囲気がある。",
+  "note": "an air of ~。「空気」ではない"
+ },
+ {
+  "head": "color(動詞)",
+  "meaning": "(判断・見方に)影響する・ゆがめる",
+  "example": "Our expectations inevitably color the way we interpret new evidence.",
+  "example_ja": "私たちの予想は、新しい証拠の解釈の仕方に必然的に影響を与える。",
+  "note": "名詞「色」と区別。英綴りは colour"
+ },
+ {
+  "head": "shade",
+  "meaning": "微妙な差異・ニュアンス",
+  "example": "The word has several shades of meaning that no translation can capture.",
+  "example_ja": "その語には、どんな翻訳でも捉えきれない微妙な意味合いがいくつかある。",
+  "note": "shades of meaning。「陰」ではない"
+ },
+ {
+  "head": "light",
+  "meaning": "見方・観点",
+  "example": "The letters show the famous scientist in a very different light.",
+  "example_ja": "それらの手紙は、その有名な科学者をまったく異なる見方で示している。",
+  "note": "in a ~ light。「光」ではない"
+ },
+ {
+  "head": "regard",
+  "meaning": "配慮・敬意",
+  "example": "The plan was drawn up with little regard for local traditions.",
+  "example_ja": "その計画は地元の伝統にほとんど配慮せずに作成された。",
+  "note": "名詞。regard for ~"
+ },
+ {
+  "head": "respect",
+  "meaning": "点・事項",
+  "example": "In this respect, the two languages are remarkably similar.",
+  "example_ja": "この点で、二つの言語は驚くほど似ている。",
+  "note": "「尊敬」ではない"
+ },
+ {
+  "head": "point",
+  "meaning": "意味・目的",
+  "example": "There is little point in collecting data that nobody will analyze.",
+  "example_ja": "誰も分析しないデータを集めることにはほとんど意味がない。",
+  "note": "「点」「要点」と区別"
+ },
+ {
+  "head": "scheme",
+  "meaning": "体系・仕組み",
+  "example": "No single classification scheme can capture this diversity completely.",
+  "example_ja": "どんな単一の分類体系も、この多様性を完全には捉えられない。",
+  "note": "「たくらみ・計画」の意もある"
+ },
+ {
+  "head": "practice",
+  "meaning": "慣行・慣習",
+  "example": "The practice of naming children after ancestors is found in many cultures.",
+  "example_ja": "子どもに祖先の名をつける慣習は多くの文化に見られる。",
+  "note": "「練習」ではない"
+ },
+ {
+  "head": "convention",
+  "meaning": "慣習・しきたり",
+  "example": "By convention, the author's name appears before the title.",
+  "example_ja": "慣例により、著者名は題名の前に置かれる。",
+  "note": "「大会・協定」の意もある"
+ },
+ {
+  "head": "institution",
+  "meaning": "制度・慣習",
+  "example": "Marriage is one of the oldest institutions in human society.",
+  "example_ja": "結婚は人間社会で最も古い制度の一つである。",
+  "note": "「機関・施設」と区別"
+ },
+ {
+  "head": "establishment",
+  "meaning": "体制・支配層",
+  "example": "The scientific establishment was slow to accept the new theory.",
+  "example_ja": "科学界の主流派は新しい理論をなかなか受け入れなかった。",
+  "note": "the ~ establishment。「設立」ではない"
+ },
+ {
+  "head": "constitution",
+  "meaning": "構成・体質",
+  "example": "The chemical constitution of the atmosphere has changed over geological time.",
+  "example_ja": "大気の化学的組成は地質学的な時間の中で変化してきた。",
+  "note": "「憲法」ではない"
+ },
+ {
+  "head": "composition",
+  "meaning": "構成・組成",
+  "example": "The social composition of the city changed rapidly after the war.",
+  "example_ja": "その都市の社会構成は戦後急速に変化した。",
+  "note": "「作文・作曲」と区別"
+ },
+ {
+  "head": "economy",
+  "meaning": "節約・無駄のなさ",
+  "example": "The proof is admired for its elegance and economy.",
+  "example_ja": "その証明は優雅さと無駄のなさゆえに称賛されている。",
+  "note": "「経済」ではない"
+ },
+ {
+  "head": "industry",
+  "meaning": "勤勉",
+  "example": "He owed his success less to talent than to sheer industry.",
+  "example_ja": "彼の成功は才能よりも、ひたすらな勤勉さのおかげだった。",
+  "note": "「産業」ではない。形容詞は industrious"
+ },
+ {
+  "head": "commitment",
+  "meaning": "深い関与・傾倒",
+  "example": "Her commitment to social justice shaped every aspect of her research.",
+  "example_ja": "社会正義への彼女の傾倒は、その研究のあらゆる面を方向づけた。",
+  "note": "「約束・公約」の意もある"
+ },
+ {
+  "head": "matter(名詞)",
+  "meaning": "物質",
+  "example": "Physicists still cannot explain what most of the matter in the universe is.",
+  "example_ja": "物理学者は宇宙の物質の大半が何であるかをいまだに説明できない。",
+  "note": "不可算。「問題・事柄」と区別"
+ },
+ {
+  "head": "substance",
+  "meaning": "実質・中身",
+  "example": "The speech was long on style but short on substance.",
+  "example_ja": "その演説は体裁ばかりで中身に乏しかった。",
+  "note": "「物質」と区別"
+ },
+ {
+  "head": "fruit",
+  "meaning": "成果",
+  "example": "The theory was the fruit of twenty years of patient observation.",
+  "example_ja": "その理論は20年に及ぶ辛抱強い観察の成果だった。",
+  "note": "the fruit(s) of ~"
+ },
+ {
+  "head": "branch",
+  "meaning": "部門・分野",
+  "example": "Statistics has become an indispensable branch of modern biology.",
+  "example_ja": "統計学は現代生物学の不可欠な一部門となっている。",
+  "note": "「枝」の比喩的用法"
+ },
+ {
+  "head": "strain",
+  "meaning": "重圧・負担",
+  "example": "Rapid population growth put a severe strain on the water supply.",
+  "example_ja": "急速な人口増加は水の供給に深刻な負担をかけた。",
+  "note": "「(細菌などの)株・系統」の意もある"
+ },
+ {
+  "head": "tension",
+  "meaning": "対立・緊張関係",
+  "example": "There is an obvious tension between economic growth and environmental protection.",
+  "example_ja": "経済成長と環境保護の間には明らかな対立関係がある。",
+  "note": "tension between A and B"
+ },
+ {
+  "head": "reaction",
+  "meaning": "反発・反動",
+  "example": "Romanticism was partly a reaction against the rationalism of the previous century.",
+  "example_ja": "ロマン主義は、ある面では前世紀の合理主義に対する反動だった。",
+  "note": "a reaction against ~"
+ },
+ {
+  "head": "reception",
+  "meaning": "受け止められ方・評判",
+  "example": "The book met with a hostile reception from most reviewers.",
+  "example_ja": "その本は大半の書評家から敵意ある受け止め方をされた。",
+  "note": "「受付・歓迎会」ではない"
+ },
+ {
+  "head": "currency",
+  "meaning": "流通・普及",
+  "example": "The idea gained wide currency among educators in the 1990s.",
+  "example_ja": "その考えは1990年代に教育者の間で広く普及した。",
+  "note": "gain currency。「通貨」ではない"
+ },
+ {
+  "head": "lot",
+  "meaning": "運命・境遇",
+  "example": "Technology has done much to improve the lot of ordinary workers.",
+  "example_ja": "技術は一般労働者の境遇を改善するのに大いに貢献してきた。",
+  "note": "one's lot。「たくさん」ではない"
+ },
+ {
+  "head": "condition(動詞)",
+  "meaning": "条件づける・左右する",
+  "example": "Our perception of color is conditioned by the language we speak.",
+  "example_ja": "私たちの色の知覚は、話す言語によって条件づけられている。",
+  "note": "名詞「状態・条件」と区別"
+ },
+ {
+  "head": "standing",
+  "meaning": "地位・評価",
+  "example": "The scandal seriously damaged the university's standing in the academic world.",
+  "example_ja": "その不祥事は学界におけるその大学の評価を大きく傷つけた。",
+  "note": "名詞。long-standing は「長年の」"
+ },
+ {
+  "head": "room",
+  "meaning": "余地",
+  "example": "The evidence leaves little room for any other interpretation.",
+  "example_ja": "その証拠は他の解釈の余地をほとんど残さない。",
+  "note": "不可算。「部屋」ではない"
+ },
+ {
+  "head": "weather(動詞)",
+  "meaning": "(困難を)切り抜ける",
+  "example": "Small family farms weathered the crisis better than large estates.",
+  "example_ja": "小規模な家族農場は大農園よりもうまくその危機を切り抜けた。",
+  "note": "名詞「天気」と区別"
+ },
+ {
+  "head": "raise",
+  "meaning": "(問題・疑問を)提起する",
+  "example": "The experiment raises difficult questions about the nature of consent.",
+  "example_ja": "その実験は同意の本質について難しい問題を提起している。",
+  "note": "「上げる・育てる」ではない"
+ },
+ {
+  "head": "pose",
+  "meaning": "(問題・脅威を)もたらす",
+  "example": "Rising sea levels pose a serious threat to low-lying islands.",
+  "example_ja": "海面の上昇は低地の島々に深刻な脅威をもたらしている。",
+  "note": "「ポーズをとる」ではない"
+ },
+ {
+  "head": "present(動詞)",
+  "meaning": "(問題・困難を)もたらす・呈する",
+  "example": "Translating poetry presents difficulties that prose rarely does.",
+  "example_ja": "詩の翻訳は、散文ではめったに生じない困難をもたらす。",
+  "note": "アクセントは第2音節"
+ },
+ {
+  "head": "represent",
+  "meaning": "〜に相当する・〜である",
+  "example": "This figure represents a tenfold increase over the previous decade.",
+  "example_ja": "この数値は直前の10年間に比べて10倍の増加にあたる。",
+  "note": "「代表する」「表す」と訳さない"
+ },
+ {
+  "head": "inform",
+  "meaning": "(考え・作品に)影響を与え特徴づける",
+  "example": "His early experience of poverty informs much of his later writing.",
+  "example_ja": "貧困という若い頃の経験が、彼の後年の著作の多くを方向づけている。",
+  "note": "「知らせる」ではない"
+ },
+ {
+  "head": "venture",
+  "meaning": "思い切って述べる・あえてする",
+  "example": "Few experts would venture a guess as to the final outcome.",
+  "example_ja": "最終的な結果について、あえて推測を述べる専門家はほとんどいないだろう。",
+  "note": "名詞「冒険的事業」と区別"
+ },
+ {
+  "head": "affect",
+  "meaning": "〜のふりをする・装う",
+  "example": "He affected indifference to criticism but was in fact deeply hurt.",
+  "example_ja": "彼は批判に無関心を装っていたが、実は深く傷ついていた。",
+  "note": "「影響する」ではない"
+ },
+ {
+  "head": "date(動詞)",
+  "meaning": "年代を特定する",
+  "example": "The tools have been dated to roughly forty thousand years ago.",
+  "example_ja": "その道具はおよそ4万年前のものと年代が特定されている。",
+  "note": "名詞「日付」と区別"
+ },
+ {
+  "head": "chart(動詞)",
+  "meaning": "(変化・経過を)跡づける・記録する",
+  "example": "The book charts the rise and fall of a great trading empire.",
+  "example_ja": "その本は、ある巨大な交易帝国の興亡を跡づけている。",
+  "note": "名詞「図表」と区別"
+ },
+ {
+  "head": "index",
+  "meaning": "指標",
+  "example": "Infant mortality is often used as an index of social development.",
+  "example_ja": "乳児死亡率はしばしば社会の発展度の指標として用いられる。",
+  "note": "「索引」ではない"
+ },
+ {
+  "head": "symptom",
+  "meaning": "(悪い事態の)兆候・表れ",
+  "example": "The rise in loneliness is a symptom of deeper social change.",
+  "example_ja": "孤独の増加は、より深い社会変化の表れである。",
+  "note": "「症状」の比喩的用法"
+ },
+ {
+  "head": "remedy",
+  "meaning": "是正する・改善する",
+  "example": "Money alone cannot remedy decades of neglect in rural schools.",
+  "example_ja": "資金だけでは、農村の学校が数十年放置されてきたことを是正できない。",
+  "note": "名詞「治療(薬)・改善策」"
+ },
+ {
+  "head": "people",
+  "meaning": "民族・国民",
+  "example": "Every people has its own stories about the origin of the world.",
+  "example_ja": "どの民族にも世界の起源についての独自の物語がある。",
+  "note": "a people / peoples と可算扱い"
+ },
+ {
+  "head": "student",
+  "meaning": "研究者・学徒",
+  "example": "Darwin was a lifelong student of the behavior of earthworms.",
+  "example_ja": "ダーウィンは生涯にわたってミミズの行動を研究した人だった。",
+  "note": "a student of ~。「学生」とは限らない"
+ },
+ {
+  "head": "exercise",
+  "meaning": "(権力・判断力を)行使する",
+  "example": "Judges must exercise great caution in interpreting such statements.",
+  "example_ja": "裁判官はそのような発言を解釈する際、細心の注意を払わなければならない。",
+  "note": "「運動する」ではない"
+ },
+ {
+  "head": "contest(動詞)",
+  "meaning": "異議を唱える・争う",
+  "example": "Few scholars now contest the claim that the letter is a forgery.",
+  "example_ja": "その手紙が偽造だという主張に異議を唱える学者は今やほとんどいない。",
+  "note": "アクセントは第2音節。名詞「競争」"
+ },
+ {
+  "head": "dispute(動詞)",
+  "meaning": "反論する・疑う",
+  "example": "Nobody disputes that the climate has changed; the question is why.",
+  "example_ja": "気候が変化したことに異論を唱える者はいない。問題はその理由である。",
+  "note": "名詞「論争」と区別"
+ },
+ {
+  "head": "effect(動詞)",
+  "meaning": "(変化などを)もたらす・実現する",
+  "example": "The new law failed to effect any real change in working conditions.",
+  "example_ja": "新しい法律は労働条件に実質的な変化を何ももたらせなかった。",
+  "note": "affect(影響する)と混同しない"
+ },
+ {
+  "head": "obtain",
+  "meaning": "(状況・規則が)通用している・存在する",
+  "example": "The conditions that obtained in medieval Europe no longer apply today.",
+  "example_ja": "中世ヨーロッパに存在していた諸条件は、今日ではもはや当てはまらない。",
+  "note": "自動詞。「得る」ではない"
+ },
+ {
+  "head": "temper",
+  "meaning": "和らげる・加減する",
+  "example": "His optimism was tempered by a clear awareness of the risks.",
+  "example_ja": "彼の楽観は、危険性についてのはっきりした認識によって和らげられていた。",
+  "note": "名詞「気性・かんしゃく」と区別"
+ },
+ {
+  "head": "merit",
+  "meaning": "〜に値する",
+  "example": "The proposal clearly merits more attention than it has received.",
+  "example_ja": "その提案は明らかに、これまで受けてきた以上の注目に値する。",
+  "note": "動詞。名詞「長所・価値」と区別"
+ },
+ {
+  "head": "warrant",
+  "meaning": "正当化する・〜に値する",
+  "example": "The available evidence does not warrant such a sweeping conclusion.",
+  "example_ja": "入手できる証拠では、そのような大ざっぱな結論は正当化されない。",
+  "note": "名詞「令状・保証」と区別"
+ },
+ {
+  "head": "become",
+  "meaning": "〜にふさわしい・似合う",
+  "example": "Such modesty becomes a scholar who knows the limits of knowledge.",
+  "example_ja": "そのような謙虚さは、知識の限界を知る学者にふさわしい。",
+  "note": "他動詞。「〜になる」ではない"
+ },
+ {
+  "head": "check",
+  "meaning": "抑制する・食い止める",
+  "example": "No institution existed that could check the power of the king.",
+  "example_ja": "王の権力を抑制できる制度は存在しなかった。",
+  "note": "「確認する」ではない。名詞でも「抑制」"
+ },
+ {
+  "head": "contain",
+  "meaning": "(拡大・感情を)抑え込む",
+  "example": "The authorities were unable to contain the spread of the disease.",
+  "example_ja": "当局はその病気の広がりを抑え込むことができなかった。",
+  "note": "「含む」ではない"
+ },
+ {
+  "head": "arrest",
+  "meaning": "(進行を)食い止める",
+  "example": "Nothing seemed able to arrest the decline of the old industrial towns.",
+  "example_ja": "古い工業都市の衰退を食い止められるものは何もないように思われた。",
+  "note": "「逮捕する」ではない"
+ },
+ {
+  "head": "survive",
+  "meaning": "〜の後まで残る・〜より長生きする",
+  "example": "Only a few fragments of the original text have survived the centuries.",
+  "example_ja": "原文のうち数世紀を経て残っているのは、ごくわずかな断片だけである。",
+  "note": "他動詞の用法"
+ },
+ {
+  "head": "occasion(動詞)",
+  "meaning": "引き起こす",
+  "example": "The announcement occasioned a great deal of public debate.",
+  "example_ja": "その発表は大きな社会的議論を引き起こした。",
+  "note": "名詞「機会・場合」と区別"
+ },
+ {
+  "head": "breed",
+  "meaning": "(悪い事態・感情を)生む",
+  "example": "Secrecy in government tends to breed suspicion among citizens.",
+  "example_ja": "政府の秘密主義は市民の間に疑念を生みがちである。",
+  "note": "「繁殖する・飼育する」の比喩的用法"
+ },
+ {
+  "head": "coin",
+  "meaning": "(新しい語句を)造り出す",
+  "example": "The term was coined by a sociologist in the early 1970s.",
+  "example_ja": "その用語は1970年代初めにある社会学者によって造られた。",
+  "note": "動詞。名詞「硬貨」と区別"
+ },
+ {
+  "head": "forge",
+  "meaning": "(関係・合意を)築き上げる",
+  "example": "The two movements forged an alliance that lasted for decades.",
+  "example_ja": "二つの運動は数十年続く同盟を築き上げた。",
+  "note": "「偽造する」の意もある"
+ },
+ {
+  "head": "exhaust",
+  "meaning": "使い尽くす・論じ尽くす",
+  "example": "These three examples do not exhaust the possibilities of the method.",
+  "example_ja": "これら三つの例で、その方法の可能性が尽くされるわけではない。",
+  "note": "「疲れさせる」ではない"
+ },
+ {
+  "head": "tax",
+  "meaning": "重い負担をかける・酷使する",
+  "example": "The task taxed the patience of even the most dedicated volunteers.",
+  "example_ja": "その作業は、最も熱心なボランティアの忍耐力にさえ重い負担をかけた。",
+  "note": "動詞。「課税する」の比喩的用法"
+ },
+ {
+  "head": "stretch",
+  "meaning": "(意味・規則を)拡大解釈する",
+  "example": "To call this a revolution is to stretch the meaning of the word.",
+  "example_ja": "これを革命と呼ぶのは、その語の意味を無理に広げることである。",
+  "note": "「伸ばす」の比喩的用法"
+ },
+ {
+  "head": "wanting",
+  "meaning": "欠けている・不十分な",
+  "example": "The theory was tested against the new data and found wanting.",
+  "example_ja": "その理論は新しいデータに照らして検証され、不十分だと判明した。",
+  "note": "be found wanting。「欲しがっている」ではない"
+ },
+ {
+  "head": "loose",
+  "meaning": "厳密でない・大まかな",
+  "example": "The word is used here in a rather loose sense.",
+  "example_ja": "その語はここではかなり緩い意味で使われている。",
+  "note": "「ゆるい」の比喩的用法。lose と混同しない"
+ },
+ {
+  "head": "close",
+  "meaning": "綿密な・注意深い",
+  "example": "A close reading of the text reveals several contradictions.",
+  "example_ja": "その文章を綿密に読むと、いくつかの矛盾が明らかになる。",
+  "note": "形容詞 /kloʊs/。「近い」ではない"
+ },
+ {
+  "head": "remote",
+  "meaning": "(可能性が)わずかな",
+  "example": "There is only a remote possibility that the two events are unrelated.",
+  "example_ja": "二つの出来事が無関係である可能性はごくわずかしかない。",
+  "note": "「遠い」の比喩的用法"
+ },
+ {
+  "head": "level",
+  "meaning": "(非難・批判を)向ける",
+  "example": "The same criticism has been leveled at almost every new medium.",
+  "example_ja": "同じ批判が、ほとんどすべての新しいメディアに向けられてきた。",
+  "note": "level A at / against B。動詞"
+ },
+ {
+  "head": "direct",
+  "meaning": "(注意・努力を)向ける",
+  "example": "Most of the criticism was directed at the methods, not the conclusions.",
+  "example_ja": "批判の大半は結論ではなく方法に向けられていた。",
+  "note": "動詞。「直接の」と区別"
+ },
+ {
+  "head": "parallel",
+  "meaning": "類似点・匹敵するもの",
+  "example": "There are striking parallels between the two revolutions.",
+  "example_ja": "二つの革命の間には著しい類似点がある。",
+  "note": "名詞。「平行の」ではない。動詞で「匹敵する」"
+ },
+ {
+  "head": "rival",
+  "meaning": "匹敵する",
+  "example": "No other city could rival Alexandria as a center of learning.",
+  "example_ja": "学問の中心地としてアレクサンドリアに匹敵する都市はほかになかった。",
+  "note": "動詞。名詞「競争相手」と区別"
+ },
+ {
+  "head": "conduct",
+  "meaning": "行い・ふるまい",
+  "example": "The report examined the conduct of officials during the crisis.",
+  "example_ja": "その報告書は、危機の間の役人たちの行動を検証した。",
+  "note": "名詞。アクセントは第1音節"
+ },
+ {
+  "head": "fashion",
+  "meaning": "やり方・流儀",
+  "example": "The birds behaved in a similar fashion when the test was repeated.",
+  "example_ja": "実験を繰り返したときも、その鳥たちは同じように振る舞った。",
+  "note": "in a ~ fashion。「流行」ではない"
+ },
+ {
+  "head": "set",
+  "meaning": "決まった・型どおりの",
+  "example": "There is no set procedure for dealing with such cases.",
+  "example_ja": "そのような事例に対処するための決まった手順はない。",
+  "note": "形容詞。set phrase「決まり文句」"
+ },
+ {
+  "head": "attendant",
+  "meaning": "付随する・伴って起こる",
+  "example": "Rapid growth and its attendant problems dominated the debate.",
+  "example_ja": "急速な成長とそれに伴う諸問題が議論の中心となった。",
+  "note": "形容詞。「係員」ではない"
+ },
+ {
+  "head": "unqualified",
+  "meaning": "無条件の・全面的な",
+  "example": "The experiment was far from an unqualified success.",
+  "example_ja": "その実験は、全面的な成功とは到底言えなかった。",
+  "note": "「資格のない」ではない"
+ },
+ {
+  "head": "thesis",
+  "meaning": "主張・命題",
+  "example": "The central thesis of the book is that cities make us smarter.",
+  "example_ja": "その本の中心的な主張は、都市が私たちを賢くするというものである。",
+  "note": "「論文」ではない"
+ },
+ {
+  "head": "proposition",
+  "meaning": "命題・主張",
+  "example": "Few would accept the proposition that all cultures value the same things.",
+  "example_ja": "すべての文化が同じものを重んじるという命題を受け入れる人はほとんどいないだろう。",
+  "note": "「提案」の意もある"
+ },
+ {
+  "head": "conviction",
+  "meaning": "確信・信念",
+  "example": "She wrote with the conviction of someone who had seen the evidence.",
+  "example_ja": "彼女は、証拠を自分の目で見た者ならではの確信をもって書いた。",
+  "note": "「有罪判決」の意もある"
+ },
+ {
+  "head": "sentiment",
+  "meaning": "(世間の)意見・感情",
+  "example": "Public sentiment turned sharply against the project after the accident.",
+  "example_ja": "事故の後、世論はその事業に対して急速に批判的になった。",
+  "note": "「感傷」とは限らない"
+ },
+ {
+  "head": "dimension",
+  "meaning": "側面・局面",
+  "example": "The debate has an ethical dimension that is often overlooked.",
+  "example_ja": "その議論には、しばしば見落とされる倫理的な側面がある。",
+  "note": "「寸法・次元」の比喩的用法"
+ },
+ {
+  "head": "gravity",
+  "meaning": "重大さ",
+  "example": "Few people at the time understood the gravity of the situation.",
+  "example_ja": "当時、事態の重大さを理解していた人はほとんどいなかった。",
+  "note": "「重力」ではない"
+ },
+ {
+  "head": "elements",
+  "meaning": "(風雨などの)自然の力",
+  "example": "The ruins have been exposed to the elements for centuries.",
+  "example_ja": "その遺跡は何世紀もの間、風雨にさらされてきた。",
+  "note": "the elements の形で"
+ },
+ {
+  "head": "drive",
+  "meaning": "衝動・欲求",
+  "example": "The drive to explore seems to be a basic feature of human nature.",
+  "example_ja": "探究しようとする衝動は人間本性の基本的な特徴であるように思われる。",
+  "note": "名詞。「運転」ではない"
+ },
+ {
+  "head": "taste",
+  "meaning": "好み・審美眼",
+  "example": "Popular taste in music changed dramatically during the 1960s.",
+  "example_ja": "音楽についての大衆の好みは1960年代に劇的に変化した。",
+  "note": "「味」ではない"
+ },
+ {
+  "head": "touch",
+  "meaning": "少量・〜気味",
+  "example": "There is a touch of irony in the final sentence.",
+  "example_ja": "最後の一文にはかすかな皮肉がある。",
+  "note": "a touch of ~。「接触」ではない"
+ }
+]

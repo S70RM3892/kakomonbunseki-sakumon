@@ -192,7 +192,7 @@ def export_app(poly, vocab, ja, count):
         f = os.path.join(HERE, 'extra', name)
         return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else []
 
-    have = {(it['deck'], it['front'].lower()) for it in items}
+    have = set()  # 未出どうしの見出しの重複だけ除く(既出と同じ語でも別語義なら入れる)
     for name, deck in [('polysemy.json', 'poly'), ('phrases.json', 'phrase'), ('affixes.json', 'affix'), ('inference.json', 'infer')]:
         for e in extra(name):
             if (deck, e['head'].lower()) in have:
