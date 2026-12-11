@@ -1,0 +1,1202 @@
+[
+ {
+  "head": "far-fetched",
+  "meaning": "こじつけの、ありそうにない",
+  "example": "The theory sounded far-fetched at first, but later experiments showed that it was not so unlikely after all.",
+  "example_ja": "その説は初めはこじつけに聞こえたが、後の実験で、結局それほどありえない話ではないことが示された。",
+  "note": "語形: far + fetch(取ってくる)+ -ed で「遠くから無理に持ってきた」。後半の not so unlikely も裏づけになる",
+  "clue_type": "語形"
+ },
+ {
+  "head": "time-honored",
+  "meaning": "昔から続いている、由緒ある",
+  "example": "The villagers still follow the time-honored custom of sharing the first harvest with their neighbors.",
+  "example_ja": "村人たちは、最初の収穫を隣人と分け合うという昔ながらの習慣を今も守っている。",
+  "note": "語形: time + honor + -ed で「時間によって尊ばれてきた」。still も手がかり",
+  "clue_type": "語形"
+ },
+ {
+  "head": "hard-won",
+  "meaning": "苦労して勝ち取った",
+  "example": "Nobody wanted to give up the hard-won rights that had taken workers decades of struggle to obtain.",
+  "example_ja": "労働者が数十年の闘いを経てようやく得た、苦労の末の権利を、誰も手放したくなかった。",
+  "note": "語形: hard(苦労して)+ won(win の過去分詞)。関係詞節が同じ内容を言い直している",
+  "clue_type": "語形"
+ },
+ {
+  "head": "deep-seated",
+  "meaning": "根深い",
+  "example": "Deep-seated prejudices do not disappear overnight; they have been part of people's thinking for generations.",
+  "example_ja": "根深い偏見は一夜にして消えはしない。何世代にもわたって人々の考え方の一部になってきたのだ。",
+  "note": "語形: deep + seat(据える)+ -ed で「深く据えつけられた」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "overstate",
+  "meaning": "大げさに言う、誇張する",
+  "example": "It is easy to overstate the role of talent and to forget how much depends on practice.",
+  "example_ja": "才能の役割を大げさに言い、どれほど多くのことが練習にかかっているかを忘れるのはたやすい。",
+  "note": "語形: over-(過度に)+ state(述べる)。反対は understate",
+  "clue_type": "語形"
+ },
+ {
+  "head": "understatement",
+  "meaning": "控えめすぎる言い方",
+  "example": "To say that the winter was cold would be an understatement: the river stayed frozen for three months.",
+  "example_ja": "その冬は寒かったと言うのでは控えめすぎるだろう。川は三か月間凍ったままだったのだ。",
+  "note": "語形: under-(不十分に)+ statement。コロンの後ろが「実際はもっとひどい」ことを示す",
+  "clue_type": "語形"
+ },
+ {
+  "head": "misguided",
+  "meaning": "見当違いの、誤った考えに基づく",
+  "example": "The policy was well-intentioned but misguided, because it was based on a false picture of how people actually behave.",
+  "example_ja": "その政策は善意から出たものだったが見当違いだった。人が実際にどう行動するかについての誤った理解に基づいていたからだ。",
+  "note": "語形: mis-(誤って)+ guide + -ed で「誤って導かれた」。because 以下が理由を説明している",
+  "clue_type": "語形"
+ },
+ {
+  "head": "unsettling",
+  "meaning": "不安にさせる、落ち着かなくさせる",
+  "example": "There is something unsettling about a machine that can imitate a human voice perfectly; many listeners feel uneasy without knowing why.",
+  "example_ja": "人間の声を完璧にまねる機械には、どこか人を不安にさせるところがある。聞く人の多くは、なぜだかわからないまま落ち着かない気持ちになる。",
+  "note": "語形: un- + settle(落ち着かせる)+ -ing。後半の feel uneasy が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "forerunner",
+  "meaning": "先駆け、前身",
+  "example": "The mechanical calculator of the seventeenth century is often described as a forerunner of the modern computer.",
+  "example_ja": "17 世紀の機械式計算機は、現代のコンピューターの先駆けだとよく言われる。",
+  "note": "語形: fore-(前に)+ runner で「先に走った者」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "afterthought",
+  "meaning": "後からの思いつき、付け足し",
+  "example": "Safety was treated as an afterthought, added to the design only when the building was almost complete.",
+  "example_ja": "安全性は後からの付け足しとして扱われ、建物がほぼ完成したときになってようやく設計に加えられた。",
+  "note": "語形: after + thought。後ろの分詞句が具体的に説明している",
+  "clue_type": "語形"
+ },
+ {
+  "head": "hindsight",
+  "meaning": "後から振り返って初めてわかること、後知恵",
+  "example": "With hindsight, the warning signs were obvious, but at the time nobody noticed them.",
+  "example_ja": "今から振り返れば危険の兆候は明らかだったが、当時は誰も気づかなかった。",
+  "note": "語形: hind(後ろ。behind の hind)+ sight。at the time との対比でも決まる",
+  "clue_type": "語形"
+ },
+ {
+  "head": "foresight",
+  "meaning": "先を見通す力、先見の明",
+  "example": "She had the foresight to keep copies of the letters, which proved valuable twenty years later.",
+  "example_ja": "彼女には先を見通す力があって手紙の写しを取っておいた。それが 20 年後に貴重なものとなった。",
+  "note": "語形: fore-(前もって)+ sight。hindsight の反対",
+  "clue_type": "語形"
+ },
+ {
+  "head": "latecomer",
+  "meaning": "後から参入した者、遅れて来た人",
+  "example": "As a latecomer to the industry, the company could learn from the mistakes of those that had entered earlier.",
+  "example_ja": "その業界への参入が遅かったので、その会社は先に参入していた企業の失敗から学ぶことができた。",
+  "note": "語形: late + come + -er。those that had entered earlier と対になっている",
+  "clue_type": "語形"
+ },
+ {
+  "head": "wrongdoing",
+  "meaning": "不正行為、悪事",
+  "example": "The report cleared the minister of any wrongdoing, concluding that he had broken no rules.",
+  "example_ja": "報告書は、大臣は何の規則も破っていないと結論づけ、不正行為の疑いを晴らした。",
+  "note": "語形: wrong + doing。後半の had broken no rules が内容を示す",
+  "clue_type": "語形"
+ },
+ {
+  "head": "outspoken",
+  "meaning": "遠慮なくものを言う",
+  "example": "He was an outspoken critic of the plan and never hesitated to say in public what others only whispered.",
+  "example_ja": "彼はその計画を遠慮なく批判し、他の人が小声でしか言わないことを公の場で言うのをためらわなかった。",
+  "note": "語形: speak out(はっきり意見を言う)の過去分詞形。and 以下が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "single-handedly",
+  "meaning": "独力で",
+  "example": "No scientist single-handedly created the theory; it grew out of the work of many researchers.",
+  "example_ja": "その理論を独力で作り上げた科学者はいない。それは多くの研究者の仕事から生まれたものだ。",
+  "note": "語形: single + hand + -ed + -ly で「一人の手で」。後半の many researchers と対比",
+  "clue_type": "語形"
+ },
+ {
+  "head": "wholeheartedly",
+  "meaning": "心から、全面的に",
+  "example": "I wholeheartedly agree with the proposal and have no doubts about it at all.",
+  "example_ja": "私はその提案に心から賛成であり、何の疑いも持っていない。",
+  "note": "語形: whole + heart + -ed + -ly で「心の全部で」。half-hearted の反対",
+  "clue_type": "語形"
+ },
+ {
+  "head": "age-old",
+  "meaning": "大昔からある",
+  "example": "Whether character is shaped by birth or by upbringing is an age-old question that philosophers were already debating two thousand years ago.",
+  "example_ja": "性格が生まれで決まるのか育ちで決まるのかは大昔からある問いで、哲学者たちは二千年前にすでに議論していた。",
+  "note": "語形: age(時代)+ old。関係詞節が古さを具体的に示す",
+  "clue_type": "語形"
+ },
+ {
+  "head": "worldview",
+  "meaning": "世界観、ものの見方",
+  "example": "Learning another language can change your worldview, that is, the way you see and make sense of everything around you.",
+  "example_ja": "別の言語を学ぶと世界観、つまり身の回りのすべてをどう見てどう理解するかが変わることがある。",
+  "note": "語形: world + view。that is 以下が定義になっている",
+  "clue_type": "語形"
+ },
+ {
+  "head": "workload",
+  "meaning": "仕事量",
+  "example": "Teachers complain that their workload has grown so much that they have little time left to prepare lessons.",
+  "example_ja": "教師たちは、仕事量が増えすぎて授業の準備をする時間がほとんど残らないと不満を述べている。",
+  "note": "語形: work + load(荷)で「背負っている仕事の量」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "downside",
+  "meaning": "欠点、マイナス面",
+  "example": "The downside of living in the countryside is the lack of public transport, though the advantages are many.",
+  "example_ja": "田舎暮らしの欠点は公共交通機関がないことだ。もっとも利点も多いのだが。",
+  "note": "語形: down + side。though 以下の advantages と対になる",
+  "clue_type": "語形"
+ },
+ {
+  "head": "standstill",
+  "meaning": "完全な停止",
+  "example": "Heavy snow brought the whole city to a standstill; no trains or buses ran for two days.",
+  "example_ja": "大雪で街全体が完全に止まってしまった。二日間、電車もバスも動かなかった。",
+  "note": "語形: stand still(じっと立っている)の名詞化。bring ~ to a standstill の形で使う",
+  "clue_type": "語形"
+ },
+ {
+  "head": "cornerstone",
+  "meaning": "土台、最も重要な基礎",
+  "example": "Trust between doctor and patient is the cornerstone of good medical care; without it, nothing else works.",
+  "example_ja": "医師と患者の信頼関係はよい医療の土台である。それがなければ他の何もうまくいかない。",
+  "note": "語形: corner + stone で「建物の隅に据える礎石」。比喩として使う",
+  "clue_type": "語形"
+ },
+ {
+  "head": "stepping stone",
+  "meaning": "足がかり、次へ進むための段階",
+  "example": "He regarded the job not as a goal in itself but as a stepping stone to a career in research.",
+  "example_ja": "彼はその仕事を、それ自体が目的なのではなく、研究者の道に進むための足がかりだと考えていた。",
+  "note": "語形: step + stone で「川を渡るための踏み石」。not A but B の対比でも決まる",
+  "clue_type": "語形"
+ },
+ {
+  "head": "bottleneck",
+  "meaning": "全体の流れを妨げる箇所、障害",
+  "example": "The shortage of trained staff has become a bottleneck that slows down the entire project.",
+  "example_ja": "訓練を受けた職員の不足が、計画全体を遅らせる障害になっている。",
+  "note": "語形: bottle + neck で「瓶の細い首」。そこで流れが滞る。関係詞節が働きを説明している",
+  "clue_type": "語形"
+ },
+ {
+  "head": "backfire",
+  "meaning": "裏目に出る",
+  "example": "The attempt to hide the mistake backfired: once it was discovered, the public was even angrier.",
+  "example_ja": "誤りを隠そうとした試みは裏目に出た。発覚すると、世間はいっそう怒ったのだ。",
+  "note": "語形: back + fire で「火が逆に噴き出す」。コロンの後ろが予想と逆の結果を述べる",
+  "clue_type": "語形"
+ },
+ {
+  "head": "sidestep",
+  "meaning": "(問題・質問を)避ける",
+  "example": "The speaker sidestepped the question about cost and talked instead about the benefits.",
+  "example_ja": "講演者は費用についての質問をかわし、代わりに利点について話した。",
+  "note": "語形: side + step で「横に一歩よける」。instead が手がかり",
+  "clue_type": "語形"
+ },
+ {
+  "head": "overshadow",
+  "meaning": "〜の影を薄くする、目立たなくする",
+  "example": "Her later novels were overshadowed by the enormous success of her first, and few people read them today.",
+  "example_ja": "彼女の後期の小説は第一作の大成功の陰に隠れ、今日では読む人も少ない。",
+  "note": "語形: over + shadow で「上から影を落とす」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "outstrip",
+  "meaning": "〜を上回る",
+  "example": "In many cities, the demand for housing has outstripped supply, and prices have risen sharply.",
+  "example_ja": "多くの都市で住宅の需要が供給を上回り、価格が急上昇している。",
+  "note": "語形: out-(〜よりまさって)が動詞についた形。prices have risen が結果として裏づける",
+  "clue_type": "語形"
+ },
+ {
+  "head": "underpin",
+  "meaning": "下から支える、〜の基礎となる",
+  "example": "The assumptions that underpin the theory have rarely been examined, although everything else rests on them.",
+  "example_ja": "その理論を支えている前提は、他のすべてがその上に成り立っているにもかかわらず、ほとんど検討されてこなかった。",
+  "note": "語形: under + pin(留める)。although 節の rests on them が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "downplay",
+  "meaning": "重要でないかのように扱う",
+  "example": "Officials tried to downplay the danger, insisting that there was nothing to worry about.",
+  "example_ja": "当局は心配することは何もないと言い張り、危険を小さく見せようとした。",
+  "note": "語形: down + play。play down の語順を入れ替えた動詞。分詞句が具体的な内容",
+  "clue_type": "語形"
+ },
+ {
+  "head": "uproot",
+  "meaning": "根こそぎにする、住み慣れた土地から引き離す",
+  "example": "The construction of the dam uprooted thousands of families who had lived in the valley for generations.",
+  "example_ja": "ダムの建設によって、何世代もその谷に暮らしてきた何千もの家族が土地を追われた。",
+  "note": "語形: up + root で「根を引き抜く」。人に使うと「住む場所を奪う」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "foreshadow",
+  "meaning": "前もって示す、〜の前触れとなる",
+  "example": "The small protests of that spring foreshadowed the much larger changes that came a year later.",
+  "example_ja": "その春の小さな抗議運動は、一年後に訪れるはるかに大きな変化の前触れだった。",
+  "note": "語形: fore-(前もって)+ shadow(影)で「先に影を落とす」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "unlearn",
+  "meaning": "(身についた知識・習慣を)意識して捨てる",
+  "example": "Learning a new method is often easier than unlearning an old habit.",
+  "example_ja": "新しい方法を学ぶほうが、古い習慣を捨てるより易しいことが多い。",
+  "note": "語形: un-(逆の動作)+ learn。learn との対比で使われる",
+  "clue_type": "語形"
+ },
+ {
+  "head": "demystify",
+  "meaning": "神秘性を取り除く、わかりやすくする",
+  "example": "The book aims to demystify statistics by explaining its basic ideas in plain language.",
+  "example_ja": "その本は、基本的な考え方を平易な言葉で説明することで、統計学を身近でわかりやすいものにしようとしている。",
+  "note": "語形: de-(取り除く)+ mystery + -ify。by 以下が方法を示す",
+  "clue_type": "語形"
+ },
+ {
+  "head": "disproportionate",
+  "meaning": "不釣り合いに大きい(小さい)",
+  "example": "A small number of users consume a disproportionate share of the energy, far more than their numbers would suggest.",
+  "example_ja": "少数の利用者が、その人数から予想されるよりはるかに多い、不釣り合いな割合のエネルギーを消費している。",
+  "note": "語形: dis- + proportion(釣り合い)+ -ate。カンマ以下が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "irreplaceable",
+  "meaning": "取り替えのきかない、かけがえのない",
+  "example": "The fire destroyed irreplaceable manuscripts of which no copies had ever been made.",
+  "example_ja": "その火事で、写しが一度も作られたことのない、かけがえのない写本が失われた。",
+  "note": "語形: ir-(否定)+ replace + -able",
+  "clue_type": "語形"
+ },
+ {
+  "head": "untapped",
+  "meaning": "まだ利用されていない",
+  "example": "The region has vast untapped resources that nobody has yet tried to use.",
+  "example_ja": "その地域には、まだ誰も使おうとしていない膨大な未利用の資源がある。",
+  "note": "語形: un- + tap(蛇口をつけて引き出す、利用する)+ -ed。関係詞節が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "unheard-of",
+  "meaning": "前例のない、聞いたこともない",
+  "example": "A century ago, a woman studying physics at a university was almost unheard-of.",
+  "example_ja": "一世紀前には、女性が大学で物理学を学ぶことはほとんど前例がなかった。",
+  "note": "語形: un- + heard of(〜のことを聞いたことがある)",
+  "clue_type": "語形"
+ },
+ {
+  "head": "unwarranted",
+  "meaning": "正当な理由のない",
+  "example": "The fear turned out to be unwarranted; there was no evidence to justify it.",
+  "example_ja": "その恐れは根拠のないものだとわかった。それを正当化する証拠は何もなかったのだ。",
+  "note": "語形: un- + warrant(正当化する)+ -ed。後半が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "counterintuitive",
+  "meaning": "直感に反する",
+  "example": "It seems counterintuitive, but resting more can sometimes help you get more done.",
+  "example_ja": "直感に反するようだが、休みを増やすと、かえって多くの仕事を片づけられることがある。",
+  "note": "語形: counter-(反対の)+ intuitive(直感的な)。but 以下が意外な内容",
+  "clue_type": "語形"
+ },
+ {
+  "head": "counterproductive",
+  "meaning": "逆効果の",
+  "example": "Punishing children for every small mistake is counterproductive; it makes them afraid to try anything new.",
+  "example_ja": "小さな失敗のたびに子どもを罰するのは逆効果である。新しいことを何も試したがらなくなってしまう。",
+  "note": "語形: counter-(反対の)+ productive(成果を生む)",
+  "clue_type": "語形"
+ },
+ {
+  "head": "multifaceted",
+  "meaning": "多面的な",
+  "example": "Poverty is a multifaceted problem, with economic, educational and medical aspects.",
+  "example_ja": "貧困は、経済、教育、医療の側面を持つ多面的な問題である。",
+  "note": "語形: multi- + facet(宝石などの面)+ -ed。with 以下で三つの aspects が並ぶ",
+  "clue_type": "語形"
+ },
+ {
+  "head": "one-sided",
+  "meaning": "一方的な、偏った",
+  "example": "The article gives a one-sided picture, presenting only the arguments in favor of the plan.",
+  "example_ja": "その記事は計画に賛成する議論だけを示しており、偏った見方を伝えている。",
+  "note": "語形: one + side + -ed。only が手がかり",
+  "clue_type": "語形"
+ },
+ {
+  "head": "open-ended",
+  "meaning": "答えや終わりがあらかじめ決まっていない",
+  "example": "The teacher asked open-ended questions, to which there was no single correct answer.",
+  "example_ja": "先生は、唯一の正解というもののない、答えの決まっていない質問をした。",
+  "note": "語形: open + end + -ed で「端が開いている」。関係詞節が定義",
+  "clue_type": "語形"
+ },
+ {
+  "head": "like-minded",
+  "meaning": "同じような考え・好みを持つ",
+  "example": "Online communities make it easy to find like-minded people who share your interests and opinions.",
+  "example_ja": "ネット上のコミュニティでは、自分と興味や意見を同じくする、考えの似た人を簡単に見つけられる。",
+  "note": "語形: like(似た)+ mind + -ed。関係詞節が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "tight-knit",
+  "meaning": "結びつきの強い",
+  "example": "In such a tight-knit community, everyone knows everyone else and news travels fast.",
+  "example_ja": "そのような結びつきの強い地域社会では、誰もが互いを知っており、うわさはすぐに広まる。",
+  "note": "語形: tight(きつく)+ knit(編まれた)。主節が状況を説明する",
+  "clue_type": "語形"
+ },
+ {
+  "head": "short-sighted",
+  "meaning": "目先のことしか考えない",
+  "example": "Cutting the research budget is a short-sighted decision that ignores the long-term costs.",
+  "example_ja": "研究予算を削るのは、長期的な損失を無視した、目先のことしか考えない決定である。",
+  "note": "語形: short + sight + -ed で「近くしか見えない」。long-term と対比",
+  "clue_type": "語形"
+ },
+ {
+  "head": "painstaking",
+  "meaning": "丹念な、骨身を惜しまない",
+  "example": "After years of painstaking work, checking every figure by hand, she finally completed the catalog.",
+  "example_ja": "すべての数字を手作業で確かめるという何年にも及ぶ丹念な作業の末、彼女はついに目録を完成させた。",
+  "note": "語形: pains(苦労)+ taking。take pains「骨を折る」から。pain + staking ではない",
+  "clue_type": "語形"
+ },
+ {
+  "head": "thought-provoking",
+  "meaning": "考えさせられる",
+  "example": "It was a thought-provoking lecture; I kept thinking about its questions for days afterward.",
+  "example_ja": "それは考えさせられる講義だった。その後何日も、そこで出された問いについて考え続けた。",
+  "note": "語形: thought + provoke(引き起こす)+ -ing で「考えを引き起こす」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "self-defeating",
+  "meaning": "かえって自分の目的を損なう",
+  "example": "Staying up all night before an exam is self-defeating, since a tired brain remembers less.",
+  "example_ja": "試験の前に徹夜をするのは、かえって自分の首を絞めることになる。疲れた脳は覚えられる量が減るからだ。",
+  "note": "語形: self + defeat + -ing で「自分を負かす」。since 以下が理由",
+  "clue_type": "語形"
+ },
+ {
+  "head": "self-explanatory",
+  "meaning": "説明がなくても見ればわかる",
+  "example": "The diagram is self-explanatory, so no further comment is needed.",
+  "example_ja": "その図は見ればわかるので、これ以上の説明は必要ない。",
+  "note": "語形: self + explanatory(説明的な)で「それ自体が説明になっている」",
+  "clue_type": "語形"
+ },
+ {
+  "head": "all-encompassing",
+  "meaning": "すべてを包括する",
+  "example": "No single theory is all-encompassing; each explains only part of what we observe.",
+  "example_ja": "すべてを包括する単一の理論というものはない。どの理論も、観察されることの一部しか説明しない。",
+  "note": "語形: all + encompass(包み込む)+ -ing。後半の only part と対比",
+  "clue_type": "語形"
+ },
+ {
+  "head": "down-to-earth",
+  "meaning": "現実的な、気取らない",
+  "example": "Despite her fame, she remained down-to-earth and gave practical advice rather than grand theories.",
+  "example_ja": "有名になっても彼女は気取らず地に足がついていて、大げさな理論ではなく実際的な助言をした。",
+  "note": "語形: down to earth で「地面に降りている」。practical が言い換え",
+  "clue_type": "語形"
+ },
+ {
+  "head": "would-be",
+  "meaning": "〜になろうとしている、〜志望の",
+  "example": "The high cost of training discourages many would-be doctors from ever applying.",
+  "example_ja": "養成にかかる費用が高いために、医師を目指す多くの人が出願すらしなくなっている。",
+  "note": "語形: would be(〜になるであろう)がそのまま形容詞になったもの",
+  "clue_type": "語形"
+ },
+ {
+  "head": "overreliance",
+  "meaning": "過度の依存",
+  "example": "Overreliance on a single crop left the country helpless when the harvest failed.",
+  "example_ja": "単一の作物に頼りすぎていたため、不作になるとその国はなすすべがなかった。",
+  "note": "語形: over-(過度の)+ rely + -ance",
+  "clue_type": "語形"
+ },
+ {
+  "head": "outgrow",
+  "meaning": "成長して〜が合わなくなる、〜を卒業する",
+  "example": "Children quickly outgrow their shoes and, with luck, some of their fears as well.",
+  "example_ja": "子どもはすぐに靴が小さくなるし、うまくいけば、いくつかの恐怖心も成長とともに消えていく。",
+  "note": "語形: out-(〜を越えて)+ grow。服にも習慣にも使う",
+  "clue_type": "語形"
+ },
+ {
+  "head": "shortfall",
+  "meaning": "不足、不足額",
+  "example": "The city faces a budget shortfall of two million dollars and must either cut spending or raise taxes.",
+  "example_ja": "市は 200 万ドルの予算不足に直面しており、支出を削るか増税するかしなければならない。",
+  "note": "語形: fall short(届かない)の名詞化。後半の対応策が意味を裏づける",
+  "clue_type": "語形"
+ },
+ {
+  "head": "guesswork",
+  "meaning": "当て推量",
+  "example": "Without reliable data, any estimate of the population is little more than guesswork.",
+  "example_ja": "信頼できるデータがなければ、人口の推定はどれも当て推量とほとんど変わらない。",
+  "note": "語形: guess + work。Without reliable data が手がかり",
+  "clue_type": "語形"
+ },
+ {
+  "head": "groundwork",
+  "meaning": "下準備、土台となる仕事",
+  "example": "The early surveys laid the groundwork for the larger study that followed.",
+  "example_ja": "初期の調査が、その後に続くより大きな研究の土台を築いた。",
+  "note": "語形: ground + work。lay the groundwork for の形で使う",
+  "clue_type": "語形"
+ },
+ {
+  "head": "debunk",
+  "meaning": "(通説・迷信の)誤りを暴く",
+  "example": "The study debunked the popular belief that we use only ten percent of our brains, showing that it has no scientific basis.",
+  "example_ja": "その研究は、人は脳の 10% しか使っていないという俗説の誤りを暴き、それに科学的根拠がないことを示した。",
+  "note": "分詞句 showing that it has no scientific basis が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "makeshift",
+  "meaning": "間に合わせの",
+  "example": "They slept in a makeshift shelter, a temporary structure built from branches and plastic sheets.",
+  "example_ja": "彼らは、木の枝とビニールシートで作った仮の小屋、つまり間に合わせの避難所で眠った。",
+  "note": "直後の同格 a temporary structure built from ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "stopgap",
+  "meaning": "一時しのぎ、当座の措置",
+  "example": "The loan was only a stopgap, a temporary measure to keep the school open until a real solution was found.",
+  "example_ja": "その融資は一時しのぎにすぎず、本当の解決策が見つかるまで学校を存続させるための当座の措置だった。",
+  "note": "同格の a temporary measure が言い換え。stop + gap(穴をふさぐ)の語形もヒント",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "pitfall",
+  "meaning": "陥りやすい誤り、落とし穴",
+  "example": "One pitfall of reading history is the hidden danger of judging the past by the standards of the present.",
+  "example_ja": "歴史を読むときの落とし穴の一つは、過去を現在の基準で裁いてしまうという、気づきにくい危険である。",
+  "note": "補語の the hidden danger of ... が言い換え。pit(穴)+ fall",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "conundrum",
+  "meaning": "難問",
+  "example": "How to feed a growing population without destroying forests is a conundrum, a puzzle with no obvious solution.",
+  "example_ja": "森林を破壊せずに増え続ける人口をどう養うかは難問であり、明白な答えのない謎である。",
+  "note": "同格の a puzzle with no obvious solution が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "caveat",
+  "meaning": "但し書き、注意点",
+  "example": "The results are encouraging, but there is one caveat, a warning that readers should keep in mind: the sample was very small.",
+  "example_ja": "結果は期待の持てるものだが、但し書きが一つある。読者が心に留めておくべき注意点で、標本が非常に小さかったということだ。",
+  "note": "同格の a warning that readers should keep in mind が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "tenet",
+  "meaning": "基本的な教え、信条",
+  "example": "A central tenet of the movement, the principle on which all its members agree, is that knowledge should be free.",
+  "example_ja": "その運動の中心的な信条、つまり全員が同意している原則は、知識は無料であるべきだということだ。",
+  "note": "挿入された同格 the principle on which ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "hunch",
+  "meaning": "直感、予感",
+  "example": "She had a hunch that the figures were wrong; it was only a feeling, with no proof yet.",
+  "example_ja": "彼女は数字が間違っているような気がした。それはただの直感で、まだ証拠はなかった。",
+  "note": "セミコロンの後ろの only a feeling, with no proof が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "fluke",
+  "meaning": "まぐれ、偶然の結果",
+  "example": "Was the first result a fluke, a matter of pure luck, or could it be repeated?",
+  "example_ja": "最初の結果はまぐれ、つまり単なる運だったのか、それとも再現できるものなのか。",
+  "note": "同格の a matter of pure luck が言い換え。or 以下と対比",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "quirk",
+  "meaning": "奇妙な癖、変わった特徴",
+  "example": "English spelling is full of quirks, odd features that follow no rule, such as the silent \"k\" in \"knee\".",
+  "example_ja": "英語の綴りは奇妙な癖、つまりどの規則にも従わない変わった特徴だらけで、knee の発音しない k がその例である。",
+  "note": "同格の odd features that follow no rule が言い換え。such as の例も手がかり",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "glitch",
+  "meaning": "(機械・計画の)小さな不具合",
+  "example": "A glitch in the software, a small fault that nobody had noticed, delayed the launch by a week.",
+  "example_ja": "ソフトウェアの不具合、誰も気づいていなかった小さな欠陥のせいで、公開が一週間遅れた。",
+  "note": "挿入された同格 a small fault ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "hiatus",
+  "meaning": "中断、休止期間",
+  "example": "After a five-year hiatus, a break during which she wrote nothing at all, the novelist returned with a new book.",
+  "example_ja": "五年間の中断、つまり何一つ書かなかった休止期間を経て、その小説家は新作を携えて戻ってきた。",
+  "note": "同格の a break during which ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "lull",
+  "meaning": "一時的な静けさ、小休止",
+  "example": "There was a lull in the storm, a short period of calm, before the wind rose again.",
+  "example_ja": "風が再び強まる前に、嵐が一時的に静まった短い小休止があった。",
+  "note": "同格の a short period of calm が言い換え。before 以下が「一時的」を示す",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "respite",
+  "meaning": "(つらいことの)一時的な中断、息抜き",
+  "example": "The weekend offered a brief respite from work, a short rest before another busy week began.",
+  "example_ja": "週末は仕事からのつかの間の息抜き、つまり次の忙しい一週間が始まる前の短い休みとなった。",
+  "note": "同格の a short rest が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "heyday",
+  "meaning": "全盛期",
+  "example": "In its heyday, the period when it was most successful, the factory employed five thousand workers.",
+  "example_ja": "全盛期、つまり最も栄えていた時期には、その工場は五千人の労働者を雇っていた。",
+  "note": "挿入された the period when it was most successful が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "upheaval",
+  "meaning": "激変、大混乱",
+  "example": "The invention of printing caused an upheaval, a sudden and violent change in the way knowledge spread.",
+  "example_ja": "印刷術の発明は激変を、すなわち知識の広まり方における急激で激しい変化を引き起こした。",
+  "note": "同格の a sudden and violent change が言い換え。up + heave(持ち上げる)",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "backlash",
+  "meaning": "強い反発",
+  "example": "The new rule provoked a backlash: a strong negative reaction from the very people it was meant to help.",
+  "example_ja": "新しい規則は強い反発を招いた。それが助けるはずだったまさにその人々からの、激しい否定的な反応である。",
+  "note": "コロンの後ろの a strong negative reaction が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "stalemate",
+  "meaning": "膠着状態、行き詰まり",
+  "example": "The talks reached a stalemate, a situation in which neither side could make any progress.",
+  "example_ja": "交渉は膠着状態、すなわちどちらの側も一歩も進めない状況に陥った。",
+  "note": "同格の a situation in which ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "misnomer",
+  "meaning": "実態に合わない呼び名",
+  "example": "\"Shooting star\" is a misnomer, a wrong name, since the object is not a star at all.",
+  "example_ja": "「流れ星」は実態に合わない呼び名、つまり誤った名前である。その物体は星などではないからだ。",
+  "note": "同格の a wrong name が言い換え。mis- + nom(名前)の語形もヒント",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "panacea",
+  "meaning": "万能薬、あらゆる問題の解決策",
+  "example": "Technology is not a panacea; it cannot cure every problem that schools face.",
+  "example_ja": "科学技術は万能薬ではない。学校が抱えるあらゆる問題を解決できるわけではないのだ。",
+  "note": "後半の cannot cure every problem が否定の形で言い換えている",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "truism",
+  "meaning": "わかりきったこと、自明の理",
+  "example": "It is a truism that practice improves skill, a statement so obviously true that it is hardly worth saying.",
+  "example_ja": "練習すれば技能が上がるというのはわかりきったことで、あまりに明らかに正しくて言う価値もほとんどないほどだ。",
+  "note": "同格の a statement so obviously true that ... が言い換え。true + -ism",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "euphemism",
+  "meaning": "婉曲表現",
+  "example": "\"Passed away\" is a euphemism, a gentler expression used in place of a word that sounds too direct.",
+  "example_ja": "「亡くなる」は婉曲表現、つまり直接的すぎる語の代わりに使われる、よりやわらかな言い方である。",
+  "note": "同格の a gentler expression used in place of ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "crux",
+  "meaning": "核心、最も重要な点",
+  "example": "The crux of the debate, the central point on which everything depends, is who should pay.",
+  "example_ja": "その議論の核心、すなわちすべてがかかっている中心点は、誰が費用を負担すべきかということだ。",
+  "note": "挿入された the central point on which ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "snag",
+  "meaning": "思わぬ障害",
+  "example": "The plan hit a snag, an unexpected difficulty that nobody had prepared for.",
+  "example_ja": "その計画は思わぬ障害、つまり誰も備えていなかった予想外の困難にぶつかった。",
+  "note": "同格の an unexpected difficulty が言い換え。hit a snag の形で使う",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "drudgery",
+  "meaning": "単調で骨の折れる仕事",
+  "example": "Washing machines freed people from the drudgery of washing clothes by hand, hard and boring work that took up whole days.",
+  "example_ja": "洗濯機は、手で衣類を洗うという単調で骨の折れる仕事、丸一日がつぶれるつらく退屈な作業から人々を解放した。",
+  "note": "同格の hard and boring work が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "pervasive",
+  "meaning": "広く行き渡っている",
+  "example": "The influence of advertising is pervasive; it is present in almost every part of our daily lives.",
+  "example_ja": "広告の影響は広く行き渡っている。日常生活のほとんどあらゆる部分に存在しているのだ。",
+  "note": "セミコロンの後ろの present in almost every part が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "elusive",
+  "meaning": "捉えにくい、なかなか得られない",
+  "example": "A precise definition of \"life\" has proved elusive: every time scientists think they have one, it slips away.",
+  "example_ja": "「生命」の厳密な定義は捉えがたいことがわかっている。科学者たちが定義を得たと思うたびに、それは逃げていってしまう。",
+  "note": "コロンの後ろの it slips away が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "cumbersome",
+  "meaning": "扱いにくい、わずらわしい",
+  "example": "Early cameras were cumbersome, so heavy and awkward that they were difficult to carry around.",
+  "example_ja": "初期のカメラは扱いにくく、重くてかさばるので持ち歩くのが難しかった。",
+  "note": "カンマ以下の so heavy and awkward that ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "arduous",
+  "meaning": "骨の折れる、困難な",
+  "example": "The journey across the mountains was arduous, demanding great effort from even the strongest travelers.",
+  "example_ja": "山越えの旅は骨の折れるもので、最も頑健な旅人にさえ大変な努力を強いた。",
+  "note": "分詞句 demanding great effort が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "mundane",
+  "meaning": "ありふれた、日常的な",
+  "example": "Great discoveries often begin with mundane observations, ordinary things that most people see every day and ignore.",
+  "example_ja": "偉大な発見は、ありふれた観察、つまりたいていの人が毎日目にしながら気にも留めない普通の事柄から始まることが多い。",
+  "note": "同格の ordinary things that ... が言い換え。Great discoveries との落差もヒント",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "haphazard",
+  "meaning": "行き当たりばったりの、無計画な",
+  "example": "The books were arranged in a haphazard way, with no order or plan that I could see.",
+  "example_ja": "本は行き当たりばったりに並べられていて、私の見るかぎり順序も計画もなかった。",
+  "note": "with no order or plan が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "rudimentary",
+  "meaning": "初歩的な、ごく基本的な",
+  "example": "He had only a rudimentary knowledge of French, just enough to order a meal and ask the way.",
+  "example_ja": "彼のフランス語の知識はごく初歩的なもので、食事を注文し道を尋ねるのがやっとだった。",
+  "note": "カンマ以下の just enough to ... が程度を言い換えている",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "dwindle",
+  "meaning": "次第に減る",
+  "example": "The number of speakers has dwindled, falling steadily from thousands to a few dozen.",
+  "example_ja": "話者の数は次第に減り、数千人から数十人へと着実に落ち込んだ。",
+  "note": "分詞句 falling steadily from ... to ... が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "proliferate",
+  "meaning": "急激に増える",
+  "example": "Online courses have proliferated, growing so rapidly in number that no one can keep track of them.",
+  "example_ja": "オンライン講座は急増しており、数があまりに速く増えるので誰も全体を把握できない。",
+  "note": "分詞句 growing so rapidly in number が言い換え",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "exacerbate",
+  "meaning": "(悪い状況を)さらに悪化させる",
+  "example": "Far from solving the problem, the new road exacerbated it, making the traffic even worse than before.",
+  "example_ja": "新しい道路は問題を解決するどころか悪化させ、渋滞を以前よりさらにひどくした。",
+  "note": "分詞句 making ... even worse が言い換え。Far from solving との対比もある",
+  "clue_type": "言い換え"
+ },
+ {
+  "head": "lavish",
+  "meaning": "豪華な、惜しみなく金をかけた",
+  "example": "While his brother gave lavish parties, he lived modestly and spent almost nothing on himself.",
+  "example_ja": "兄が豪華なパーティーを開く一方で、彼は質素に暮らし、自分のためにはほとんど金を使わなかった。",
+  "note": "While による対比。lived modestly / spent almost nothing の反対",
+  "clue_type": "対比"
+ },
+ {
+  "head": "tacit",
+  "meaning": "暗黙の、口に出されない",
+  "example": "Some rules of the group are written down; others are tacit and are never stated openly.",
+  "example_ja": "その集団の規則には、文書になっているものもあれば、暗黙のもので決してはっきりとは述べられないものもある。",
+  "note": "written down との対比。never stated openly が言い換えにもなっている",
+  "clue_type": "対比"
+ },
+ {
+  "head": "benign",
+  "meaning": "害のない、良性の",
+  "example": "Most of these bacteria are benign, but a few can cause serious illness.",
+  "example_ja": "これらの細菌のほとんどは無害だが、少数は重い病気を引き起こすことがある。",
+  "note": "but 以下の cause serious illness との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "dormant",
+  "meaning": "活動を休止している",
+  "example": "The volcano has been dormant for centuries, but scientists warn that it could become active again at any time.",
+  "example_ja": "その火山は何世紀も活動を休止しているが、科学者たちはいつ再び活動を始めてもおかしくないと警告している。",
+  "note": "become active again との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "latent",
+  "meaning": "表に現れていない、潜在的な",
+  "example": "The conflict, latent for many years, became visible to everyone only after the election.",
+  "example_ja": "その対立は長年表に現れていなかったが、選挙のあとになって初めて誰の目にも見えるようになった。",
+  "note": "became visible to everyone との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "covert",
+  "meaning": "ひそかな、表に出ない",
+  "example": "Open criticism was rare, but covert resistance, such as working slowly on purpose, was common.",
+  "example_ja": "公然とした批判はまれだったが、わざとゆっくり働くといった表に出ない抵抗はよく見られた。",
+  "note": "Open criticism との対比。such as の例も手がかり",
+  "clue_type": "対比"
+ },
+ {
+  "head": "glut",
+  "meaning": "供給過剰",
+  "example": "Last year there was a shortage of rice; this year there is a glut, and farmers cannot sell what they have grown.",
+  "example_ja": "去年は米が不足していたが、今年は供給過剰で、農家は作ったものを売ることができない。",
+  "note": "shortage との対比。and 以下が結果を示す",
+  "clue_type": "対比"
+ },
+ {
+  "head": "dearth",
+  "meaning": "不足、欠乏",
+  "example": "There is an abundance of opinion on the subject but a dearth of reliable evidence.",
+  "example_ja": "その問題については意見はあり余るほどあるが、信頼できる証拠は不足している。",
+  "note": "abundance との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "seasoned",
+  "meaning": "経験豊富な",
+  "example": "The task is hard enough for seasoned researchers, let alone for students doing it for the first time.",
+  "example_ja": "その作業は経験豊富な研究者にとってさえ難しいのだから、初めて行う学生にはなおさらである。",
+  "note": "students doing it for the first time との対比。season は「慣らす」",
+  "clue_type": "対比"
+ },
+ {
+  "head": "boon",
+  "meaning": "恵み、ありがたいもの",
+  "example": "The new bridge was a boon to commuters but a disaster for the small shops on the old road.",
+  "example_ja": "新しい橋は通勤する人にとってはありがたいものだったが、旧道沿いの小さな店にとっては災難だった。",
+  "note": "a disaster との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "bane",
+  "meaning": "悩みの種、災いのもと",
+  "example": "For some students the long reading list is a source of pleasure; for others it is the bane of their lives.",
+  "example_ja": "長い読書リストは、ある学生にとっては楽しみの源だが、別の学生にとっては悩みの種である。",
+  "note": "a source of pleasure との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "terse",
+  "meaning": "そっけないほど簡潔な",
+  "example": "Her first letter ran to ten pages; his reply was terse, just two short sentences.",
+  "example_ja": "彼女の最初の手紙は十ページに及んだが、彼の返事はそっけないほど簡潔で、短い二文だけだった。",
+  "note": "ran to ten pages との対比。just two short sentences が言い換え",
+  "clue_type": "対比"
+ },
+ {
+  "head": "opaque",
+  "meaning": "不透明な、わかりにくい",
+  "example": "The first report was clear and easy to follow, whereas the second was so opaque that few readers got past the opening page.",
+  "example_ja": "最初の報告書は明快で読みやすかったが、二番目のものはあまりにわかりにくく、最初のページより先へ読み進めた読者はほとんどいなかった。",
+  "note": "clear and easy to follow との対比(whereas)",
+  "clue_type": "対比"
+ },
+ {
+  "head": "austere",
+  "meaning": "飾り気のない、質素な",
+  "example": "The palace is richly decorated, while the temple next to it is austere, with bare walls and no ornament.",
+  "example_ja": "宮殿は豪華に装飾されているが、その隣の寺院は飾り気がなく、壁はむき出しで装飾も何もない。",
+  "note": "richly decorated との対比。with bare walls が具体化",
+  "clue_type": "対比"
+ },
+ {
+  "head": "peripheral",
+  "meaning": "周辺的な、あまり重要でない",
+  "example": "What was once a peripheral issue, discussed by only a few specialists, has now become central to the debate.",
+  "example_ja": "かつては少数の専門家だけが論じる周辺的な問題だったものが、今や議論の中心になっている。",
+  "note": "central との対比(once / now)",
+  "clue_type": "対比"
+ },
+ {
+  "head": "nocturnal",
+  "meaning": "夜行性の",
+  "example": "Unlike squirrels, which are active during the day, owls are nocturnal and hunt after dark.",
+  "example_ja": "日中に活動するリスと違って、フクロウは夜行性で、暗くなってから狩りをする。",
+  "note": "active during the day との対比(Unlike)。hunt after dark が言い換え",
+  "clue_type": "対比"
+ },
+ {
+  "head": "malleable",
+  "meaning": "形を変えやすい、柔軟な",
+  "example": "Memory is not fixed like a photograph; it is malleable and changes each time we recall it.",
+  "example_ja": "記憶は写真のように固定されたものではない。形を変えやすく、思い出すたびに変化する。",
+  "note": "fixed との対比。changes each time ... が言い換え",
+  "clue_type": "対比"
+ },
+ {
+  "head": "shun",
+  "meaning": "避ける、遠ざける",
+  "example": "Some writers eagerly seek publicity, while others shun it and refuse all interviews.",
+  "example_ja": "進んで世間の注目を求める作家もいれば、それを避けてインタビューをすべて断る作家もいる。",
+  "note": "eagerly seek との対比。refuse all interviews が具体化",
+  "clue_type": "対比"
+ },
+ {
+  "head": "reticent",
+  "meaning": "口数の少ない、多くを語らない",
+  "example": "He talks freely about his work but is reticent about his family and rarely mentions them.",
+  "example_ja": "彼は仕事のことは自由に話すが、家族のことになると口が重く、めったに触れない。",
+  "note": "talks freely との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "pristine",
+  "meaning": "人の手が入っていない、元のままの",
+  "example": "The northern coast has been damaged by tourism, but the southern beaches remain pristine.",
+  "example_ja": "北部の海岸は観光によって損なわれたが、南部の浜辺は手つかずのまま残っている。",
+  "note": "has been damaged との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "lenient",
+  "meaning": "寛大な、(罰・規則が)甘い",
+  "example": "Some thought the judge too lenient; others thought the punishment too severe.",
+  "example_ja": "裁判官は甘すぎると考える人もいれば、その罰は厳しすぎると考える人もいた。",
+  "note": "too severe との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "concur",
+  "meaning": "同意する、意見が一致する",
+  "example": "Three of the reviewers concurred with the author's conclusion, but the fourth strongly disagreed.",
+  "example_ja": "査読者のうち三人は著者の結論に同意したが、四人目は強く反対した。",
+  "note": "strongly disagreed との対比。con-(共に)もヒント",
+  "clue_type": "対比"
+ },
+ {
+  "head": "ostensibly",
+  "meaning": "表向きは",
+  "example": "The meeting was ostensibly about the budget, but its real purpose was to choose a new leader.",
+  "example_ja": "その会議は表向きは予算についてのものだったが、本当の目的は新しい指導者を選ぶことだった。",
+  "note": "its real purpose との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "squander",
+  "meaning": "浪費する、無駄にする",
+  "example": "She saved every coin she earned, whereas her brother squandered his money on things he never used.",
+  "example_ja": "彼女は稼いだ硬貨を一枚残らず貯めたが、弟は一度も使わない物に金を浪費した。",
+  "note": "saved との対比(whereas)",
+  "clue_type": "対比"
+ },
+ {
+  "head": "inadvertently",
+  "meaning": "うっかり、意図せずに",
+  "example": "I do not think he deleted the file deliberately; he probably did it inadvertently while cleaning up his desktop.",
+  "example_ja": "彼がそのファイルをわざと消したとは思わない。おそらくデスクトップを整理しているときに、うっかり消したのだろう。",
+  "note": "deliberately との対比",
+  "clue_type": "対比"
+ },
+ {
+  "head": "brittle",
+  "meaning": "もろい、壊れやすい",
+  "example": "The old rubber band had become so brittle that it snapped the moment I stretched it.",
+  "example_ja": "古い輪ゴムはすっかりもろくなっていて、伸ばしたとたんに切れた。",
+  "note": "so ... that の結果(伸ばすと切れる)から性質を決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "parched",
+  "meaning": "からからに乾いた",
+  "example": "After three months without rain, the parched fields were covered with cracks.",
+  "example_ja": "三か月も雨が降らず、からからに乾いた畑は一面ひび割れていた。",
+  "note": "without rain と cracks から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "stale",
+  "meaning": "(食べ物が)古くなった、新鮮でない",
+  "example": "The bread had been left on the table for days and was too stale to eat.",
+  "example_ja": "パンは何日もテーブルに置きっぱなしで、古くなって固く、食べられなかった。",
+  "note": "left for days と too ... to eat から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "frayed",
+  "meaning": "(布・縄の端が)すり切れた",
+  "example": "He had worn the same coat for twenty years, and its cuffs were frayed, with loose threads hanging from them.",
+  "example_ja": "彼は同じコートを 20 年着ていて、袖口はすり切れ、ほつれた糸が垂れ下がっていた。",
+  "note": "20 年着たという状況と loose threads から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "dilapidated",
+  "meaning": "荒れ果てた、老朽化した",
+  "example": "Nobody had lived in the dilapidated house for years: the roof had fallen in and the windows were broken.",
+  "example_ja": "その荒れ果てた家にはもう何年も誰も住んでいなかった。屋根は落ち、窓は割れていた。",
+  "note": "コロンの後ろの描写から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "sweltering",
+  "meaning": "うだるように暑い",
+  "example": "On sweltering August afternoons, the streets were empty because everyone stayed indoors beside a fan.",
+  "example_ja": "うだるように暑い八月の午後には、誰もが屋内で扇風機のそばにいたので、通りには人影がなかった。",
+  "note": "August と fan から「暑さ」だと決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "eavesdrop",
+  "meaning": "盗み聞きする",
+  "example": "I did not mean to eavesdrop, but the walls were thin and I could hear every word they said in the next room.",
+  "example_ja": "盗み聞きするつもりはなかったが、壁が薄く、隣の部屋で二人が話す言葉が一つ残らず聞こえた。",
+  "note": "I did not mean to と hear every word から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "squint",
+  "meaning": "目を細めて見る",
+  "example": "Coming out of the dark theater into the bright afternoon sun, we had to squint to see anything.",
+  "example_ja": "暗い劇場から明るい午後の日差しの中に出ると、何かを見るには目を細めなければならなかった。",
+  "note": "暗い所から急に明るい所へ出た場面から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "fidget",
+  "meaning": "そわそわする、もじもじ動く",
+  "example": "After an hour of sitting still, the children began to fidget, playing with their pencils and kicking their chairs.",
+  "example_ja": "一時間じっと座っていたあと、子どもたちはそわそわし始め、鉛筆をいじったり椅子を蹴ったりした。",
+  "note": "sitting still のあとの変化と、分詞句の具体例から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "wince",
+  "meaning": "(痛み・不快さに)顔をしかめる",
+  "example": "He winced as the nurse cleaned the cut on his knee.",
+  "example_ja": "看護師がひざの切り傷を消毒すると、彼は顔をしかめた。",
+  "note": "傷の手当てという場面から「痛みへの反応」と決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "meander",
+  "meaning": "曲がりくねって流れる(進む)",
+  "example": "The river does not run straight to the sea but meanders across the plain in wide curves.",
+  "example_ja": "その川は海へまっすぐには流れず、大きな曲線を描きながら平野を蛇行していく。",
+  "note": "not run straight と in wide curves から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "trickle",
+  "meaning": "ちょろちょろ流れる、少しずつ来る",
+  "example": "By late summer the river had shrunk so much that only a little water trickled between the stones.",
+  "example_ja": "夏の終わりには川はすっかり細り、石の間をわずかな水がちょろちょろ流れるだけだった。",
+  "note": "shrunk と only a little water から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "seep",
+  "meaning": "しみ出る、しみ込む",
+  "example": "Rainwater seeped through the cracks in the roof, and by morning there was a wet patch on the ceiling.",
+  "example_ja": "雨水が屋根のひび割れからしみ込み、朝には天井に濡れたしみができていた。",
+  "note": "cracks を通ること、ゆっくりできる wet patch から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "germinate",
+  "meaning": "発芽する",
+  "example": "The seeds will not germinate in cold soil; only when the ground warms up do the first shoots appear.",
+  "example_ja": "その種は冷たい土の中では発芽しない。地面が暖まって初めて、最初の芽が出てくる。",
+  "note": "seeds と shoots appear から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "wilt",
+  "meaning": "しおれる",
+  "example": "I forgot to water the flowers, and by evening they had wilted, their heads hanging down.",
+  "example_ja": "花に水をやるのを忘れたら、夕方にはしおれて、頭を垂れていた。",
+  "note": "水やりを忘れた結果と heads hanging down から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "forage",
+  "meaning": "食べ物を探し回る",
+  "example": "In winter, when food is scarce, the deer come down to the village to forage in gardens and fields.",
+  "example_ja": "食べ物の乏しい冬には、鹿が村まで下りてきて、庭や畑で食べ物を探し回る。",
+  "note": "food is scarce という状況と場所から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "pollinate",
+  "meaning": "授粉する",
+  "example": "Bees pollinate the apple trees as they move from flower to flower; without them, the trees would bear little fruit.",
+  "example_ja": "ミツバチは花から花へと移動しながらリンゴの木に授粉する。ミツバチがいなければ、木にはほとんど実がならないだろう。",
+  "note": "花から花への移動と、実がなるかどうかの関係から決める。pollen「花粉」",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "scavenger",
+  "meaning": "死んだ動物の肉をあさる動物",
+  "example": "Scavengers such as vultures do not kill their own food; they wait until a lion has finished eating and then take what is left.",
+  "example_ja": "ハゲワシのような腐肉食の動物は自分で獲物を殺さない。ライオンが食べ終わるのを待ち、残り物を食べる。",
+  "note": "セミコロンの後ろの行動の説明から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "burrow",
+  "meaning": "(動物が掘った)巣穴",
+  "example": "At the first sign of danger, the rabbits ran back to their burrows and disappeared underground.",
+  "example_ja": "危険の気配を感じたとたん、ウサギたちは巣穴に駆け戻り、地下に姿を消した。",
+  "note": "逃げ込む先であること、disappeared underground から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "sediment",
+  "meaning": "沈殿物、堆積物",
+  "example": "Over thousands of years, the sand and mud carried by the river settled as sediment on the bottom of the lake.",
+  "example_ja": "何千年もの間に、川が運んだ砂や泥が湖の底に堆積物として積もった。",
+  "note": "sand and mud が settle on the bottom したものだと読み取る",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "excavate",
+  "meaning": "発掘する",
+  "example": "Archaeologists spent ten summers excavating the site and removed tons of earth before they reached the oldest walls.",
+  "example_ja": "考古学者たちは十回の夏をかけてその遺跡を発掘し、何トンもの土を取り除いてようやく最も古い壁に達した。",
+  "note": "Archaeologists と removed tons of earth から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "decipher",
+  "meaning": "(暗号・読みにくい文字を)解読する",
+  "example": "His handwriting was so bad that it took me an hour to decipher a single page.",
+  "example_ja": "彼の字はあまりにひどく、たった一ページを読み解くのに一時間かかった。",
+  "note": "字が汚いことと時間がかかったことから決める。de- + cipher(暗号)",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "ledger",
+  "meaning": "帳簿、台帳",
+  "example": "The shopkeeper wrote every sale and every payment in a thick ledger that he kept under the counter.",
+  "example_ja": "店主は売上と支払いを一つ残らず、カウンターの下にしまってある分厚い帳簿に書きつけていた。",
+  "note": "売上と支払いを書き込むものだと読み取る",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "kiln",
+  "meaning": "(陶器・れんがを焼く)窯",
+  "example": "The potter shaped the bowls in the morning and fired them in the kiln overnight.",
+  "example_ja": "陶工は午前中に鉢の形を作り、一晩かけて窯で焼いた。",
+  "note": "potter と fire(焼く)から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "placebo",
+  "meaning": "偽薬",
+  "example": "Half of the patients received the new drug, and the other half a placebo, a pill that looked the same but contained no medicine.",
+  "example_ja": "患者の半数は新薬を、残りの半数は偽薬、つまり見た目は同じだが薬の成分を含まない錠剤を与えられた。",
+  "note": "実験の設定から決める。同格の説明も添えた",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "quarantine",
+  "meaning": "(感染を防ぐための)隔離",
+  "example": "Passengers arriving from the affected area were kept in quarantine for two weeks to make sure they were not carrying the disease.",
+  "example_ja": "流行地域から到着した乗客は、病気を持ち込んでいないことを確かめるため、二週間隔離された。",
+  "note": "were kept ... for two weeks と目的の to 不定詞から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "culprit",
+  "meaning": "(問題の)原因、犯人",
+  "example": "For weeks nobody knew why the fish were dying; the culprit turned out to be a chemical leaking from a nearby factory.",
+  "example_ja": "何週間もの間、なぜ魚が死んでいくのか誰にもわからなかった。原因は近くの工場から漏れ出た化学物質だと判明した。",
+  "note": "why に対する答えの位置にあることから決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "tally",
+  "meaning": "集計する、数え上げる",
+  "example": "When the votes were tallied at the end of the evening, she had won by only twelve.",
+  "example_ja": "その晩の終わりに票が集計されると、彼女はわずか十二票差で勝っていた。",
+  "note": "votes と won by twelve から決める",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "heirloom",
+  "meaning": "先祖代々伝わる品",
+  "example": "The watch is a family heirloom: it belonged to my great-grandfather and has been handed down ever since.",
+  "example_ja": "その時計は我が家に代々伝わる品だ。曾祖父のもので、それ以来ずっと受け継がれてきた。",
+  "note": "コロンの後ろの handed down から決める。heir「相続人」",
+  "clue_type": "文脈"
+ },
+ {
+  "head": "abacus",
+  "meaning": "そろばん",
+  "example": "Before electronic calculators, shopkeepers added up prices on an abacus, sliding its beads along the rods with their fingers.",
+  "example_ja": "電卓が登場する前、店主たちはそろばんで値段を合計し、指で珠を軸に沿って動かしていた。",
+  "note": "計算の道具であること、beads と rods という形の説明から決める",
+  "clue_type": "文脈"
+ }
+]

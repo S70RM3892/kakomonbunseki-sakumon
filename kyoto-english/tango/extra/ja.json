@@ -1,0 +1,1752 @@
+[
+ {
+  "ja": "〜わけにはいかない",
+  "approach": "「事情があって〜できない」と読み替える。cannot do / cannot afford to do / it would be wrong to do",
+  "example_en": "I cannot afford to miss tomorrow's class.",
+  "example_ja": "明日の授業を休むわけにはいかない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ざるをえない",
+  "approach": "「いやでも〜するしかない」。have to do / be forced to do / cannot help but do",
+  "example_en": "I had to admit that he was right.",
+  "example_ja": "彼が正しいと認めざるをえなかった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜てしかたがない",
+  "approach": "抑えられない感情や感覚。so ~ that ... の形にするか、cannot help doing / be dying to do",
+  "example_en": "I was so sleepy that I could hardly keep my eyes open.",
+  "example_ja": "眠くてしかたがなく、目を開けているのがやっとだった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜かねない",
+  "approach": "「悪い結果になる可能性がある」。could / may well / can lead to",
+  "example_en": "A careless word could hurt someone deeply.",
+  "example_ja": "不用意な一言が人を深く傷つけかねない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜おそれがある",
+  "approach": "「悪いことが起こるかもしれない」。may / there is a risk that / there is a danger of",
+  "example_en": "If this rain continues, the river may flood.",
+  "example_ja": "この雨が続けば、川が氾濫するおそれがある。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜はずだ",
+  "approach": "根拠のある確信。should / I am sure (that) / must",
+  "example_en": "The letter should arrive by tomorrow.",
+  "example_ja": "手紙は明日までに届くはずだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜べきだった",
+  "approach": "実際にはしなかったことへの後悔。should have done",
+  "example_en": "I should have listened to my mother's advice.",
+  "example_ja": "母の忠告を聞いておくべきだった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ばよかった",
+  "approach": "過去への後悔。should have done / I wish I had done(仮定法過去完了)",
+  "example_en": "I wish I had studied harder when I was young.",
+  "example_ja": "若いころにもっと勉強しておけばよかった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ものではない",
+  "approach": "一般論としての戒め。主語を you にして You should not do / You should never do",
+  "example_en": "You should not judge people by their appearance.",
+  "example_ja": "人を見かけで判断するものではない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ことはない",
+  "approach": "「〜する必要はない」。do not have to do / there is no need to do",
+  "example_en": "You do not have to hurry. We still have plenty of time.",
+  "example_ja": "急ぐことはない。まだ時間は十分ある。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜までもない",
+  "approach": "「わざわざ〜する必要がない」。It goes without saying that / Needless to say, / there is no need to do",
+  "example_en": "It goes without saying that health is more important than money.",
+  "example_ja": "健康がお金より大切なのは言うまでもない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ようがない",
+  "approach": "「手段がない」。cannot do / there is no way to do",
+  "example_en": "I cannot contact him because I do not know his address.",
+  "example_ja": "住所を知らないので、彼には連絡のしようがない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜に決まっている",
+  "approach": "話し手の強い確信。I am sure (that) / will certainly do / be bound to do",
+  "example_en": "I am sure such a plan will fail.",
+  "example_ja": "そんな計画は失敗するに決まっている。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ように思われる",
+  "approach": "断定を避ける。It seems (to me) that / seem to do",
+  "example_en": "It seems to me that people today are always in a hurry.",
+  "example_ja": "現代人はいつも急いでいるように思われる。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜そうだ(様態)",
+  "approach": "見た様子からの判断。look + 形容詞 / It looks like S V / be about to do",
+  "example_en": "It looks like it is going to rain at any moment.",
+  "example_ja": "今にも雨が降りそうだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜そうだ(伝聞)",
+  "approach": "人から聞いた情報。I hear (that) / They say (that) / According to ~,",
+  "example_en": "I hear that the old bookstore will close next month.",
+  "example_ja": "あの古本屋は来月閉店するそうだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ようになった",
+  "approach": "変化の結果。come to do / learn to do / now + 現在形(become to do は誤り)",
+  "example_en": "I have come to enjoy getting up early.",
+  "example_ja": "早起きを楽しめるようになった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ことにしている",
+  "approach": "自分で決めた習慣。always do / try to do / make it a rule to do",
+  "example_en": "I always take a short walk before breakfast.",
+  "example_ja": "朝食の前に少し散歩をすることにしている。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ことになっている",
+  "approach": "決まり・予定。be supposed to do / be expected to do",
+  "example_en": "Students are supposed to hand in the report by Friday.",
+  "example_ja": "学生は金曜日までにレポートを提出することになっている。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ことになる",
+  "approach": "成り行きとして行き着く結果。will do / end up doing / This means that",
+  "example_en": "If you put it off now, you will end up regretting it later.",
+  "example_ja": "今先延ばしにすると、後で後悔することになる。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜てしまう",
+  "approach": "意図しない結果。動詞だけで足りることが多い。強調するなら end up doing / find oneself doing",
+  "example_en": "I ended up buying things I did not need.",
+  "example_ja": "必要のない物まで買ってしまった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜つもりだった",
+  "approach": "実現しなかった意図。meant to do / was going to do / intended to do",
+  "example_en": "I meant to call you last night, but I fell asleep.",
+  "example_ja": "昨夜電話するつもりだったが、眠ってしまった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ようとしない",
+  "approach": "意志的な拒否。will not do / refuse to do / make no attempt to do",
+  "example_en": "He would not listen to anyone's advice.",
+  "example_ja": "彼は誰の忠告も聞こうとしなかった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ところだった",
+  "approach": "「もう少しで〜した(実際にはしなかった)」。almost / nearly + 過去形",
+  "example_en": "I nearly missed the last train.",
+  "example_ja": "もう少しで終電に乗り遅れるところだった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜だけのことはある",
+  "approach": "「努力や評判に見合う価値がある」。be worth + 名詞・doing / It is no wonder that",
+  "example_en": "The view from the top was well worth the long climb.",
+  "example_ja": "頂上からの眺めは、長い道のりを登っただけのことはあった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜にほかならない",
+  "approach": "「まさに〜である」という強い断定。be nothing but / be simply / be exactly",
+  "example_en": "His success is nothing but the result of years of effort.",
+  "example_ja": "彼の成功は長年の努力の結果にほかならない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜と言っても過言ではない",
+  "approach": "It is no exaggeration to say that / It is not too much to say that",
+  "example_en": "It is no exaggeration to say that this book changed my life.",
+  "example_ja": "この本が私の人生を変えたと言っても過言ではない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "誰が〜だろうか(反語)",
+  "approach": "否定の平叙文に直すのが安全。Nobody could do / No one would do。疑問文のまま Who could ...? でもよい",
+  "example_en": "Nobody could have imagined such a result.",
+  "example_ja": "誰がそんな結果を想像できただろうか。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜てほしいものだ",
+  "approach": "他者への願望。I hope (that) S will do / I would like O to do / I want O to do",
+  "example_en": "I hope young people will read more books.",
+  "example_ja": "若い人にはもっと本を読んでほしいものだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ばいいのに",
+  "approach": "実現しにくい願望。I wish + 仮定法過去 / If only + 仮定法過去",
+  "example_en": "I wish I had more time to read.",
+  "example_ja": "本を読む時間がもっとあればいいのに。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "なんとか〜できないものか",
+  "approach": "方法を探す気持ち。I wonder if there is some way to do / I wish we could somehow do",
+  "example_en": "I wonder if there is some way to reduce food waste.",
+  "example_ja": "食べ物の無駄をなんとか減らせないものか。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜気がしてならない",
+  "approach": "抑えられない思い。cannot help feeling that / cannot help thinking that",
+  "example_en": "I cannot help feeling that we have lost something important.",
+  "example_ja": "私たちは何か大切なものを失ったような気がしてならない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜のも当然だ",
+  "approach": "「そうなる理由が十分ある」。It is natural that / It is no wonder (that) / naturally",
+  "example_en": "It is no wonder that he got angry.",
+  "example_ja": "彼が怒るのも当然だ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ものだ(感慨)",
+  "approach": "「時がたつのは早いものだ」型。感嘆文 How ~ ! にするか、really / indeed を添える",
+  "example_en": "How quickly time passes!",
+  "example_ja": "時がたつのは早いものだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜することだ(忠告)",
+  "approach": "「〜するのが一番だ」。you should do / the best thing to do is to do / the important thing is to do",
+  "example_en": "If you want to improve your English, the best thing to do is to read a lot.",
+  "example_ja": "英語が上達したければ、たくさん読むことだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜てもしかたがない",
+  "approach": "「〜しても無駄だ」。It is no use doing / There is no point in doing",
+  "example_en": "It is no use worrying about what has already happened.",
+  "example_ja": "すでに起きたことを悩んでもしかたがない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜だろうに",
+  "approach": "事実に反する仮定の帰結。仮定法 would [could] have done / would [could] do",
+  "example_en": "If you had told me earlier, I could have helped you.",
+  "example_ja": "もっと早く言ってくれたら、手伝えただろうに。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ようにしている",
+  "approach": "努力して続けていること。try to do / make sure to do / make a point of doing",
+  "example_en": "I try to go to bed before midnight.",
+  "example_ja": "夜の十二時前には寝るようにしている。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ずにすむ",
+  "approach": "「〜しなくてよい」。do not have to do / can avoid doing / save O the trouble of doing",
+  "example_en": "If you leave now, you will not have to wait in line.",
+  "example_ja": "今出れば、並ばずにすむ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜きれない",
+  "approach": "「全部は〜できない」。cannot do ~ all / too many [much] to do / more ~ than S can do",
+  "example_en": "There were more dishes than we could eat.",
+  "example_ja": "食べきれないほどの料理が出た。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜にくい",
+  "approach": "be hard to do / be difficult to do / do not do easily",
+  "example_en": "This kind of mistake is hard to notice by yourself.",
+  "example_ja": "この種の間違いは自分では気づきにくい。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜とは思えない",
+  "approach": "否定は主節に置く。I do not think (that) / It is hard to believe that / be unlikely to do",
+  "example_en": "I do not think this problem will be solved easily.",
+  "example_ja": "この問題が簡単に解決するとは思えない。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜のだろう(理由の推量)",
+  "approach": "状況から理由を推し量る。must have done / probably because / I suppose",
+  "example_en": "He fell asleep at once. He must have been tired.",
+  "example_ja": "彼はすぐに眠ってしまった。疲れていたのだろう。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜というわけだ",
+  "approach": "前の内容から導かれる結論。That is why / This means that / So",
+  "example_en": "That is why I decided to become a teacher.",
+  "example_ja": "私が教師になろうと決めたのは、そういうわけだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜のだ / 〜のである(説明)",
+  "approach": "前文の理由なら This is because を補うか、文を並べるだけにする。単なる断定なら訳出しない。The fact is that も使える",
+  "example_en": "I did not answer. I simply did not know what to say.",
+  "example_ja": "私は答えなかった。何と言えばよいのかわからなかったのだ。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "二度と〜するまい",
+  "approach": "否定の意志。will never do ~ again / decide never to do ~ again",
+  "example_en": "I told myself that I would never tell a lie again.",
+  "example_ja": "二度と嘘はつくまいと心に誓った。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜つつある",
+  "approach": "進行中の変化。進行形 be doing に gradually などを添える / be becoming + 形容詞",
+  "example_en": "The custom of sending New Year's cards is gradually disappearing.",
+  "example_ja": "年賀状を送る習慣は消えつつある。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜ずじまいだった",
+  "approach": "「結局〜しないで終わった」。never did ~ in the end / ended up not doing / never got to do",
+  "example_en": "In the end, I never got to thank him.",
+  "example_ja": "結局、彼に礼を言わずじまいだった。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜そびれる",
+  "approach": "「機会を逃して〜できない」。miss the chance to do / fail to do",
+  "example_en": "I missed the chance to ask her name.",
+  "example_ja": "彼女の名前を聞きそびれた。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "〜に限る",
+  "approach": "「〜が一番だ」。There is nothing like / ~ is the best / Nothing is better than",
+  "example_en": "There is nothing like a hot bath on a cold day.",
+  "example_ja": "寒い日は熱い風呂に限る。",
+  "category": "文末のモダリティ"
+ },
+ {
+  "ja": "急がば回れ",
+  "approach": "「急ぐときほど、遠回りでも確実な方法をとるほうが結局早い」と説明する。When you are in a hurry, the safest way is often the quickest. 定型では Haste makes waste. が近い",
+  "example_en": "When you are in a hurry, it is often quicker in the end to take the safer way.",
+  "example_ja": "急いでいるときほど、安全な道を行くほうが結局は早い。急がば回れである。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "百聞は一見にしかず",
+  "approach": "「何度も聞くより一度自分の目で見るほうがよくわかる」。Seeing something once is better than hearing about it many times. 定型は Seeing is believing.",
+  "example_en": "Seeing something once with your own eyes teaches you more than hearing about it a hundred times.",
+  "example_ja": "一度自分の目で見るほうが、百回話を聞くよりも多くを教えてくれる。百聞は一見にしかずだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "石の上にも三年",
+  "approach": "「つらくても辛抱して続ければ、いつか報われる」。If you keep at something patiently, your efforts will be rewarded in the end.",
+  "example_en": "If you keep working patiently even when things are hard, your efforts will be rewarded in the end.",
+  "example_ja": "つらいときも辛抱強く続ければ、努力は最後には報われる。石の上にも三年だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "喉元過ぎれば熱さを忘れる",
+  "approach": "「苦しい時期が過ぎると、その苦しさをすぐ忘れる」。Once a hard time is over, we soon forget how painful it was.",
+  "example_en": "Once a hard time is over, people soon forget how much they suffered.",
+  "example_ja": "苦しい時期が過ぎると、人はどれほど苦しんだかをすぐに忘れる。喉元過ぎれば熱さを忘れるのだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "塵も積もれば山となる",
+  "approach": "「小さなことも積み重なれば大きくなる」。Small things add up to something big over time. 定型は Every little bit helps. が近い",
+  "example_en": "Even ten minutes of study a day adds up to a great deal over a year.",
+  "example_ja": "一日十分の勉強でも、一年たてば大きな量になる。塵も積もれば山となる。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "失敗は成功のもと",
+  "approach": "「人は失敗から学んで成功に近づく」。We learn from our mistakes. / Failure teaches us how to succeed.",
+  "example_en": "Do not be afraid of making mistakes, because we learn the most from them.",
+  "example_ja": "失敗を恐れるな。失敗は成功のもとで、人は失敗から最も多くを学ぶのだから。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "習うより慣れよ",
+  "approach": "「教わるより、実際に何度もやって身につけるほうがよい」。You learn more by doing something yourself than by being taught. 定型は Practice makes perfect.",
+  "example_en": "You learn to swim by swimming, not by reading about it.",
+  "example_ja": "泳ぎ方は本で読んでではなく、泳ぐことで覚える。習うより慣れよだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "好きこそ物の上手なれ",
+  "approach": "「好きなことは熱心にやるので上達する」。We become good at what we enjoy doing.",
+  "example_en": "People become good at what they love, because they never get tired of practicing it.",
+  "example_ja": "好きなことは練習しても飽きないから上達する。好きこそ物の上手なれである。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "早起きは三文の徳",
+  "approach": "「早く起きると何かしらよいことがある」。Getting up early always brings you some benefit. 定型は The early bird catches the worm.",
+  "example_en": "If you get up early, you will find that the day feels longer and you get more done.",
+  "example_ja": "早く起きれば一日が長く感じられ、多くのことができる。早起きは三文の徳だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "継続は力なり",
+  "approach": "「続けること自体が力を生む」。If you keep doing something, you will become able to do it well. / Keeping at it is what makes you strong.",
+  "example_en": "Talent matters less than you think; what makes you strong is keeping at it every day.",
+  "example_ja": "才能は思うほど重要ではない。毎日続けることこそが力になる。継続は力なりだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "備えあれば憂いなし",
+  "approach": "「準備しておけば心配はいらない」。If you are well prepared, you have nothing to worry about.",
+  "example_en": "If you are well prepared for a disaster, you have less to worry about when it comes.",
+  "example_ja": "災害に十分備えておけば、いざというときの心配は少ない。備えあれば憂いなしだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "灯台下暗し",
+  "approach": "「身近なことはかえって気づきにくい」。It is hard to notice things that are right in front of you. / We often overlook what is closest to us.",
+  "example_en": "I looked everywhere for my glasses, and they were on my head. We often miss what is closest to us.",
+  "example_ja": "眼鏡をあちこち探したら、頭の上にあった。灯台下暗しとはこのことだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "一石二鳥",
+  "approach": "「一つの行為で二つの成果を得る」。achieve two things at once / 定型の kill two birds with one stone も使える",
+  "example_en": "Walking to school saves money and keeps me healthy, so I achieve two things at once.",
+  "example_ja": "歩いて通学すればお金の節約になり、健康にもよい。一石二鳥だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "後悔先に立たず",
+  "approach": "「済んだことを後から悔やんでも遅い」。It is too late to regret something after it has happened. 定型は It is no use crying over spilt milk.",
+  "example_en": "It is too late to be sorry after you have said something cruel.",
+  "example_ja": "ひどいことを言ってしまってから悔やんでも遅い。後悔先に立たずだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "案ずるより産むが易し",
+  "approach": "「心配するより、やってみると案外たやすい」。Things are often easier than you fear once you actually try them.",
+  "example_en": "I was nervous about living abroad, but it turned out to be much easier than I had feared.",
+  "example_ja": "海外で暮らすのは不安だったが、案ずるより産むが易しで、心配していたよりずっと楽だった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "郷に入っては郷に従え",
+  "approach": "「新しい土地ではそこの習慣に合わせる」。When you are in a new place, you should follow the customs there. 定型は When in Rome, do as the Romans do.",
+  "example_en": "When you live in another country, you should try to follow the customs of the people there.",
+  "example_ja": "外国で暮らすなら、その土地の人々の習慣に従うようにすべきだ。郷に入っては郷に従えである。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "類は友を呼ぶ",
+  "approach": "「似た者どうしは自然に集まる」。People with similar interests tend to come together. 定型は Birds of a feather flock together.",
+  "example_en": "All of his friends love mountains as much as he does. People with similar tastes naturally come together.",
+  "example_ja": "彼の友人はみな、彼と同じくらい山が好きだ。類は友を呼ぶのである。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "聞くは一時の恥、聞かぬは一生の恥",
+  "approach": "「尋ねるのは少し恥ずかしいが、知らないままでいるほうがずっと恥ずかしい」。It may be embarrassing to ask, but it is worse to remain ignorant.",
+  "example_en": "It may be embarrassing to ask a question, but it is far worse to stay ignorant all your life.",
+  "example_ja": "質問するのは恥ずかしいかもしれないが、一生知らないままでいるほうがはるかに悪い。聞くは一時の恥、聞かぬは一生の恥だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "住めば都",
+  "approach": "「どんな所でも住み慣れれば好きになる」。Wherever you live, you come to like it once you get used to it.",
+  "example_en": "I did not like this town at first, but now that I am used to it, I would not live anywhere else.",
+  "example_ja": "初めはこの町が好きではなかったが、住めば都で、今ではほかの所に住む気がしない。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "千里の道も一歩から",
+  "approach": "「大きな仕事も小さな一歩から始まる」。Even the longest journey begins with a single step.",
+  "example_en": "Even the longest journey begins with a single step, so just write the first page today.",
+  "example_ja": "千里の道も一歩からだ。今日はとにかく最初の一ページを書きなさい。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "猿も木から落ちる",
+  "approach": "「名人でも失敗することがある」。Even experts sometimes make mistakes. / Nobody is perfect.",
+  "example_en": "Even an experienced cook sometimes burns the rice. Nobody is perfect.",
+  "example_ja": "経験を積んだ料理人でもご飯を焦がすことはある。猿も木から落ちるのだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "三人寄れば文殊の知恵",
+  "approach": "「一人で考えるより何人かで考えたほうがよい考えが出る」。When several people think together, they come up with better ideas. 定型は Two heads are better than one.",
+  "example_en": "I could not solve the problem alone, but when three of us talked it over, we soon found an answer.",
+  "example_ja": "一人では解けなかった問題も、三人で話し合うとすぐに答えが見つかった。三人寄れば文殊の知恵だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "口は災いのもと",
+  "approach": "「不用意な発言が自分に災難を招く」。Careless words can get you into trouble.",
+  "example_en": "Think before you speak, because careless words can get you into trouble.",
+  "example_ja": "口は災いのもとだから、話す前によく考えなさい。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "隣の芝生は青い",
+  "approach": "「他人のものは自分のものよりよく見える」。Other people's things always look better than our own. 定型は The grass is always greener on the other side.",
+  "example_en": "Other people's lives always look happier than our own, but they have their own troubles too.",
+  "example_ja": "隣の芝生は青く、他人の暮らしは自分より幸せに見えるものだが、その人たちにも悩みはある。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "三日坊主",
+  "approach": "「飽きっぽくて長続きしない」。give up after a few days / cannot keep anything up for long",
+  "example_en": "I started keeping a diary, but I gave up after only a few days.",
+  "example_ja": "日記をつけ始めたが、三日坊主に終わった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "自業自得",
+  "approach": "「自分のした悪いことの報いを自分が受ける」。have only oneself to blame / it is one's own fault",
+  "example_en": "You did not study at all, so you have only yourself to blame for failing the exam.",
+  "example_ja": "まったく勉強しなかったのだから、試験に落ちたのは自業自得だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "一長一短",
+  "approach": "「よい点も悪い点もある」。have both good and bad points / have both advantages and disadvantages",
+  "example_en": "Each of the two plans has both advantages and disadvantages.",
+  "example_ja": "二つの案にはそれぞれ一長一短がある。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "試行錯誤",
+  "approach": "「いろいろ試し、失敗しながら答えに近づく」。trial and error / try various ways and learn from one's mistakes",
+  "example_en": "After a lot of trial and error, she finally found a recipe she was satisfied with.",
+  "example_ja": "試行錯誤を重ねた末に、彼女はようやく満足のいくレシピにたどり着いた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "本末転倒",
+  "approach": "「大事なことと些細なことを取り違える」。get one's priorities wrong / forget what really matters / mistake the means for the end",
+  "example_en": "If you ruin your health by studying too hard, you have got your priorities wrong.",
+  "example_ja": "勉強のしすぎで体を壊しては本末転倒だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "井の中の蛙",
+  "approach": "「狭い世界しか知らず、広い世界があることを知らない」。know nothing of the wider world / have a narrow view of the world",
+  "example_en": "When I went to university, I realized how little I had known of the wider world.",
+  "example_ja": "大学に入って、自分が井の中の蛙だったことに気づいた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "腑に落ちない",
+  "approach": "「納得できない」。do not make sense to me / cannot understand / be not convinced",
+  "example_en": "His explanation did not make sense to me.",
+  "example_ja": "彼の説明はどうにも腑に落ちなかった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "気が置けない",
+  "approach": "「遠慮がいらず打ち解けられる」の意味(「油断できない」ではない)。feel at ease with / can be oneself with",
+  "example_en": "He is an old friend with whom I feel completely at ease.",
+  "example_ja": "彼は気が置けない昔からの友人だ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "肩の荷が下りる",
+  "approach": "「責任や心配から解放される」。feel relieved / feel as if a weight has been lifted from one's shoulders",
+  "example_en": "I felt greatly relieved when I finished my speech.",
+  "example_ja": "スピーチを終えて、肩の荷が下りた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "頭が下がる",
+  "approach": "「深く感心し、尊敬する」。admire / deeply respect / be impressed by",
+  "example_en": "I deeply admire the nurses who work through the night.",
+  "example_ja": "夜通し働く看護師の姿には頭が下がる。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "耳が痛い",
+  "approach": "「自分の弱点を言い当てられ、聞くのがつらい」。be hard to listen to / be painful to hear",
+  "example_en": "His advice was hard to listen to because every word of it was true.",
+  "example_ja": "彼の忠告は一言一言が当たっていたので、耳が痛かった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "目からうろこが落ちる",
+  "approach": "「あることをきっかけに急に物事がよくわかる」。open one's eyes / suddenly see ~ clearly",
+  "example_en": "Her words opened my eyes to a completely new way of thinking.",
+  "example_ja": "彼女の言葉を聞いて目からうろこが落ち、まったく新しい考え方を知った。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "足を引っ張る",
+  "approach": "「人や集団の成功の邪魔をする」。hold O back / get in the way of / be a burden on(pull one's leg は「からかう」で別の意味)",
+  "example_en": "I practiced hard because I did not want to hold the team back.",
+  "example_ja": "チームの足を引っ張りたくなかったので、懸命に練習した。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "手を抜く",
+  "approach": "「必要な労力を省く」。do not do one's best / do a careless job / cut corners",
+  "example_en": "He always does his best, even in the smallest jobs.",
+  "example_ja": "彼はどんな小さな仕事でも決して手を抜かない。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "骨が折れる",
+  "approach": "「大変な労力がいる」。take a lot of effort / be hard work",
+  "example_en": "It takes a lot of effort to learn a foreign language as an adult.",
+  "example_ja": "大人になってから外国語を身につけるのは骨が折れる。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "首をかしげる",
+  "approach": "「疑問に思う、納得しない」。wonder why / doubt / look puzzled",
+  "example_en": "Many people wondered why the plan had been changed so suddenly.",
+  "example_ja": "なぜ計画が急に変更されたのかと、多くの人が首をかしげた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "耳を傾ける",
+  "approach": "「注意して聞く」。listen carefully to / pay attention to what S say",
+  "example_en": "We should listen carefully to those who disagree with us.",
+  "example_ja": "自分と意見の違う人の声に耳を傾けるべきだ。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "気が進まない",
+  "approach": "「やりたい気持ちにならない」。do not feel like doing / be reluctant to do / do not really want to do",
+  "example_en": "I did not feel like going to the party that night.",
+  "example_ja": "その晩はパーティーに行くのは気が進まなかった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "水に流す",
+  "approach": "「過去のいざこざをなかったことにする」。forget what happened / forgive and forget / put ~ behind us",
+  "example_en": "Let us forget what happened and start again.",
+  "example_ja": "過去のことは水に流して、やり直そう。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "自分のことを棚に上げる",
+  "approach": "「自分の欠点には触れずに人を責める」。ignore one's own faults / forget that one does the same thing",
+  "example_en": "He criticizes others while ignoring his own faults.",
+  "example_ja": "彼は自分のことは棚に上げて人を批判する。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "身にしみる",
+  "approach": "「心に深く感じる」。truly appreciate / feel deeply / realize keenly",
+  "example_en": "Living alone made me truly appreciate my parents' kindness.",
+  "example_ja": "一人暮らしをして、親の優しさが身にしみた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "板につく",
+  "approach": "「経験を積んで、役割や動作がその人に似合ってくる」。look natural / get used to / become comfortable in one's role",
+  "example_en": "After a year, he looked quite natural standing in front of a class.",
+  "example_ja": "一年たって、教壇に立つ彼の姿も板についてきた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "途方に暮れる",
+  "approach": "「どうしてよいかわからなくなる」。do not know what to do / be at a loss",
+  "example_en": "I did not know what to do when I lost my wallet in a foreign country.",
+  "example_ja": "外国で財布をなくして途方に暮れた。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "我を忘れる",
+  "approach": "「夢中になって他のことが意識から消える」。be absorbed in / lose oneself in / forget everything else",
+  "example_en": "I was so absorbed in the novel that I did not notice the time passing.",
+  "example_ja": "我を忘れて小説を読みふけり、時間がたつのにも気づかなかった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "手に負えない",
+  "approach": "「自分の力では扱いきれない」。be too much for / cannot handle / be beyond one's control",
+  "example_en": "The problem was too difficult for me to handle alone.",
+  "example_ja": "その問題は私一人の手には負えなかった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "高をくくる",
+  "approach": "「大したことはないと甘く見る」。assume that ~ will be easy / do not take ~ seriously / underestimate",
+  "example_en": "I assumed that the exam would be easy and did not study enough.",
+  "example_ja": "試験は簡単だろうと高をくくって、十分に勉強しなかった。",
+  "category": "ことわざ・慣用句"
+ },
+ {
+  "ja": "ふと",
+  "approach": "意図せず起こること。suddenly / It occurred to me that / happen to do",
+  "example_en": "It suddenly occurred to me that I had not called my mother for months.",
+  "example_ja": "ふと、何か月も母に電話していないことに気づいた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "つい",
+  "approach": "「そのつもりはないのにしてしまう」。cannot help doing / end up doing / without meaning to",
+  "example_en": "I cannot help checking my phone when I have nothing to do.",
+  "example_ja": "することがないと、ついスマートフォンを見てしまう。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "なんとなく",
+  "approach": "「はっきりした理由なしに」。for some reason / somehow / without knowing why",
+  "example_en": "For some reason, I did not feel like talking to anyone that day.",
+  "example_ja": "その日はなんとなく誰とも話したくなかった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "うっかり",
+  "approach": "「不注意で」。by mistake / carelessly / forget to do",
+  "example_en": "I left my umbrella on the train by mistake.",
+  "example_ja": "うっかり電車に傘を置き忘れた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "あっという間に",
+  "approach": "「気づかないほど速く」。very quickly / in no time / before I knew it",
+  "example_en": "The summer vacation was over before I knew it.",
+  "example_ja": "夏休みはあっという間に終わってしまった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "いつの間にか",
+  "approach": "「気づかないうちに」。before I knew it / without my noticing / I found that",
+  "example_en": "Without my noticing, it had become dark outside.",
+  "example_ja": "いつの間にか外は暗くなっていた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "じっくり",
+  "approach": "「時間をかけて丁寧に」。take one's time / carefully / thoroughly",
+  "example_en": "You should take your time and think carefully about your future.",
+  "example_ja": "自分の将来についてはじっくり考えるべきだ。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "のんびり",
+  "approach": "「急がずゆったりと」。relax / take it easy / spend time doing nothing in particular",
+  "example_en": "I want to spend the weekend relaxing at home.",
+  "example_ja": "週末は家でのんびり過ごしたい。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ぼんやり",
+  "approach": "「何も考えずに」。without thinking about anything / absent-mindedly / idly",
+  "example_en": "I was looking out of the window without thinking about anything.",
+  "example_ja": "何を考えるでもなく、ぼんやり窓の外を眺めていた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "こつこつ",
+  "approach": "「少しずつ着実に続ける」。little by little / steadily / keep doing",
+  "example_en": "She kept studying a little every day and finally passed the exam.",
+  "example_ja": "彼女は毎日こつこつ勉強を続け、ついに試験に合格した。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "しみじみ",
+  "approach": "「心の底から深く感じる」。really / deeply / from the bottom of one's heart",
+  "example_en": "Looking at the old photos, I really felt how fast time passes.",
+  "example_ja": "古い写真を見ていて、時のたつ速さをしみじみ感じた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "そっと",
+  "approach": "「音を立てず、やさしく」。quietly / gently / softly",
+  "example_en": "I closed the door quietly so as not to wake the baby.",
+  "example_ja": "赤ん坊を起こさないよう、そっとドアを閉めた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "うとうと",
+  "approach": "「浅く眠りかける」。doze off / fall half asleep / nod off",
+  "example_en": "I dozed off while reading on the sofa.",
+  "example_ja": "ソファーで本を読みながら、うとうとしてしまった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "はっとする",
+  "approach": "「急に気づいて驚く」。be startled / suddenly realize",
+  "example_en": "I was startled to realize how much my father had aged.",
+  "example_ja": "父がずいぶん年をとったことに気づいて、はっとした。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ほっとする",
+  "approach": "「心配が消えて安心する」。be relieved (to do) / feel relieved",
+  "example_en": "I was relieved to hear that everyone was safe.",
+  "example_ja": "全員無事だと聞いてほっとした。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "うんざりする",
+  "approach": "「同じことが続いて嫌になる」。be tired of / be sick of / be fed up with",
+  "example_en": "I am tired of hearing the same excuse again and again.",
+  "example_ja": "同じ言い訳を何度も聞かされて、うんざりしている。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ぎりぎり",
+  "approach": "「限度すれすれで」。just in time / only just / at the last minute",
+  "example_en": "I arrived at the station just in time for the train.",
+  "example_ja": "ぎりぎりで電車に間に合った。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ぶらぶら",
+  "approach": "「目的なく歩き回る」。walk around / wander around / stroll",
+  "example_en": "I like to walk around an unfamiliar town with no particular plan.",
+  "example_ja": "知らない町を、あてもなくぶらぶら歩くのが好きだ。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "だらだら",
+  "approach": "「けじめなく時間を過ごす」。waste time doing / laze around / drag on(会議などが長引く)",
+  "example_en": "I wasted the whole Sunday watching videos.",
+  "example_ja": "日曜日は一日中、動画を見てだらだら過ごしてしまった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ちらっと",
+  "approach": "「一瞬だけ見る」。glance at / take a quick look at / catch a glimpse of",
+  "example_en": "He glanced at his watch and stood up.",
+  "example_ja": "彼は腕時計をちらっと見て立ち上がった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "じっと",
+  "approach": "「動かずに、集中して」。動詞で分ける。stare at(見る)/ stay still(動かない)/ wait patiently(待つ)",
+  "example_en": "The cat was staring at the bird without moving at all.",
+  "example_ja": "猫は身じろぎもせず、じっと鳥を見つめていた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ざっと",
+  "approach": "「細かいところは省いて大まかに」。quickly / briefly / roughly",
+  "example_en": "I looked through the newspaper quickly before leaving home.",
+  "example_ja": "家を出る前に、新聞にざっと目を通した。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "みるみる",
+  "approach": "「見ている間にどんどん」。quickly / in no time / before one's eyes",
+  "example_en": "The sky grew dark before our eyes.",
+  "example_ja": "空はみるみる暗くなった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "せっかく",
+  "approach": "「わざわざ努力したのに/めったにない機会なので」。go to the trouble of doing / take the time to do / since ~ anyway",
+  "example_en": "I went to the trouble of baking a cake, but nobody ate it.",
+  "example_ja": "せっかくケーキを焼いたのに、誰も食べなかった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "わざわざ",
+  "approach": "「しなくてもよいのに手間をかけて」。take the trouble to do / come all the way / go out of one's way to do",
+  "example_en": "She came all the way to the station to see me off.",
+  "example_ja": "彼女はわざわざ駅まで見送りに来てくれた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "あえて",
+  "approach": "「困難や反対を承知のうえで」。deliberately / choose to do / dare to do",
+  "example_en": "I deliberately chose the more difficult course.",
+  "example_ja": "私はあえて難しいほうの道を選んだ。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "むしろ",
+  "approach": "「どちらかといえば」。would rather do / rather than / if anything",
+  "example_en": "On a rainy day, I would rather stay home than go out.",
+  "example_ja": "雨の日は出かけるより、むしろ家にいたい。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "かえって",
+  "approach": "「期待と逆の結果になる」。only make O + 比較級 / instead / on the contrary",
+  "example_en": "The medicine only made my headache worse.",
+  "example_ja": "その薬を飲んだら、かえって頭痛がひどくなった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "さすがに",
+  "approach": "「いくら〜でも、やはり」。even + 主語 / as you might expect / naturally",
+  "example_en": "Even he was nervous before the final match.",
+  "example_ja": "さすがに彼も決勝戦の前は緊張していた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "まさか",
+  "approach": "「ありえないと思っていた」。never expected to do / never thought (that) / be the last person to do",
+  "example_en": "I never expected to see him in a place like that.",
+  "example_ja": "まさかあんな所で彼に会うとは思わなかった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "どうせ",
+  "approach": "「結果は変わらないのだから」。anyway / in any case / after all",
+  "example_en": "I will be scolded anyway, so I will tell the truth.",
+  "example_ja": "どうせ叱られるのだから、本当のことを言おう。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "せめて",
+  "approach": "「最低限これだけは」。at least",
+  "example_en": "I wish you had at least called me.",
+  "example_ja": "せめて電話くらいしてくれればよかったのに。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "思わず",
+  "approach": "「考える前に体が反応する」。cannot help doing / without thinking / in spite of oneself",
+  "example_en": "I could not help laughing out loud.",
+  "example_ja": "思わず声を出して笑ってしまった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "たまたま",
+  "approach": "「偶然に」。happen to do / by chance / by accident",
+  "example_en": "I happened to sit next to an old classmate on the train.",
+  "example_ja": "電車でたまたま昔の同級生の隣に座った。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ひたすら",
+  "approach": "「それだけを一心に」。do nothing but do / just keep doing",
+  "example_en": "He did nothing but practice all summer.",
+  "example_ja": "彼は夏の間ひたすら練習した。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "ろくに〜ない",
+  "approach": "「十分には〜しない」。hardly / not ~ properly / without doing ~ properly",
+  "example_en": "I hardly slept last night.",
+  "example_ja": "昨夜はろくに眠れなかった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "一向に〜ない",
+  "approach": "「期待しているのに少しも〜しない」。not ~ at all / show no sign of doing / still not",
+  "example_en": "The rain showed no sign of stopping.",
+  "example_ja": "雨は一向にやまなかった。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "何気なく",
+  "approach": "「特に深い考えなしに」。happen to do / casually / without thinking much",
+  "example_en": "The book I happened to pick up at the library changed my life.",
+  "example_ja": "図書館で何気なく手に取った本が、私の人生を変えた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "さりげなく",
+  "approach": "「目立たないように自然に」。quietly / in a natural way / without making a show of it",
+  "example_en": "She quietly helped me without letting anyone notice.",
+  "example_ja": "彼女は誰にも気づかれないよう、さりげなく私を助けてくれた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "おのずと",
+  "approach": "「何もしなくても自然にそうなる」。naturally / by itself / without being told",
+  "example_en": "If you keep practicing, the results will come naturally.",
+  "example_ja": "練習を続ければ、結果はおのずとついてくる。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "知らず知らず",
+  "approach": "「自分で気づかないうちに」。without realizing it / unconsciously",
+  "example_en": "We are influenced by advertisements without realizing it.",
+  "example_ja": "私たちは知らず知らずのうちに広告の影響を受けている。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "今さら",
+  "approach": "「もう遅い」という気持ち。It is too late to do ~ now / at this late stage",
+  "example_en": "It is too late to change the plan now.",
+  "example_ja": "今さら計画を変えることはできない。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "なんとか",
+  "approach": "「苦労してやっと」。manage to do / somehow / just barely",
+  "example_en": "I managed to finish the report by the deadline.",
+  "example_ja": "なんとか締め切りまでにレポートを仕上げた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "あくまで",
+  "approach": "「〜の範囲にとどまる」の意味なら only / just / merely。「最後までやり通す」の意味なら to the end / insist on doing",
+  "example_en": "This is only my personal opinion.",
+  "example_ja": "これはあくまで私個人の意見だ。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "改めて",
+  "approach": "「もう一度、新たな気持ちで」。once again / remind O of / realize again",
+  "example_en": "The trip reminded me once again of how large the world is.",
+  "example_ja": "その旅で、世界の広さを改めて感じた。",
+  "category": "擬態語・和語の副詞"
+ },
+ {
+  "ja": "気がつくと〜していた",
+  "approach": "主語 I を補い、find oneself doing で「無意識のうちに」を出す。I found myself doing / Before I knew it, I was doing",
+  "example_en": "I found myself humming the song I had heard that morning.",
+  "example_ja": "気がつくと、その朝に聞いた歌を口ずさんでいた。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜とされている",
+  "approach": "誰が考えているかを言わない文。受動態か It is ~ that で書く。be considered (to be) / be thought to do / It is believed that",
+  "example_en": "Breakfast is considered the most important meal of the day.",
+  "example_ja": "朝食は一日で最も大切な食事だとされている。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "今求められているのは〜だ",
+  "approach": "求める主体は社会や私たち。What we need now is / What is needed now is",
+  "example_en": "What we need now is the ability to think for ourselves.",
+  "example_ja": "今求められているのは、自分の頭で考える力だ。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "昔から〜と考えられてきた",
+  "approach": "主語を people にするか形式主語にする。People have long believed that / It has long been believed that",
+  "example_en": "People have long believed that hard work is always rewarded.",
+  "example_ja": "努力は必ず報われると昔から考えられてきた。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜してはならない",
+  "approach": "一般論の禁止は主語を we か you にする。We must not do / You should never do",
+  "example_en": "We must not forget that words can hurt people.",
+  "example_ja": "言葉が人を傷つけることがあるのを忘れてはならない。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜と聞くと…を思い浮かべる",
+  "approach": "聞く人を people / many people として補う。無生物主語なら The word ~ reminds us of",
+  "example_en": "When people hear the word \"Kyoto,\" many of them think of old temples.",
+  "example_ja": "「京都」と聞くと、古い寺を思い浮かべる人が多い。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜を見れば…がわかる",
+  "approach": "総称の you を主語にして You can tell ~ by、または無生物主語で ~ show / ~ tell you",
+  "example_en": "You can tell a lot about a person by the books on their shelf.",
+  "example_ja": "本棚を見れば、その人のことがよくわかる。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜のおかげで…できるようになった",
+  "approach": "「おかげ」の部分を主語にする無生物主語構文。make it possible to do / enable O to do / allow O to do。Thanks to ~, we can でもよい",
+  "example_en": "The Internet has made it possible to get information from all over the world in an instant.",
+  "example_ja": "インターネットのおかげで、世界中の情報が一瞬で手に入るようになった。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜のせいで…できなかった",
+  "approach": "原因を主語にする。keep [prevent] O from doing。because of ~ で書いてもよい",
+  "example_en": "The noise from the street kept me from concentrating on my book.",
+  "example_ja": "通りの騒音のせいで、本に集中できなかった。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "どうして〜のか不思議に思う",
+  "approach": "思う主体 I を補う。I wonder why / 無生物主語で ~ make me wonder why",
+  "example_en": "I often wonder why we forget our dreams so quickly.",
+  "example_ja": "どうして夢はすぐに忘れてしまうのか、よく不思議に思う。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "少し歩くと〜に出る",
+  "approach": "歩く人を you にするか、「歩くこと」を主語にする。If you walk a little, you will come to / A short walk will take you to",
+  "example_en": "A five-minute walk will take you to the river.",
+  "example_ja": "五分ほど歩くと川に出る。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜が大切だ",
+  "approach": "動作をする人を言わない一般論。形式主語 It is important to do、または What matters is",
+  "example_en": "It is important to admit your mistakes honestly.",
+  "example_ja": "自分の誤りを素直に認めることが大切だ。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜と…したくなる",
+  "approach": "感じる主体 I を補う。feel like doing / 原因を主語にして make O want to do",
+  "example_en": "The smell of the sea makes me want to go on a trip.",
+  "example_ja": "潮の香りをかぐと、旅に出たくなる。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜ているうちに…になった",
+  "approach": "両方の節に主語を補う。As S V, S gradually V / While S was doing,",
+  "example_en": "As I talked with her, I gradually began to feel better.",
+  "example_ja": "彼女と話しているうちに、だんだん気持ちが楽になった。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "日本では〜する",
+  "approach": "動作主は「日本の人々」。In Japan, people do / Japanese people do。筆者が含まれるなら we",
+  "example_en": "In Japan, people take off their shoes when they enter a house.",
+  "example_ja": "日本では、家に上がるときに靴を脱ぐ。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "年をとると〜",
+  "approach": "人間一般の話。we / you / people を主語に立て、As we get older, で始める",
+  "example_en": "As we get older, time seems to pass more quickly.",
+  "example_ja": "年をとると、時間がたつのが速く感じられる。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜には驚かされる",
+  "approach": "驚く主体 I を補う。I am surprised at how ~ / It is surprising how ~",
+  "example_en": "I am always surprised at how fast children learn new words.",
+  "example_ja": "子どもが新しい言葉を覚える速さには、いつも驚かされる。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "誰にでも〜ことはある",
+  "approach": "everyone か we all を主語にする。Everyone does ~ at times / We all do ~ sometimes",
+  "example_en": "We all make mistakes at times.",
+  "example_ja": "誰にでも間違えることはある。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜する人が増えている",
+  "approach": "「人」を主語にして比較級で増加を表す。More and more people do / An increasing number of people do",
+  "example_en": "More and more people are choosing to work from home.",
+  "example_ja": "自宅で働くことを選ぶ人が増えている。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜する人は少ない",
+  "approach": "否定を主語に持たせる。Few people do / Not many people do",
+  "example_en": "Few people write letters by hand these days.",
+  "example_ja": "近ごろは手紙を手で書く人は少ない。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "考えてみれば、〜",
+  "approach": "考える主体は筆者。Come to think of it, / When I think about it, / Now that I think of it,",
+  "example_en": "Come to think of it, I have never seen him angry.",
+  "example_ja": "考えてみれば、彼が怒っているところを見たことがない。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "見渡すかぎり〜だ",
+  "approach": "見る人を言わない定型。as far as the eye can see / as far as I could see。There is 構文と組む",
+  "example_en": "There were rice fields as far as the eye could see.",
+  "example_ja": "見渡すかぎり田んぼが広がっていた。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜には時間がかかる",
+  "approach": "形式主語 It takes (O) time to do",
+  "example_en": "It takes time to build trust, but only a moment to lose it.",
+  "example_ja": "信頼を築くには時間がかかるが、失うのは一瞬だ。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜しないと落ち着かない",
+  "approach": "主語 I を補う。I do not feel right unless / I cannot relax until / I feel uneasy if ~ not",
+  "example_en": "I do not feel right unless I have a cup of coffee in the morning.",
+  "example_ja": "朝コーヒーを一杯飲まないと落ち着かない。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "〜しても何も変わらない",
+  "approach": "動作を動名詞の主語にする。Doing ~ will not change anything / Nothing will change even if you do",
+  "example_en": "Complaining will not change anything.",
+  "example_ja": "文句を言っても何も変わらない。",
+  "category": "主語のない文"
+ },
+ {
+  "ja": "手ごたえ",
+  "approach": "「うまくいっているという実感」を節にする。feel (that) S did well / feel (that) one's efforts are producing results",
+  "example_en": "I felt that I had done well on the exam.",
+  "example_ja": "試験には手ごたえがあった。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "縁",
+  "approach": "「偶然のめぐり合わせ」。by chance / happen to do。運命的な響きを出すなら be meant to do",
+  "example_en": "I believe that we were meant to meet.",
+  "example_ja": "私たちが出会ったのも何かの縁だと思う。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "居場所",
+  "approach": "「安心していられる所」。a place where S feel at home / a place where S belong",
+  "example_en": "Everyone needs a place where they feel they belong.",
+  "example_ja": "誰にでも居場所が必要だ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "生きがい",
+  "approach": "「生きる張り合いを与えてくれるもの」。what makes life worth living / something to live for / a purpose in life",
+  "example_en": "For my grandmother, growing vegetables is what makes life worth living.",
+  "example_ja": "祖母にとっては野菜作りが生きがいだ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "やりがい",
+  "approach": "「苦労に見合う満足」。形容詞 rewarding / be worth doing / a sense of fulfillment",
+  "example_en": "Teaching is hard work, but it is very rewarding.",
+  "example_ja": "教えるのは大変な仕事だが、とてもやりがいがある。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "思いやり",
+  "approach": "「相手の気持ちを考えること」。be considerate of others / think about how others feel / kindness",
+  "example_en": "Being considerate of others is more important than being clever.",
+  "example_ja": "頭がよいことより、思いやりがあることのほうが大切だ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "気配り",
+  "approach": "「周りの人の必要に細かく注意を向けること」。pay attention to what others need / be attentive to",
+  "example_en": "She always pays attention to what the people around her need.",
+  "example_ja": "彼女はいつも周囲への気配りを忘れない。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "心がけ",
+  "approach": "「日ごろの意識の持ち方」。attitude / what you try to do every day / keep ~ in mind",
+  "example_en": "Your daily attitude makes a great difference in the long run.",
+  "example_ja": "日ごろの心がけが、長い目で見ると大きな差になる。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "心構え",
+  "approach": "「前もって覚悟しておくこと」。be prepared for / be ready to do",
+  "example_en": "You need to be prepared for failure when you try something new.",
+  "example_ja": "新しいことに挑むときは、失敗する心構えが必要だ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "心当たり",
+  "approach": "「思い当たること」。have an idea (of) / can think of / know of",
+  "example_en": "I have no idea who sent me this letter.",
+  "example_ja": "この手紙を誰が送ってきたのか、心当たりがない。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "心残り",
+  "approach": "「やり残して後悔していること」。regret / I am sorry that / I wish I had done",
+  "example_en": "My only regret is that I could not thank her in person.",
+  "example_ja": "彼女に直接お礼を言えなかったことだけが心残りだ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "思い込み",
+  "approach": "「根拠なく信じていること」。what one takes for granted / assumption / wrongly believe that",
+  "example_en": "We should question what we take for granted.",
+  "example_ja": "自分の思い込みを疑ってみるべきだ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "思い入れ",
+  "approach": "「個人的な特別の気持ち」。mean a lot to / have special feelings for",
+  "example_en": "This old guitar means a lot to me.",
+  "example_ja": "この古いギターには思い入れがある。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "こだわり",
+  "approach": "「細部まで妥協しないこと」。be particular about / care about every detail of / insist on",
+  "example_en": "The chef is very particular about the ingredients he uses.",
+  "example_ja": "その料理人は使う食材にこだわりがある。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "持ち味",
+  "approach": "「その人・物だけが持つよさ」。strengths / what is special about / what makes S unique",
+  "example_en": "The coach tried to bring out each player's strengths.",
+  "example_ja": "監督は選手それぞれの持ち味を引き出そうとした。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "醍醐味",
+  "approach": "「本当の楽しさ」。the real pleasure of / the best part of / what makes ~ so enjoyable",
+  "example_en": "Meeting people you never expected to meet is the real pleasure of travel.",
+  "example_ja": "思いがけない人との出会いこそ、旅の醍醐味だ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "風情",
+  "approach": "「その場所らしい落ち着いた美しさ」。charm / a quiet beauty / atmosphere",
+  "example_en": "The old streets have a charm that new towns lack.",
+  "example_ja": "古い町並みには、新しい街にはない風情がある。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "面影",
+  "approach": "「昔をしのばせる姿」。remind O of / look as it used to / traces of",
+  "example_en": "There is little left in this town to remind me of the old days.",
+  "example_ja": "この町には昔の面影がほとんど残っていない。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "名残",
+  "approach": "「過ぎ去ったものが残した跡」。what remains of / all that is left of / a trace of",
+  "example_en": "The stone wall is all that remains of the old castle.",
+  "example_ja": "その石垣だけが古い城の名残だ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "気配",
+  "approach": "「はっきり見えないが感じ取れる様子」。sense that / feel that。兆しの意味なら a sign of",
+  "example_en": "I sensed that someone was standing behind me.",
+  "example_ja": "後ろに誰かが立っている気配がした。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "場の空気",
+  "approach": "「その場にいる人々の気分」。how the people around one are feeling / the mood / the atmosphere",
+  "example_en": "He is good at sensing how the people around him are feeling.",
+  "example_ja": "彼は場の空気を読むのがうまい。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "間",
+  "approach": "「言葉や動作の合間の沈黙、その取り方」。動詞 pause で処理する / a pause / timing",
+  "example_en": "A good speaker knows when to pause.",
+  "example_ja": "話のうまい人は間の取り方を心得ている。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "けじめ",
+  "approach": "「区別をはっきりさせること」。draw a clear line between A and B / separate A from B",
+  "example_en": "It is important to draw a clear line between work and play.",
+  "example_ja": "仕事と遊びのけじめをつけることが大切だ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "遠慮",
+  "approach": "「相手に気を遣って控えること」。hesitate to do / hold back。「遠慮なく」は feel free to do",
+  "example_en": "Please do not hesitate to ask if you have any questions.",
+  "example_ja": "質問があれば遠慮なく聞いてください。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "甘え",
+  "approach": "「人の好意を当てにしすぎること」。depend too much on / expect others to do ~ for one / take one's kindness for granted",
+  "example_en": "I realized that I had been depending too much on my parents.",
+  "example_ja": "自分には親への甘えがあったと気づいた。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "世間の目",
+  "approach": "「周りの人々にどう思われるか」。what other people think (of one) / how others see one",
+  "example_en": "You should not worry too much about what other people think.",
+  "example_ja": "世間の目を気にしすぎないほうがよい。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "本音と建前",
+  "approach": "「本当に思っていること」と「表向きに言うこと」。what S really think / what S say in public",
+  "example_en": "It is not always easy to tell what people really think from what they say in public.",
+  "example_ja": "人の本音と建前を見分けるのは、必ずしも簡単ではない。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "段取り",
+  "approach": "「物事を進める順序と準備」。plan the order of / decide what to do first / make arrangements for",
+  "example_en": "Good cooks plan the order of their work before they start.",
+  "example_ja": "料理のうまい人は、始める前に段取りを考える。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "こつ",
+  "approach": "「うまくやるための要領」。how to do ~ well / the trick / the knack",
+  "example_en": "Once you learn how to do it, it is not difficult at all.",
+  "example_ja": "こつさえつかめば、少しも難しくない。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "勘",
+  "approach": "「理屈抜きの直感」。have a feeling that / intuition / sense",
+  "example_en": "I had a feeling that something was wrong.",
+  "example_ja": "何かがおかしいと勘が働いた。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "物足りなさ",
+  "approach": "「何かが欠けている感じ」。feel that something is missing / be not quite satisfied",
+  "example_en": "The meal was good, but I felt that something was missing.",
+  "example_ja": "食事はおいしかったが、どこか物足りなさが残った。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "もどかしさ",
+  "approach": "「思うようにできないいらだち」。feel frustrated (at not being able to do) / be impatient",
+  "example_en": "I felt frustrated at not being able to express myself in English.",
+  "example_ja": "英語で思うように気持ちを伝えられず、もどかしさを覚えた。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "親しみ",
+  "approach": "「身近で打ち解けた感じ」。feel close to / feel friendly toward",
+  "example_en": "I feel close to people who speak the same dialect as I do.",
+  "example_ja": "同じ方言を話す人には親しみを感じる。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "愛着",
+  "approach": "「長く親しんで離れがたい気持ち」。be attached to / grow fond of / come to love",
+  "example_en": "The longer you use a tool, the more attached to it you become.",
+  "example_ja": "道具は長く使うほど愛着がわく。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "違和感",
+  "approach": "「しっくりこない感じ」。feel that something is not quite right / feel uncomfortable with / feel out of place(場になじめない)",
+  "example_en": "I felt that something was not quite right about his explanation.",
+  "example_ja": "彼の説明には違和感を覚えた。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "出来栄え",
+  "approach": "「仕上がりのよしあし」。how ~ turned out / how well S did",
+  "example_en": "I was satisfied with how the painting turned out.",
+  "example_ja": "絵の出来栄えに満足した。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "季節感",
+  "approach": "「季節の移り変わりを感じること」。feel the change of the seasons / a sense of the seasons",
+  "example_en": "Life in a big city makes it hard to feel the change of the seasons.",
+  "example_ja": "大都市で暮らしていると、季節感を味わいにくい。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "距離感",
+  "approach": "「人との適切な隔たり」。how close one should be to / keep a comfortable distance from",
+  "example_en": "It is difficult to know how close you should be to a new colleague.",
+  "example_ja": "新しい同僚との距離感をつかむのは難しい。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "先入観",
+  "approach": "「知る前から決めてかかること」。decide ~ before knowing / fixed ideas / prejudice",
+  "example_en": "We should not decide what people are like before we actually meet them.",
+  "example_ja": "先入観を持たずに人に会うべきだ。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "成り行き",
+  "approach": "「物事が自然に進んでいく様子」。how things go / the course of events / let things take their course",
+  "example_en": "I decided to wait and see how things would go.",
+  "example_ja": "成り行きを見守ることにした。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "都合",
+  "approach": "「その人の予定や事情に合うこと」。be convenient for 人(人を主語にしない)/ suit 人 / when S is free",
+  "example_en": "Please let me know when it is convenient for you.",
+  "example_ja": "ご都合のよい日時をお知らせください。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "加減",
+  "approach": "「ちょうどよい程度」。how much to do / how far to go / the right amount",
+  "example_en": "When giving advice, it is hard to know how much to say.",
+  "example_ja": "助言をするとき、どこまで言うかの加減が難しい。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "見通し",
+  "approach": "「この先どうなるかの予想」。have an idea when [how] / what will happen / prospect",
+  "example_en": "I have no idea when the work will be finished.",
+  "example_ja": "仕事がいつ終わるのか、見通しが立たない。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "心の支え",
+  "approach": "「つらいときに力をくれるもの」。what keeps one going / give one strength / a source of strength",
+  "example_en": "Her letters were what kept me going during those hard years.",
+  "example_ja": "あのつらい年月、彼女の手紙が心の支えだった。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "工夫",
+  "approach": "「よりよくするための考えや試み」。with a little thought / find a better way to do / ideas",
+  "example_en": "With a little thought, you can make even a small room comfortable.",
+  "example_ja": "ちょっとした工夫で、狭い部屋も快適になる。",
+  "category": "含意のある名詞"
+ },
+ {
+  "ja": "〜どころか",
+  "approach": "「予想や期待と正反対」。Far from doing / Instead of doing / On the contrary,",
+  "example_en": "Far from getting easier, the work became harder every day.",
+  "example_ja": "仕事は楽になるどころか、日に日に大変になった。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ものの",
+  "approach": "事実を認めたうえでの逆接。although / though / but",
+  "example_en": "Although I bought the dictionary, I have hardly used it.",
+  "example_ja": "辞書を買ったものの、ほとんど使っていない。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜にもかかわらず",
+  "approach": "節が続くなら although、名詞が続くなら in spite of / despite",
+  "example_en": "Although it was raining heavily, many people came to the festival.",
+  "example_ja": "大雨にもかかわらず、多くの人が祭りにやって来た。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜とはいえ",
+  "approach": "前の内容を認めつつ限定を加える。although / but still / That said,",
+  "example_en": "Although spring has come, the mornings are still cold.",
+  "example_ja": "春になったとはいえ、朝はまだ寒い。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜からといって…わけではない",
+  "approach": "Just because S V, it does not mean (that) / not necessarily",
+  "example_en": "Just because something is expensive, it does not mean that it is good.",
+  "example_ja": "高いからといって、よい物だというわけではない。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ばかりか…も",
+  "approach": "予想以上の追加。not only A but also B / A as well as B / in addition",
+  "example_en": "Walking is not only good for your health but also helps you think.",
+  "example_ja": "歩くことは健康によいばかりか、考える助けにもなる。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜はもちろん",
+  "approach": "「〜は当然として、さらに」。not to mention / as well as / of course ..., but also",
+  "example_en": "She speaks French and German, not to mention English.",
+  "example_ja": "彼女は英語はもちろん、フランス語もドイツ語も話す。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜のに",
+  "approach": "予想外・不満を含む逆接。even though / although / but",
+  "example_en": "Even though I left home early, I was late for the meeting.",
+  "example_ja": "早く家を出たのに、会議に遅れてしまった。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜くせに",
+  "approach": "非難をこめた逆接。even though / although。感情は文脈に任せる",
+  "example_en": "He gives advice to everyone even though he knows nothing about the matter.",
+  "example_ja": "何も知らないくせに、彼は誰にでも助言をする。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ながらも",
+  "approach": "相反する性質が同居する。though / but / while",
+  "example_en": "Though small, the room was bright and comfortable.",
+  "example_ja": "狭いながらも、その部屋は明るく快適だった。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜一方で",
+  "approach": "同時に成り立つ二つの事柄。while / on the other hand / at the same time",
+  "example_en": "While cities keep growing, many villages are losing their young people.",
+  "example_ja": "都市が成長を続ける一方で、多くの村では若者が減っている。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜のに対して",
+  "approach": "二者の違いを際立たせる。while / whereas / in contrast",
+  "example_en": "While my brother is talkative, I am rather quiet.",
+  "example_ja": "兄がおしゃべりなのに対して、私はどちらかというと無口だ。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜反面",
+  "approach": "同じものが持つ別の面。but at the same time / but on the other hand / while",
+  "example_en": "Living alone gives you freedom, but at the same time it can be lonely.",
+  "example_ja": "一人暮らしは自由な反面、寂しいこともある。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "たとえ〜ても",
+  "approach": "仮定の譲歩。even if(事実の譲歩なら even though)",
+  "example_en": "Even if you fail, the experience will not be wasted.",
+  "example_ja": "たとえ失敗しても、その経験は無駄にならない。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "どんなに〜ても",
+  "approach": "程度の譲歩。no matter how + 形容詞・副詞 / however + 形容詞・副詞",
+  "example_en": "No matter how busy you are, you should get enough sleep.",
+  "example_ja": "どんなに忙しくても、睡眠は十分にとるべきだ。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜であれ〜であれ",
+  "approach": "どちらの場合でも同じ。whether A or B / both A and B",
+  "example_en": "Whether it is a book or a film, a good story stays with you for a long time.",
+  "example_ja": "本であれ映画であれ、よい物語は長く心に残る。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜はともかく",
+  "approach": "「〜は別にして」。apart from / aside from / whether ~ or not",
+  "example_en": "Apart from the price, I am satisfied with this computer.",
+  "example_ja": "値段はともかく、このパソコンには満足している。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜わりに / 〜にしては",
+  "approach": "基準から予想される程度とのずれ。for + 名詞 / considering / although",
+  "example_en": "He looks young for his age.",
+  "example_ja": "彼は年のわりに若く見える。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜だけあって",
+  "approach": "「〜にふさわしく」。理由として because / since で書けば足りる。As you would expect from ~, も使える",
+  "example_en": "Because she lived in Paris for ten years, she speaks excellent French.",
+  "example_ja": "パリに十年住んでいただけあって、彼女のフランス語は見事だ。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ならではの",
+  "approach": "「〜でしか得られない」。関係詞節に開いて that you can do only in [with] / unique to",
+  "example_en": "This is a dish that you can enjoy only in this region.",
+  "example_ja": "これはこの地方ならではの料理だ。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ほど…なものはない",
+  "approach": "最上級の内容を否定+比較で表す。Nothing is as ~ as / Nothing is 比較級 than",
+  "example_en": "Nothing is as precious as time.",
+  "example_ja": "時間ほど貴重なものはない。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜すればするほど",
+  "approach": "比例関係。The + 比較級 S V, the + 比較級 S V",
+  "example_en": "The more you hurry, the more mistakes you make.",
+  "example_ja": "急げば急ぐほど、間違いが増える。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "AではなくB",
+  "approach": "打ち消しと訂正。not A but B / B, not A / instead of A",
+  "example_en": "What matters is not how much you read but how you read.",
+  "example_ja": "大切なのは、どれだけ読むかではなく、どう読むかだ。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜かと思うと",
+  "approach": "「〜した直後に、意外なことが起こる」。Just when I thought (that) / as soon as / no sooner ~ than",
+  "example_en": "Just when I thought the rain had stopped, it started again.",
+  "example_ja": "雨がやんだかと思うと、また降り出した。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜と知りつつ",
+  "approach": "わかっていながら反対のことをする。even though S know (that) / knowing that",
+  "example_en": "Even though I knew it was bad for my health, I kept staying up late.",
+  "example_ja": "体に悪いと知りつつ、夜更かしを続けた。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜はずなのに",
+  "approach": "期待と現実のずれ。be supposed to do, but / should ~, but",
+  "example_en": "The new machine was supposed to save us time, but it actually gave us more work.",
+  "example_ja": "新しい機械で時間が節約できるはずなのに、実際には仕事が増えた。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "確かに〜だが",
+  "approach": "相手の言い分をいったん認める。It is true that ~, but / Certainly ~, but / may ~, but",
+  "example_en": "It is true that smartphones are convenient, but they take away our time to think.",
+  "example_ja": "確かにスマートフォンは便利だが、考える時間を奪っている。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "一見〜だが",
+  "approach": "見かけと実際の違い。seem ~, but / At first glance, ~, but / look ~, but",
+  "example_en": "At first glance the two words seem to mean the same thing, but they are used differently.",
+  "example_ja": "その二つの語は一見同じ意味のようだが、使い方が違う。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜に反して",
+  "approach": "予想・期待と逆の結果。contrary to + 名詞 / 節にして although S expected",
+  "example_en": "Contrary to our expectations, the experiment was a great success.",
+  "example_ja": "予想に反して、実験は大成功だった。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜さえすれば",
+  "approach": "それだけで十分な条件。All you have to do is (to) do / as long as / if only",
+  "example_en": "All you have to do is ask, and someone will help you.",
+  "example_ja": "頼みさえすれば、誰かが助けてくれる。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ないかぎり",
+  "approach": "唯一の例外条件。unless / as long as ~ not",
+  "example_en": "You will never know unless you try it yourself.",
+  "example_ja": "自分でやってみないかぎり、決してわからない。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜もあれば〜もある",
+  "approach": "場合による違いを並べる。Some ~, (and) others ~ / Sometimes ~, and sometimes ~",
+  "example_en": "Some days everything goes well, and other days nothing does.",
+  "example_ja": "何もかもうまくいく日もあれば、何一つうまくいかない日もある。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜ないまでも",
+  "approach": "「そこまでは言えないが、それに近い」。may not be ~, but / if not ~ / even if not ~",
+  "example_en": "It may not be perfect, but it is good enough to use.",
+  "example_ja": "完璧とは言えないまでも、十分に使える。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "〜はおろか",
+  "approach": "「〜は言うまでもなく、もっと基本的なことさえ」。cannot even do B, let alone A / not to mention",
+  "example_en": "He cannot even ride a bicycle, let alone drive a car.",
+  "example_ja": "彼は自動車はおろか、自転車にも乗れない。",
+  "category": "対比・譲歩の骨組み"
+ },
+ {
+  "ja": "かといって〜でもない",
+  "approach": "前の内容から予想される結論を打ち消す。but that does not mean (that) / but ~ not ~ either",
+  "example_en": "I do not like crowded places, but that does not mean I want to be alone all the time.",
+  "example_ja": "人混みは好きではないが、かといって、いつも一人でいたいわけでもない。",
+  "category": "対比・譲歩の骨組み"
+ }
+]
