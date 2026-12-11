@@ -20,6 +20,7 @@
   - `analysis/trend.md` 横断分析の結論
   - `analysis/official-intent.md` 京大公式「出題意図」の要点
   - `analysis/scoring-research.md` 採点方法の調査(根拠の強さ別)
+  - `analysis/style.md` 読解英文の文体(過去問 2004〜2023 の実測値と特徴。自作英文の照合用)
   - `sakumon/blueprint.md` 作問設計図
   - `sakumon/saiten.md` 採点基準(自己採点・添削用、厳格版)
   - `sakumon/problems/` 作った問題(1 題 1 ファイル)
