@@ -1,0 +1,194 @@
+{
+  "year": 2018,
+  "reiwa": null,
+  "source_basis": "予備校分析のみ(Z会)",
+  "sources": {
+    "problems": null,
+    "intent": null,
+    "page": null,
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2018/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 4,
+    "minutes": 120,
+    "minutes_note": "120分(通説)",
+    "points_total": 150,
+    "points": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "points_note": "通説(未確認)",
+    "booklet": null
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "社会",
+      "sub_field": "倫理・国際協力",
+      "theme": "人を助けるときの姿勢(savior complex)",
+      "text_source": null,
+      "words": 540,
+      "words_source": "Z会 約540 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明(解答欄に収める)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "空所補充(選択肢から 5 か所)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "科学",
+      "sub_field": "宇宙探査",
+      "theme": "小惑星や彗星の探査",
+      "text_source": null,
+      "words": 530,
+      "words_source": "Z会 約530 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "解答欄に収める取捨選択が難しい"
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "専門語の訳出が難しい"
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "構文は複雑でないが専門寄りの語の訳出で差がつく(Z会)",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "条件英作文(空所つき和文英訳)",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "和食の味と、文化・育った環境による味覚の違い",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文中の空所の内容を自分で考え、全文を英訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "IV",
+      "kind": "会話文の空所補充(英作文)",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "レポート提出をめぐる教師と学生のやりとり",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "(1)〜(4)",
+          "type": "会話文空所補充",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": "指定なし(空所 4 か所)",
+      "conditions": [],
+      "official_intent": "",
+      "memo": "目上への丁寧な依頼表現が使える",
+      "note": ""
+    }
+  ],
+  "overall_note": "4 題。I に選択式の空所補充、III は空所の内容を考えさせる条件英作文。"
+}

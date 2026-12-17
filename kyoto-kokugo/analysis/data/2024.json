@@ -1,0 +1,232 @@
+{
+  "year": 2024,
+  "reiwa": 6,
+  "sources": {
+    "problems": null,
+    "intent": "https://kyoto-u.ac.jp/sites/default/files/inline-files/02admissionsundergradpast_eqR06_eqdocumentsR06_1M02k-b8721ab56941be2b11176291a4b54252.pdf",
+    "prep": [
+      "https://www.kawai-juku.ac.jp/nyushi/honshi/24/k01-32c.pdf",
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/rikeikokugo-2024/"
+    ]
+  },
+  "exam_format": {
+    "num_daimon": 3,
+    "minutes": 90,
+    "minutes_basis": "河合塾・Z会",
+    "points_total": 100,
+    "points": null,
+    "points_basis": "問題PDFは掲載期限切れ。2025・2026 と同じ 40・30・30 と推定(未確認)",
+    "total_lines": 31
+  },
+  "daimon": [
+    {
+      "common_with_bunkei": true,
+      "points": null,
+      "genre_note": "",
+      "text_chars": null,
+      "text_chars_basis": null,
+      "waka": "本文のみ",
+      "kanbun": "なし",
+      "memo": "文理共通。理系は文系の問四がなく 4 問、合計 13 行。本文中に詩(歌)が引用され、問四で関わる(河合塾)",
+      "note": "Z会は第一問を『全体的に難度が高い』とする。本文の分量は前年より数行増(河合塾)",
+      "no": 1,
+      "kind": "現代文",
+      "source": {
+        "author": "奈倉有里",
+        "title": "夕暮れに夜明けの歌を――文学を探しにロシアに行く",
+        "year": 2021,
+        "note": "出典名は予備校。公式は出典を記さない"
+      },
+      "genre": "随筆",
+      "era": "2021",
+      "theme": "ロシア語の学習で自分の思考の殻が崩れ、見慣れた世界に新しい名前がついていく喜びと、ある詩の言葉の意味に迫りながらそれがすり抜けていくもどかしさを語る",
+      "waka_note": "",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "比喩説明",
+          "prompt_form": "〜について説明せよ(何に幸福を覚えているか)",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "複数の比喩を手がかりに、筆者が何に幸福を覚えているかを簡潔に説明する",
+          "memo": "公式:『単に本文中の表現を拾って傍線部を繰り返している解答の評価は低かった』"
+        },
+        {
+          "no": 2,
+          "q_type": "心情説明",
+          "prompt_form": "〜を加えて説明する筆者の心情",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "文脈と曽祖父のエピソードから心情を読み取り的確に表現する",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "比喩説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "個人的な言語学習の経験を、より普遍的な体験として捉え直す箇所の比喩を説明する",
+          "memo": "具体→普遍への『かみ砕き』が鍵(公式)"
+        },
+        {
+          "no": 4,
+          "q_type": "理由説明",
+          "prompt_form": "段階的に説明(公式)",
+          "condition": "",
+          "lines": 5,
+          "chars_est": 125,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "詩の言葉を辞書どおりの意味から疑い、真理に迫りつつ取り逃がすもどかしさを段階的に説明する",
+          "memo": "公式:『前後の表現を単純な言い換えでつないだ解答の評価は低かった』"
+        }
+      ],
+      "official_intent": "新しい言語の学習で思考の殻が崩れ、世界の見え方とともに自分が再生する体験を捉える",
+      "source_basis": [
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": null,
+      "genre_note": "河合塾『随筆(エッセイ)』、Z会『評論に近い随筆』、公式『論説文』",
+      "text_chars": null,
+      "text_chars_basis": null,
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "理系独自。科学者の書いた芸術論=理系向けの『分野融合』の題材。分量は 2023 より約 1 ページ増(Z会)",
+      "note": "",
+      "no": 2,
+      "kind": "現代文",
+      "source": {
+        "author": "石原純",
+        "title": "永遠への理想",
+        "year": 1925,
+        "note": "出版年は公式出題意図。題名は予備校"
+      },
+      "genre": "随筆",
+      "era": "1925",
+      "theme": "時とともに失われる芸術作品の運命と、法則として残り続ける科学とを対比し、芸術と科学の関係を論じる(物理学者による文章)",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "理由説明",
+          "prompt_form": "なぜか",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "やや易",
+          "intent": "筆者の言う『運命』の内容を踏まえ、それを『悲しむべき』とする理由を説明する",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "美術作品の特性を踏まえ、筆者が言わんとするところを明確に説明する",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "筆者の考え",
+          "prompt_form": "何をなぜ必要と考えるか",
+          "condition": "本文全体を踏まえて(公式)",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "芸術と科学の関係について本文全体を踏まえ、筆者が何をなぜ『必要』と考えるかを十全に説明する",
+          "memo": ""
+        }
+      ],
+      "official_intent": "論説文の表現と議論の展開を理解し、論じられた内容と筆者の考えと根拠の関係を明解に述べる",
+      "source_basis": [
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": null,
+      "genre_note": "",
+      "text_chars": 380,
+      "text_chars_basis": "河合塾(約380字)",
+      "waka": "本文のみ",
+      "kanbun": "なし",
+      "memo": "和歌は本文にあるが直接は問わない(河合塾)。説明 2+訳 1",
+      "note": "",
+      "no": 3,
+      "kind": "古文",
+      "source": {
+        "author": "本居宣長",
+        "title": "草庵集玉箒",
+        "year": null,
+        "note": "公式は『江戸時代の国学者の和歌注釈書』とだけ書く。書名は予備校"
+      },
+      "genre": "注釈",
+      "era": "江戸中期",
+      "theme": "ある和歌の一節について先行する注釈の解釈を退け、歌は理屈の正しさではなく作者が見て感じた心で詠むものだという立場を示す",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "古文説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "傍線部が和歌の一節に対する先行注釈の解釈であることを理解し、適切に説明する",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "古文説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 5,
+          "chars_est": 125,
+          "lines_basis": "河合塾",
+          "difficulty": "やや難",
+          "intent": "本文中の二つの概念が具体的に何を指すかを読み取り、傍線部の意味を説明する",
+          "memo": "5 行の説明問題(Z会)"
+        },
+        {
+          "no": 3,
+          "q_type": "現代語訳",
+          "prompt_form": "現代語訳せよ",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "傍線部における筆者の考えを理解し、的確な現代語に置き換える",
+          "memo": "多義語の訳し分けが必要(Z会)"
+        }
+      ],
+      "official_intent": "古語・古典文法の基礎知識に基づき、和歌注釈書の原文を正確に読解し、的確に説明する力",
+      "source_basis": [
+        "公式出題意図",
+        "予備校分析"
+      ]
+    }
+  ],
+  "overall_note": "現代文 2 題(随筆・論説)+古文 1 題。解答欄は 13+9+9=31 行(約 780 字)。問題 PDF は掲載期限切れで、配点と本文の字数は確認できない。大問一の出題意図に『本文の表現を拾って繰り返すだけの解答は低評価』と採点の観点が明記された年。大問二は物理学者の芸術論、古文は近世の和歌注釈。"
+}

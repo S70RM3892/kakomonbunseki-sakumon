@@ -1,0 +1,194 @@
+{
+  "year": 2022,
+  "reiwa": 4,
+  "source_basis": "予備校分析のみ(Z会)。公式の問題・出題意図は見つからず",
+  "sources": {
+    "problems": null,
+    "intent": null,
+    "page": null,
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2022/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 4,
+    "minutes": 120,
+    "minutes_note": "120分(通説)",
+    "points_total": 150,
+    "points": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "points_note": "通説(未確認)",
+    "booklet": null
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "科学",
+      "sub_field": "環境・地球科学",
+      "theme": "人新世(人類が地球環境に大きな影響を及ぼす時代)",
+      "text_source": null,
+      "words": 450,
+      "words_source": "Z会 約450 語",
+      "questions": [
+        {
+          "q": "-",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "-",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "-",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "設問の順番は資料で未確認",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "社会",
+      "sub_field": "情報社会",
+      "theme": "インターネット時代の情報と知識",
+      "text_source": null,
+      "words": 600,
+      "words_source": "Z会 約600 語",
+      "questions": [
+        {
+          "q": "-",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "-",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "-",
+          "type": "内容説明(下線部和訳を含む)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "旅の楽しみとしての車窓からの眺め",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "IV",
+      "kind": "自由英作文",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "大学での研究で最も重視することを 1 つ挙げ、理由を 2 つ書く",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "自由英作文(意見陳述)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": "100 語程度",
+      "conditions": [],
+      "official_intent": "",
+      "memo": "2019 年度以来の意見陳述型(Z会)",
+      "note": ""
+    }
+  ],
+  "overall_note": "分量やや減、難易度標準(Z会)。内容説明が I・II に 1 題ずつ。IV は理由 2 つを求める意見陳述。"
+}
