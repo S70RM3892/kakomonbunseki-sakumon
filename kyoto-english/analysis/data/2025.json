@@ -1,0 +1,232 @@
+{
+  "year": 2025,
+  "reiwa": 7,
+  "source_basis": "公式問題PDF(III・IV)+公式出題意図+予備校分析",
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_5M05-d8d36bac3e06b6861f3cd42491e2846c.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_5M05-fc31cc2bb68a563cf77d85e6e34c6291.pdf",
+    "page": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r7-eq",
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2025/",
+      "https://www.shinko-keirin.co.jp/keirinkan/kou/kou_wp/wp-content/uploads/2025/05/2025大学入試分析_英語.pdf",
+      "https://sokuho.yozemi.ac.jp/sokuho/k_mondaitokaitou/2/pdf/kyoto_zenki_english_gaihyou.pdf"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 4,
+    "minutes": 120,
+    "minutes_note": "120分(河合塾・代ゼミの 2026 年度分析に明記。公式の問題冊子の表紙には時間の記載がない)",
+    "points_total": 150,
+    "points": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "points_note": "150点満点と III・IV の各 25 点は問題冊子に印刷。I・II の 50・50 は通説(未確認)",
+    "booklet": "表紙のほかに 6 ページ。III は p.5、IV は p.6"
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "人文",
+      "sub_field": "言語",
+      "theme": "少数言語が急速に失われている現状を踏まえ、言語の多様性を保つことの意味を多面的に論じた論説",
+      "text_source": null,
+      "words": 550,
+      "words_source": "代ゼミ 550 語(2026 年度分析の前年欄) / Z会 約550 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [
+            "無生物主語の構文",
+            "however の用法"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [
+            "数量表現の訳し分け",
+            "多義語の文脈に合う語義"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [
+            "関係代名詞節の先行詞",
+            "代名詞 it の指示内容"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "やや易",
+      "difficulty_source": "Z会",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "無生物主語と however、数量表現と多義語、関係詞の先行詞と it の指示内容を正しく捉えて訳す",
+      "memo": "和訳 3 題だけの定番型。構文より『多義語の語義選択』『数量表現』など語の運用で差をつける",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "科学",
+      "sub_field": "宇宙論・科学論",
+      "theme": "ビッグバンをめぐる議論を、現在の観測技術・科学の状況を踏まえて論じた論説",
+      "text_source": null,
+      "words": 589,
+      "words_source": "代ゼミ 589 語 / Z会 約590 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明(指示対象)",
+          "focus": [
+            "指示対象の特定",
+            "限られた字数で要点をまとめる"
+          ],
+          "limit": "字数制限あり(字数は資料で未確認)",
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [
+            "関係代名詞節",
+            "等位接続詞 or の解釈"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [
+            "not so much ~ but … の構造",
+            "that 節の内容",
+            "長い文を取りこぼさない"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "Z会",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "指示対象を特定し字数内でまとめる力、関係詞節と or、not so much ~ but … と長い that 節を取りこぼさず訳す力",
+      "memo": "内容説明は 2022 年度以来 3 年ぶり(Z会・啓林館)。科学の論説で、比較構文の変形(not so much ~ but …)を訳させる",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": 25,
+      "points_basis": "問題冊子に記載",
+      "field": null,
+      "sub_field": "",
+      "theme": "人の心と顔の表情の関係(表情が心を映すとは限らず、表情を変えることが心を動かす可能性もある)",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳(下線なし・全文)",
+          "focus": [
+            "文意の正確さ",
+            "自然な英語表現・適切な語彙"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "Z会(例年どおり)・啓林館(処理しやすい)",
+      "jp_chars": 175,
+      "jp_sentences": 4,
+      "jp_features": [
+        "『一般的なイメージ以上に込み入っている』(比較+抽象語)",
+        "『心を映す鏡』(比喩)",
+        "『ポーカーフェイス』(外来語の慣用表現)",
+        "『〜とは限らない』(部分否定)",
+        "『〜と示唆する研究もある』",
+        "『口角を少し上げる』『前向きな気持ち』"
+      ],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "平易な日本語の小文を、文意を正確に、自然な英語表現と適切な語彙で英訳する",
+      "memo": "比喩(鏡)・身体表現(口角)を平易な英語に開く型。『口角を上げる』→ smile a little で十分",
+      "note": "字数は問題冊子の画面から作成者が目算。本文は写していない"
+    },
+    {
+      "no": "IV",
+      "kind": "自由英作文",
+      "points": 25,
+      "points_basis": "問題冊子に記載",
+      "field": null,
+      "sub_field": "",
+      "theme": "人工知能の普及で人間の想像力は豊かになるか乏しくなるか、どちらかの主張を選んで論証する",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "自由英作文(二択の意見論証)",
+          "focus": [
+            "導入・展開・結論の流れ",
+            "適切な語句",
+            "文法的に正しい英語"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "Z会",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": "日本語",
+      "word_limit": "80〜100 語",
+      "conditions": [
+        "選んだ主張を示す文、理由や例で妥当性を論証する文、全体を総括する文を必ず含める",
+        "解答欄の下線 1 つに 1 語(数え方の規定は 2026 年度と同じ)"
+      ],
+      "official_intent": "指定条件のもとで、導入・展開・結論の流れに沿って論理的な議論を展開する",
+      "memo": "二択から 1 つ選び、主張→理由・例→総括の 3 部で書く型。段落構成の指示が付いたのは 2025 年度が初(啓林館)",
+      "note": ""
+    }
+  ],
+  "overall_note": "2024 年度の 3 題構成から、長文 2・和文英訳・自由英作文の 4 題構成に戻った(Z会)。読解の語数は約 80 語減、全体はやや易化(Z会)。下線部和訳 5 題+指示内容の説明 1 題。IV に段落構成(主張・論証・総括)の条件が付いた。"
+}

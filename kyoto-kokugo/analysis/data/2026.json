@@ -1,0 +1,239 @@
+{
+  "year": 2026,
+  "reiwa": 8,
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_1M02-3f1769f63ab743fd3abca992aa3c66f8.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_1_M02-9bd470db368d73c4a7125d00d7f22ef0.pdf",
+    "prep": [
+      "https://kaisoku.kawai-juku.ac.jp/nyushi/honshi/26/k01-31c.pdf",
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/rikeikokugo/",
+      "https://www.keinet.ne.jp/learning/univ/1280.html"
+    ]
+  },
+  "exam_format": {
+    "num_daimon": 3,
+    "minutes": 90,
+    "minutes_basis": "河合塾(問題冊子の表紙に時間の記載なし)",
+    "points_total": 100,
+    "points": [
+      40,
+      30,
+      30
+    ],
+    "points_basis": "公式問題PDF(表紙「100点満点」、各大問冒頭の配点)",
+    "total_lines": 33
+  },
+  "daimon": [
+    {
+      "common_with_bunkei": true,
+      "points": 40,
+      "genre_note": "河合塾・Z会とも随筆",
+      "text_chars": 2500,
+      "text_chars_basis": "冊子から概算(本文 4 ページ弱)",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "文理共通の本文。理系は文系の問二(比喩的な語句の意味)が抜けて 4 問。著作権の切れた文章(安吾は 1955 年没)",
+      "note": "理系冊子では設問番号が問一〜問四に振り直されている。河合塾の総括は大問一の合計を『昨年度と同じ 14 行』とするが、河合塾 2025 年分析では 2025 は 12 行(どちらかの誤記)",
+      "no": 1,
+      "kind": "現代文",
+      "source": {
+        "author": "坂口安吾",
+        "title": "恋愛論",
+        "year": 1947,
+        "note": "冊子に「一部省略」"
+      },
+      "genre": "随筆",
+      "era": "1947",
+      "theme": "外来の概念を翻訳した語が日本語の中で落ち着かないことを入口に、言葉が物事の手触りを覆い隠してしまう不安と、それでも言葉で考え・書くことの意味を語る",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "第一段落を手がかりに、筆者が言う『苦労』の中身を適切に要約する",
+          "memo": "冒頭の傍線=冒頭段落の要約。具体例→一般化"
+        },
+        {
+          "no": 2,
+          "q_type": "内容説明",
+          "prompt_form": "〜とはどういうものか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "外来文化とともに増えた言葉と、言語使用の実態を理解し、筆者の『不安』の在処を明確に記述する",
+          "memo": "カギ括弧の語の中身を問う。直後の『すなわち』以下が根拠(Z会)"
+        },
+        {
+          "no": 3,
+          "q_type": "理由説明",
+          "prompt_form": "なぜか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "類似した表現の反復に注目し、言葉で表現することに対する筆者の捉え方を説明する",
+          "memo": "具体性を欠く傍線部の意味を開く(Z会)"
+        },
+        {
+          "no": 4,
+          "q_type": "筆者の考え",
+          "prompt_form": "どのように考えているか",
+          "condition": "(実質)本文全体",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "恋愛について考えることと、それを小説に書くことの意味という二つの要素を、本文全体から明確に記述する",
+          "memo": "最終問=二要素を本文全体からまとめる"
+        }
+      ],
+      "official_intent": "身近な題材(恋愛)から筆者の言語観・表現論を読み取り、行論に従って主張を的確に読み取る力と、簡潔かつ明確に表現する力を問う",
+      "source_basis": [
+        "公式問題PDF",
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": 30,
+      "genre_note": "",
+      "text_chars": 1700,
+      "text_chars_basis": "冊子から概算(本文 2 ページ強)",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "理系独自。新聞記事の一節を導入に引用 → 語の意味変化の一般論 → 結論の『空洞化』。3 問とも『どういうことか』",
+      "note": "",
+      "no": 2,
+      "kind": "現代文",
+      "source": {
+        "author": "松永澄夫",
+        "title": "感情と意味世界",
+        "year": null,
+        "note": "冊子に「一部省略」"
+      },
+      "genre": "評論",
+      "era": null,
+      "theme": "生物学の術語だった『共生』が社会のスローガンとして広まると、事実の確認に見えて特定の生き方への同意を求める構造をもち、具体的な中身が抜け落ちていく(語の空洞化)",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "『共生』がスローガンとして広まるとはどういうことかを、筆者の段階的な考察をたどって説明する",
+          "memo": "前後の段落から指示内容をまとめる(Z会)"
+        },
+        {
+          "no": 2,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "あるフレーズが特定の選択と価値の承認を否応なく求める構造を、複雑な理路を整理して説明する",
+          "memo": "主語と指示語の内容を補う(Z会)"
+        },
+        {
+          "no": 3,
+          "q_type": "比喩説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "スローガンとなった語が『空洞』をもつに至る経緯を本文の論述に即して説明する",
+          "memo": "比喩表現の説明(Z会)。最終問=結論"
+        }
+      ],
+      "official_intent": "語が権威化してスローガンとなる過程と『語の空洞化』の仕組みを論じた文章を読み、その理解を明確な言葉で表現する力",
+      "source_basis": [
+        "公式問題PDF",
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": 30,
+      "genre_note": "",
+      "text_chars": 450,
+      "text_chars_basis": "河合塾(約450字)。冊子では本文約 1 ページ",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "中世の法語は理系初(数強塾の一覧による)。『徒然草』に影響したと出題意図が紹介。訳 1+説明 2",
+      "note": "",
+      "no": 3,
+      "kind": "古文",
+      "source": {
+        "author": "未詳",
+        "title": "一言芳談",
+        "year": null,
+        "note": "リード文で『中世の念仏行者の言葉を集めた書』と説明。注 2 つ"
+      },
+      "genre": "法語",
+      "era": "鎌倉",
+      "theme": "遁世者は質素で素直な暮らしを理想とすべきで、世の無常を思えば住まいや衣食にこだわる心は不要だ、と弟子に説く",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "現代語訳",
+          "prompt_form": "現代語訳せよ",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "逐語訳を前提に、文脈にふさわしい訳語を選択できているか",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "古文説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "傍線部までの本文を手がかりに傍線部の内容を読解できているか",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "古文説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "傍線部に続く本文の内容を踏まえ、本文に即して的確にまとめる",
+          "memo": ""
+        }
+      ],
+      "official_intent": "中世の遁世者の理想とする信仰生活を、古語・古典文法の知識をもとに本文から正確に読み取り、表現する力",
+      "source_basis": [
+        "公式問題PDF",
+        "公式出題意図",
+        "予備校分析"
+      ]
+    }
+  ],
+  "overall_note": "現代文 2 題(随筆・評論)+古文 1 題、配点 40・30・30、全 10 問すべて記述。解答欄は 14+10+9=33 行(約 830 字)。予備校の評価は全問『標準』で例年並み。大問一・二とも『言葉』をめぐる文章で、二は『語の空洞化』という評論の典型。古文は中世の法語。漢文・和歌なし。"
+}

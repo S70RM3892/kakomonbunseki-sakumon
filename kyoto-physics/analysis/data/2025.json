@@ -1,0 +1,227 @@
+{
+  "year": 2025,
+  "reiwa": 7,
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_4M101-af6cad6fd6ee277a7b5f3fcaabcbe770.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_4M101-48a28424405b7a93328b84b83d41604a.pdf"
+  },
+  "source_basis": "公式問題PDF+出題意図",
+  "exam_format": {
+    "num_problems": 3,
+    "points_total": 100,
+    "points_each": "冊子に記載なし",
+    "pages": "1-16(8は白紙)",
+    "time_note": "表紙に時間の記載なし。工学部は物理・化学の2科目を解答(表紙の注意)"
+  },
+  "problems": [
+    {
+      "sub_fields": [],
+      "novel_context": [],
+      "num_choice_blanks": 3,
+      "num_figures": 4,
+      "graph_or_drawing": [],
+      "beyond_items": [
+        {
+          "concept": "回転座標系の遠心力",
+          "kind": "概念定義",
+          "level": "L1",
+          "how_given": "本文で遠心力として扱う",
+          "used_in": "ア〜ウ"
+        },
+        {
+          "concept": "重心運動と重心まわりの運動への分解",
+          "kind": "モデルの提示",
+          "level": "L1",
+          "how_given": "重心の運動は質量が集中したものとして考えると明示",
+          "used_in": "エ〜サ・タ"
+        }
+      ],
+      "hard_blanks": [
+        "ソ",
+        "タ"
+      ],
+      "key_answers": {
+        "ウ": "kL/(k−Mω²)",
+        "カ": "mbω/(M+m)",
+        "ク": "Mmbω²/(M+m)",
+        "シ": "17mV0²/18",
+        "ス": "7mga sinθ",
+        "ソ": "√(31g/(17a))",
+        "タ": "3a+34π²a/31"
+      },
+      "note": "",
+      "problem": "I",
+      "field": "力学",
+      "theme": "ばね・ひも・棒でつないだ小球の円運動、重心運動と重心まわりの回転",
+      "stages": [
+        "(1) ばねの円運動と遠心力、問1 ωの範囲",
+        "(2) ひもが切れた後の重心と相対運動",
+        "(3) 鉛直面内で回る2球の剛体、外れた後の落下と回転"
+      ],
+      "num_blanks": 16,
+      "num_questions": 1,
+      "answer_types": {
+        "空欄(式)": 13,
+        "空欄(選択)": 3,
+        "問(導出)": 0,
+        "問(説明)": 0,
+        "問(図示)": 0,
+        "問(答のみ)": 1
+      },
+      "max_level": "L1",
+      "abilities": [
+        "立式",
+        "文字式処理"
+      ],
+      "difficulty": "標準",
+      "difficulty_reason": "(3)タで回転の周期と落下時間を結ぶ発想が要る",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "遠心力と復元力、重心と相対速度、重心まわりの回転、回転か振動かの判定、重心の自由落下と回転の組み合わせ"
+    },
+    {
+      "sub_fields": [
+        "熱",
+        "力学"
+      ],
+      "novel_context": [
+        "バルーンアート用の風船のような膜"
+      ],
+      "num_choice_blanks": 1,
+      "num_figures": 2,
+      "graph_or_drawing": [],
+      "beyond_items": [
+        {
+          "concept": "磁気圧B²/(2μ)(名称は伏せる)",
+          "kind": "モデルの提示",
+          "level": "L2",
+          "how_given": "電源の仕事+圧力差の仕事=コイルのエネルギーの増加、という収支を空欄で誘導",
+          "used_in": "ヲ・問1"
+        },
+        {
+          "concept": "近似式(x+Δx)²−x²≒2xΔx、1/(x+Δx)−1/x≒−Δx/x²",
+          "kind": "近似の指示",
+          "level": "L1",
+          "how_given": "本文で与える",
+          "used_in": "ニ・カ"
+        }
+      ],
+      "hard_blanks": [
+        "ル",
+        "ヲ",
+        "カ",
+        "問1"
+      ],
+      "key_answers": {
+        "ハ": "μπr²N²/d",
+        "ト": "2πμN²Irv/d",
+        "ヲ": "B²/(2μ)",
+        "ワ": "①",
+        "カ": "−πμr²N²I²v/d²",
+        "問1": "−B²/(2μ)",
+        "問2": "②"
+      },
+      "note": "",
+      "problem": "II",
+      "field": "電磁気",
+      "theme": "伸縮自在の膜に巻いたソレノイドで、エネルギー収支から磁気圧を導く",
+      "stages": [
+        "(1) コイルの基本と蓄えられるエネルギー",
+        "(2) 半径が増えるときの収支と側面の圧力",
+        "(3) 長さが伸びるときの収支、問1〜3 端面の圧力と平行電流の力"
+      ],
+      "num_blanks": 14,
+      "num_questions": 3,
+      "answer_types": {
+        "空欄(式)": 13,
+        "空欄(選択)": 1,
+        "問(導出)": 0,
+        "問(説明)": 1,
+        "問(図示)": 0,
+        "問(答のみ)": 2
+      },
+      "max_level": "L2",
+      "abilities": [
+        "立式",
+        "文字式処理",
+        "近似"
+      ],
+      "difficulty": "やや難",
+      "difficulty_reason": "仮想仕事の考え方が初見。符号(長さが伸びるとLが減る)で崩れやすい",
+      "answer_status": "自力で解いた、未照合(ヲ・問1はchecksで確認)",
+      "official_intent": "コイルの基本、ファラデーの法則、体積変化と圧力の仕事、電源と気体の仕事がエネルギーになることから圧力差、平行電流の引力との整合"
+    },
+    {
+      "sub_fields": [],
+      "novel_context": [],
+      "num_choice_blanks": 1,
+      "num_figures": 2,
+      "graph_or_drawing": [],
+      "beyond_items": [
+        {
+          "concept": "断熱変化の離散化と連続極限",
+          "kind": "近似の指示",
+          "level": "L1",
+          "how_given": "操作αを定義しN→∞で連続とみなすと説明",
+          "used_in": "う〜お"
+        },
+        {
+          "concept": "U=3PV、u=aT^x(光子気体。名称は伏せる)",
+          "kind": "式の提示",
+          "level": "L2",
+          "how_given": "気体Fの性質として与える",
+          "used_in": "き〜せ・問2"
+        },
+        {
+          "concept": "Q_H/T_H+Q_L/T_L=0",
+          "kind": "式の提示",
+          "level": "L2",
+          "how_given": "一般に知られた事実として本文で与える",
+          "used_in": "し・す・せ"
+        }
+      ],
+      "hard_blanks": [
+        "え",
+        "し",
+        "す",
+        "問2"
+      ],
+      "key_answers": {
+        "え": "(3P_k+2P_{k+1})/(5P_{k+1})",
+        "お": "5/3",
+        "か": "①",
+        "く": "4/3",
+        "こ": "4P_B(V_C−V_B)",
+        "せ": "4"
+      },
+      "note": "",
+      "problem": "III",
+      "field": "熱",
+      "theme": "断熱変化の離散モデルとポアソンの式、U=3PVに従う気体のサイクルとエネルギー密度の温度依存",
+      "stages": [
+        "(1) おもりを1個ずつ取る断熱膨張とN→∞の連続化、問1 断熱と等温の比較",
+        "(2) U=3PVの気体の断熱、2等温2断熱サイクル、問2 定圧モル比熱"
+      ],
+      "num_blanks": 14,
+      "num_questions": 2,
+      "answer_types": {
+        "空欄(式)": 13,
+        "空欄(選択)": 1,
+        "問(導出)": 0,
+        "問(説明)": 2,
+        "問(図示)": 0,
+        "問(答のみ)": 0
+      },
+      "max_level": "L2",
+      "abilities": [
+        "文字式処理",
+        "近似",
+        "説明"
+      ],
+      "difficulty": "やや難",
+      "difficulty_reason": "未知の気体に第一法則を当てはめる。等温=定圧の性質に気づけないと問2が書けない",
+      "answer_status": "自力で解いた、未照合(せはchecksで確認)",
+      "official_intent": "つり合い、第一法則から断熱のP-V関係、断熱と等温の比較の説明、理想気体でない気体のポアソンの関係、等温過程の吸熱、エネルギー密度の温度依存、定圧モル比熱の意味"
+    }
+  ],
+  "overall_note": "I力学、II電磁気、III熱。IIとIIIの後半がL2(磁気圧、光子気体)。図示0、説明3。前半で既習の導出をなぞらせ、後半で同じ手順を未知の対象に使わせる構造が2題"
+}

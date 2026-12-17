@@ -1,0 +1,174 @@
+{
+  "year": 2019,
+  "reiwa": 1,
+  "source_basis": "予備校分析のみ(Z会)",
+  "sources": {
+    "problems": null,
+    "intent": null,
+    "page": null,
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2019/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 3,
+    "minutes": 120,
+    "minutes_note": "120分(通説)",
+    "points_total": 150,
+    "points": null,
+    "points_note": "大問 3 題。配点は資料で未確認",
+    "booklet": null
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": null,
+      "points_basis": "不明",
+      "field": "科学",
+      "sub_field": "情報技術・哲学",
+      "theme": "仮想現実",
+      "text_source": null,
+      "words": 580,
+      "words_source": "Z会 約580 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "構造の取りにくい箇所あり"
+        },
+        {
+          "q": "(4)",
+          "type": "空所補充(与えられた動詞を適切な形にする・4 か所)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解+自由英作文",
+      "points": null,
+      "points_basis": "不明",
+      "field": "人文",
+      "sub_field": "文化・メディア",
+      "theme": "写真のデジタル化による変化",
+      "text_source": null,
+      "words": 580,
+      "words_source": "Z会 約580 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(4)",
+          "type": "自由英作文(約 100 語、camera phone を使う場合という条件)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": null,
+      "points_basis": "不明",
+      "field": null,
+      "sub_field": "",
+      "theme": "マイノリティ",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [
+        "日本語特有の言い回しを読み換える高度な和文英訳(Z会)"
+      ],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    }
+  ],
+  "overall_note": "大問 3 題。読解の中に約 100 語の自由英作文を組み込んだ初の年(Z会)。やや難化。"
+}

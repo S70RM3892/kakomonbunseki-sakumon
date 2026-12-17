@@ -1,0 +1,194 @@
+{
+  "year": 2024,
+  "reiwa": 6,
+  "source_basis": "公式出題意図(I〜III)+予備校分析。問題 PDF は公式サイトに見当たらず。出題意図 PDF は 2026-12-15 にブラウザで開くと 404 で、WebFetch の保存コピー(取得日不明)で読んだ",
+  "sources": {
+    "problems": null,
+    "intent": "https://kyoto-u.ac.jp/sites/default/files/inline-files/12admissionsundergradpast_eqR06_eqdocumentsR06_5M12k-ce08f11c7651d3e84bd5e9088ab8f4e7.pdf",
+    "page": null,
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2024/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 3,
+    "minutes": 120,
+    "minutes_note": "120分(通説。2024 年度の資料では未確認)",
+    "points_total": 150,
+    "points": null,
+    "points_note": "大問 3 題(公式出題意図が I〜III のみ、Z会も 3 題として分析)。大問ごとの配点は資料で確認できない",
+    "booklet": null
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": null,
+      "points_basis": "不明",
+      "field": "人文",
+      "sub_field": "言語・概念史",
+      "theme": "creativity という語が使われ始めた歴史と、その語に特有のニュアンスを論じた論説",
+      "text_source": null,
+      "words": 690,
+      "words_source": "Z会 約690 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [
+            "最初に書き言葉に現れた例(occurrence)の訳出",
+            "making it an infant as far as words go(語としては幼い)",
+            "goes back a bit further",
+            "修飾関係(dealing explicitly with …)の把握"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "空所補充",
+          "focus": [
+            "語のニュアンスという主題と第 2〜3 段落の流れの理解"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": "2019 年度以来の空所補充(Z会)。形式の詳細は未確認"
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [
+            "constellation の自然な訳出",
+            "appeal の自然な訳出"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "Z会",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "語の歴史に関する比喩的表現・修飾関係の把握、主題と段落の流れの理解、比喩的に使われた語(constellation, appeal)の自然な訳出",
+      "memo": "比喩的に使われた語(星座→『組み合わせ・まとまり』)を文脈に合う日本語に置き換えさせる型",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": null,
+      "points_basis": "不明",
+      "field": "社会",
+      "sub_field": "経済・マーケティング",
+      "theme": "マーケティングで人々を分類する方法(セグメンテーション)と、その使い方の注意点",
+      "text_source": null,
+      "words": 530,
+      "words_source": "Z会 約530 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [
+            "to pursue を含む文構造",
+            "that の働き",
+            "第 1 段落の流れ"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [
+            "関係代名詞を含む構造",
+            "help を含む構造"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "英語で説明(80〜100 語)",
+          "focus": [
+            "本文の主旨に沿った具体例を自分で考える",
+            "論理的に展開する表現力"
+          ],
+          "limit": "80〜100 語(Z会)",
+          "basis": "公式出題意図",
+          "note": "下線部の理由を本文にない具体例を挙げて英語で説明(Z会)"
+        },
+        {
+          "q": "(4)",
+          "type": "下線部和訳",
+          "focus": [
+            "第 3 段落の流れ",
+            "口語表現",
+            "難しい単語"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "文構造と that・help の働きの把握、主旨に沿った例を独自に考えて論理的に展開する力、口語表現と難語の訳出",
+      "memo": "読解の中に自由英作文を組み込む型(2019 年度 II(4) と同系統)。本文の主張を自分の例で言い換える",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": null,
+      "points_basis": "不明",
+      "field": null,
+      "sub_field": "",
+      "theme": "学ぶということ",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳",
+          "focus": [
+            "標準的な構文・語彙",
+            "適切な主語と時制",
+            "文意を反映した自然な英語"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "Z会(例年どおり)",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [
+        "1 文が例年より長い(Z会)"
+      ],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "標準的な構文・語彙・語句と、適切な主語・時制を用いて、文意を的確に反映した自然な英語にする",
+      "memo": "長い 1 文を英語では 2 文に切る判断と、主語(we / people)・時制の一貫性が採点の中心",
+      "note": ""
+    }
+  ],
+  "overall_note": "大問 3 題(独立した自由英作文の大問なし)。自由英作文は II(3) に『本文にない具体例を挙げて英語で説明(80〜100 語)』として組み込まれた(Z会)。I に空所補充(2019 年度以来)。分量やや減、難易度標準(Z会)。"
+}

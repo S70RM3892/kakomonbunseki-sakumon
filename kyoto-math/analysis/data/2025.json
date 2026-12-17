@@ -1,0 +1,249 @@
+{
+  "year": 2025,
+  "reiwa": 7,
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_3M04-9acd1fcb2bd4a749430c5d4444aa5419.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_3M04-fa877291099b827b01bb54be3f57c828.pdf"
+  },
+  "exam_format": {
+    "num_problems": 6,
+    "minutes": 150,
+    "minutes_note": "150分。問題冊子の表紙には時間の記載がない。募集要項の時間割は抽出が崩れて読めず、受験界で広く知られた値を採用(未確認)",
+    "points_total": 200,
+    "points": [
+      35,
+      35,
+      30,
+      35,
+      30,
+      35
+    ]
+  },
+  "problems": [
+    {
+      "part": "問1",
+      "sub_fields": [],
+      "curriculum": [
+        "数学C 複素数平面"
+      ],
+      "statement_lines": 2,
+      "guidance": "独立小問",
+      "abilities": [
+        "計算"
+      ],
+      "typicality": "典型",
+      "difficulty": "易",
+      "difficulty_reason": "極形式にすると、半径 2 の円上の点と半径 1/2 の円上の点の距離の問題になる",
+      "answer_form": [
+        "値"
+      ],
+      "approach": "z=2(cosθ+i sinθ) とし、e^{−iθ} を掛けて 2 − (1/2)e^{i(π/2−2θ)} の絶対値を見る",
+      "key_idea": "絶対値は回転で変わらない",
+      "answer": "最大値 5/2、最小値 3/2",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "複素数に関する基礎的な理解",
+      "source_basis": "公式問題PDF",
+      "memo": "小問集合の 1 問目。数 C の基本確認。配点は大問全体で 35",
+      "note": "",
+      "no": 1,
+      "points": null,
+      "field": "複素数平面",
+      "theme": "絶対値 2 の複素数 z を動かすときの、z から i/z を引いた複素数の絶対値の最大値と最小値"
+    },
+    {
+      "part": "問2",
+      "sub_fields": [],
+      "curriculum": [
+        "数学III 積分法"
+      ],
+      "statement_lines": 2,
+      "guidance": "独立小問",
+      "abilities": [
+        "計算"
+      ],
+      "typicality": "典型",
+      "difficulty": "易",
+      "difficulty_reason": "(1) は 3 つの項に分ければ基本形、(2) は半角の公式で tan(x/2) になる",
+      "answer_form": [
+        "値"
+      ],
+      "approach": "(1) x/√(x²+1) + 2x − 2x/(x²+1) + 1/(x²+1) に分ける。(2) 被積分関数 = tan(x/2)",
+      "key_idea": "分割と半角公式",
+      "answer": "(1) 4 − 2 log 2 + π/3、(2) log 2",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "数学IIIの積分法についての理解と計算力",
+      "source_basis": "公式問題PDF",
+      "memo": "計算小問。取りこぼし禁止枠",
+      "note": "sympy で確認",
+      "no": 1,
+      "points": null,
+      "field": "積分",
+      "theme": "(1) √ を含む有理式の定積分(0〜√3)、(2) √((1−cos x)/(1+cos x)) の 0〜π/2 の定積分"
+    },
+    {
+      "part": "",
+      "sub_fields": [],
+      "curriculum": [
+        "数学A 整数の性質"
+      ],
+      "statement_lines": 3,
+      "guidance": "なし",
+      "abilities": [
+        "方針発見",
+        "論証"
+      ],
+      "typicality": "やや典型",
+      "difficulty": "標準",
+      "difficulty_reason": "mod 3 で x, y がともに 3 の倍数と分かれば、残りは小さい場合の確認。最小性の論証の書き方で差がつく",
+      "answer_form": [
+        "値"
+      ],
+      "approach": "6 乗・4 乗は 3 で割って 0 か 1 余る → 和が 3 の倍数なら x=3a, y=3b。すると z=3c、c^2 = 9a^6 + b^4。a=1, b=1 は不可、a=1, b=2 で c=5",
+      "key_idea": "剰余で絞ってから小さい順に調べる。N は a, b について単調増加なので最小性が言える",
+      "answer": "N = 2025 (x=3, y=6, z=15)",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "整数を題材として、正しく推論をしてそれを的確に記述する力",
+      "source_basis": "公式問題PDF",
+      "memo": "『最小値を求めよ』だが中身は必要条件で絞る論証。答えが年号になる遊び心",
+      "note": "全探索でも最小が 2025 と一致",
+      "no": 2,
+      "points": 35,
+      "field": "整数",
+      "theme": "9 z^2 が x^6 + y^4 に等しくなる正の整数 x, y, z で表される正の整数 N の最小値を求める"
+    },
+    {
+      "part": "",
+      "sub_fields": [
+        "指数対数・三角関数"
+      ],
+      "curriculum": [
+        "数学III 微分法"
+      ],
+      "statement_lines": 6,
+      "guidance": "なし",
+      "abilities": [
+        "計算"
+      ],
+      "typicality": "典型",
+      "difficulty": "標準",
+      "difficulty_reason": "p(t) を求めると t^3 log t (1+2 log t) と簡単になるように作られている。u = log t と置くと増減が明快",
+      "answer_form": [
+        "範囲"
+      ],
+      "approach": "f'(t)=t(1+2 log t)。x 切片は t + g(t) f'(t) = t^3 log t (1 + 2 log t)。u=log t で e^{3u}(2u^2+u) を −1/2<u≤1 で調べる。導関数 e^{3u}(6u+1)(u+1)",
+      "key_idea": "g は f'(t) との積が簡単になるよう設計されている(問題文の式の意味を読む)",
+      "answer": "−1/(9√e) ≤ p(t) ≤ 3e^3",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "数学IIIの微分法についての理解と計算力",
+      "source_basis": "公式問題PDF",
+      "memo": "法線と x 切片 → 1 変数関数の値域。置換で多項式×指数にする",
+      "note": "数値で確認。t→1/√e で p→0(含まない)が最小値側に影響しないことに注意",
+      "no": 3,
+      "points": 30,
+      "field": "微分",
+      "theme": "x^2 log x の曲線上の点での接線に垂直で、別の関数のグラフ上の点を通る直線が x 軸と交わる点の x 座標 p(t) の値域(t の範囲つき)"
+    },
+    {
+      "part": "",
+      "sub_fields": [],
+      "curriculum": [
+        "数学C 空間ベクトル"
+      ],
+      "statement_lines": 7,
+      "guidance": "小問誘導",
+      "abilities": [
+        "論証",
+        "計算"
+      ],
+      "typicality": "典型",
+      "difficulty": "標準",
+      "difficulty_reason": "平面上の点の条件『係数の和が 1』に定数条件を割り算で合わせれば定点が見える。『ただ一つ』の論証と符号つき体積比が採点ポイント",
+      "answer_form": [
+        "証明",
+        "値"
+      ],
+      "approach": "平面 LMN 上の点は (α/s)·s + … の形で、α/s + β/t + γ/u = 1 を満たす αOA+βOB+γOC。条件を 4 で割ると (α,β,γ)=(1/4,1/2,3/4)。一意性は (s,t,u) を 3 通り以上選んで連立",
+      "key_idea": "共面条件(係数和 1)と与えられた一次条件の比較",
+      "answer": "P は OP = (OA + 2OB + 3OC)/4 の点。四面体 PABC の体積は V/2",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "空間ベクトルと空間図形に関する基礎的な理解と論証力",
+      "source_basis": "公式問題PDF",
+      "memo": "『定点を通る』+『ただ一つ』= 存在と一意性の 2 段論証。京大が好む必要十分の書き分け",
+      "note": "体積比は |1 − (1/4+1/2+3/4)| = 1/2",
+      "no": 4,
+      "points": 35,
+      "field": "ベクトル・空間図形",
+      "theme": "四面体 OABC の 3 辺の延長上に係数 s, t, u で点 L, M, N をとる。1/s + 2/t + 3/u が一定のとき平面 LMN が定点を通り、それがただ一つであることを示し、その点と底面 ABC でできる四面体の体積を求める"
+    },
+    {
+      "part": "",
+      "sub_fields": [
+        "ベクトル・空間図形"
+      ],
+      "curriculum": [
+        "数学C 2次曲線",
+        "数学B/C 空間座標"
+      ],
+      "statement_lines": 4,
+      "guidance": "なし",
+      "abilities": [
+        "計算",
+        "論証"
+      ],
+      "typicality": "やや典型",
+      "difficulty": "標準",
+      "difficulty_reason": "交点を θ で表して消去すると双曲線になる。θ の範囲から双曲線のどの部分になるかの確定(全体か一部か)で差がつく",
+      "answer_form": [
+        "式",
+        "図示"
+      ],
+      "approach": "交点 Q = k(cosθ, sinθ) で k = √2/(√2 − 2cosθ) < 0。|OQ| = −√2 X − 1 となり、2 乗して (X+√2)^2 − Y^2 = 1。θ の範囲で X ≤ −√2 − 1 の枝全体",
+      "key_idea": "原点が双曲線の焦点になっている(極方程式)。範囲の確定は r=|k| が [√2+1, ∞) を動くことと符号から",
+      "answer": "双曲線 (x+√2)^2 − y^2 = 1 のうち x ≤ −1−√2 の部分(左側の枝全体)",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "空間座標と 2 次曲線を題材として、軌跡を求めるための的確な計算力と論証力",
+      "source_basis": "公式問題PDF",
+      "memo": "空間の射影 → 平面の 2 次曲線。パラメータの範囲から曲線の『どの部分か』を確定させるのが採点の中心",
+      "note": "数値で双曲線上にあることを確認",
+      "no": 5,
+      "points": 30,
+      "field": "図形と方程式",
+      "theme": "z 軸上の定点と、θ でパラメータ表示された空間の点を結ぶ直線が xy 平面と交わる点の軌跡(θ の範囲つき)を求めて図示する"
+    },
+    {
+      "part": "",
+      "sub_fields": [
+        "数列"
+      ],
+      "curriculum": [
+        "数学A 確率",
+        "数学B 漸化式"
+      ],
+      "statement_lines": 6,
+      "guidance": "なし",
+      "abilities": [
+        "方針発見",
+        "計算"
+      ],
+      "typicality": "やや典型",
+      "difficulty": "やや難",
+      "difficulty_reason": "『最後が表か裏か』と『和の偶奇』の 4 状態で漸化式を立てる設計が要る。偶奇で式が変わり、答えに切り捨て(床関数)が入る",
+      "answer_form": [
+        "式"
+      ],
+      "approach": "a_n, b_n, c_n, d_n =(偶,裏)(偶,表)(奇,裏)(奇,表) の確率で漸化式。または表の連(ラン)の長さで数える",
+      "key_idea": "状態を最後の 1 回と偶奇の組で持つ",
+      "answer": "p_n = 1/2 − (1/2)^{[n/2]+1} ([ ] はガウス記号)",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "確率を題材として、正しく推論をしてそれを的確に記述する力",
+      "source_basis": "公式問題PDF",
+      "memo": "偶奇・状態遷移型の確率漸化式。一般項に n の偶奇が出るのが京大らしい",
+      "note": "n=2〜11 の全列挙と一致",
+      "no": 6,
+      "points": 35,
+      "field": "確率",
+      "theme": "硬貨を n 回投げ、表を 1・裏を 0 として、隣り合う 2 回の積の和が奇数になる確率 p_n を求める"
+    }
+  ],
+  "overall_note": "第1問が小問集合(複素数+定積分)。第4問だけ (1)(2) の誘導があり、ほかは誘導なし。全体として典型度が高く、差がつくのは第2問(整数の最小性の論証)と第6問(確率の状態設計)。証明 1 題(第4問(1))、図示 1 題(第5問)。配点は 35・35・30・35・30・35。"
+}

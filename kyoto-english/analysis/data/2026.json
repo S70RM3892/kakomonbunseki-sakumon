@@ -1,0 +1,237 @@
+{
+  "year": 2026,
+  "reiwa": 8,
+  "source_basis": "公式問題PDF(III・IV)+公式出題意図+予備校分析(I・II の語数・出典)",
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_5M05-8947b3a61478121834c4ac70a00c229c.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_5_M05-ec2f8a6a4cd11ac01de30b2807d0f039.pdf",
+    "page": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r8-eq",
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo/",
+      "https://kaisoku.kawai-juku.ac.jp/nyushi/honshi/26/k01-11c.pdf",
+      "https://sokuho.yozemi.ac.jp/sokuho/k_mondaitokaitou/2/pdf/kyoto_zenki_english_gaihyou.pdf",
+      "https://www.shinko-keirin.co.jp/keirinkan/kou/kou_wp/wp-content/uploads/2026/04/2026大学入試分析_英語.pdf",
+      "https://nagoya-eigotokkun.com/kyodai2026/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 4,
+    "minutes": 120,
+    "minutes_note": "120分(河合塾・代ゼミの 2026 年度分析に明記。公式の問題冊子の表紙には時間の記載がない)",
+    "points_total": 150,
+    "points": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "points_note": "150点満点と III・IV の各 25 点は問題冊子に印刷。I・II は冊子が非公開で、残り 100 点を 50・50 とするのは受験界の通説(未確認)",
+    "booklet": "表紙のほかに 7 ページ。III は p.6、IV は p.7(I・II は p.1〜5)"
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "科学",
+      "sub_field": "生物学・科学史",
+      "theme": "大気中を浮遊・移動する生物を扱う研究分野(大気生物学)が、いったん停滞したのち近年あらためて伸びてきた経緯を論じた論説",
+      "text_source": "Carl Zimmer, Air-Borne (2025)(河合塾の分析による)",
+      "words": 728,
+      "words_source": "代ゼミ 728 語 / 河合塾 715 語 / Z会 約730 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [
+            "強調の did indeed",
+            "For one thing の意味",
+            "比較級",
+            "to 不定詞を含む文の構造"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [
+            "2 種類の that の区別",
+            "nothing but A and B"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "内容説明(要約)",
+          "focus": [
+            "関連箇所の整理",
+            "具体的な情報を踏まえた要約"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": "字数指定なし。解答欄に余裕(河合塾)"
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "河合塾・代ゼミ・Z会は標準、名古屋英語特訓はやや易。啓林館は『なじみのない分野で戸惑った受験生が多い』",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "強調の did indeed と For one thing の意味、比較級・to 不定詞を含む文の構造理解、2種類の that の区別と nothing but A and B の構文理解、関連箇所を整理し具体情報を踏まえて要約する力",
+      "memo": "未知の学問分野名(造語に近い専門語)を本文の定義・言い換えから理解させる型。構文は標準的でも『分野の見慣れなさ』で負荷をかける",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "人文",
+      "sub_field": "歴史・情報の保存",
+      "theme": "古代メソポタミアの碑文がどのように保存されてきたかという歴史から、現代文明の記録を残す方法への教訓を引き出す論説",
+      "text_source": "Selena Wisnom, The Library of Ancient Wisdom (2025)(河合塾の分析による)",
+      "words": 579,
+      "words_source": "代ゼミ・河合塾 579 語 / Z会 約580 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [
+            "if only",
+            "Just as ~, so ~ の構文"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "内容説明(要約)",
+          "focus": [
+            "to do so の指す内容",
+            "『現代的な考え方の誤り』が指す内容の把握と要約"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": "解答欄は罫線 13 行(河合塾)"
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳(指示内容を補う)",
+          "focus": [
+            "returning to them の指示内容",
+            "have come full circle",
+            "matter の語義"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": "啓林館は『語句の内容を補いながら和訳する問題』と分類"
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "河合塾・代ゼミ・Z会",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "if only や Just as ~, so ~ を含む文の構造理解、指示内容と慣用表現(have come full circle)と多義語 matter の理解、to do so や誤謬の内容を把握して要約する力",
+      "memo": "歴史の具体例 → 現代への一般化、という二層構造。最後の和訳で指示語を補わせ、本文の論旨(一周して元に戻る)を理解しているかを見る",
+      "note": "河合塾の速報 PDF の設問分類は公式出題意図と順序が食い違う箇所がある。本ファイルは公式出題意図に従った"
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": 25,
+      "points_basis": "問題冊子に記載",
+      "field": null,
+      "sub_field": "",
+      "theme": "進む道を決めるときの事前の検討と、実際に経験してみることの必要性",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳(下線なし・全文)",
+          "focus": [
+            "文意の正確さ",
+            "自然な英語表現・語彙選択"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "河合塾(2025 年度と同様に処理しやすい)・代ゼミ・Z会",
+      "jp_chars": 180,
+      "jp_sentences": 4,
+      "jp_features": [
+        "『〜したいものだ』(願望の文末)",
+        "『実りをもたらす』(比喩)",
+        "『〜するほかない』",
+        "『避けがたい試練』",
+        "『岐路に立つ』",
+        "『腹をくくる』(慣用句)"
+      ],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "平易な日本語の小文を、意味を正確に、自然な英語表現と適切な語彙で英訳する",
+      "memo": "慣用句・比喩(腹をくくる、実り)を『覚悟を決める=accept / be ready』『よい結果=good results』に言い換える型。主語の補い(we / you)が要る",
+      "note": "字数は問題冊子の画面から作成者が目算(約 4.8 行 × 37 字)。本文は写していない"
+    },
+    {
+      "no": "IV",
+      "kind": "自由英作文",
+      "points": 25,
+      "points_basis": "問題冊子に記載",
+      "field": null,
+      "sub_field": "",
+      "theme": "世界をより住みやすい場所にするためにできることを 1 つ説明する",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "自由英作文(意見説明・1 段落)",
+          "focus": [
+            "導入・展開・結論の流れ",
+            "適切な語句",
+            "正しい文法"
+          ],
+          "limit": null,
+          "basis": "公式出題意図",
+          "note": ""
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "河合塾・代ゼミ・Z会",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": "英語(指示文が英語、語数条件・数え方は日本語)",
+      "word_limit": "80〜100 語",
+      "conditions": [
+        "1 段落(a paragraph)で書く",
+        "主張を要約する文で始め、支える論点を続け、最後の 1 文で締める",
+        "解答欄の下線 1 つに 1 語。記号は直前の語に含める。短縮形は 1 語"
+      ],
+      "official_intent": "指定条件のもとで、導入・展開・結論の流れに沿った論理的な英文を、適切な語句と正しい文法で書く",
+      "memo": "テーマが漠然としている(啓林館)ので、具体的な 1 案に絞って理由と例を 2 つ書く型。解答用紙は 1 行 4 語・20 語ごとに印(河合塾)",
+      "note": "啓林館の 2026 分析は『語数指定は明記されていない』とするが、公式の問題冊子に 80〜100 語の指定がある(作成者が冊子の画面で確認)"
+    }
+  ],
+  "overall_note": "2025 年度と同じ 4 題構成(読解 2・和文英訳・自由英作文)。I・II とも和訳 2+説明 1 で、説明は 2 題とも『要約』型。I の本文が前年より約 170 語長い(550→728 語、代ゼミ)。IV は指示文が英語になった(代ゼミ・河合塾)。全体に標準〜やや易の評価。"
+}

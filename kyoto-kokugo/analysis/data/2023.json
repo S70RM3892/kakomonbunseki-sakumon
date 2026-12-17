@@ -1,0 +1,231 @@
+{
+  "year": 2023,
+  "reiwa": 5,
+  "sources": {
+    "problems": null,
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/02admissionsundergradpast_eqR05_eqdocumentsR05_1M02k-50336156d76837367409b9f5dba3c29d.pdf",
+    "prep": [
+      "https://www.kawai-juku.ac.jp/nyushi/honshi/23/k01-32c.pdf",
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/rikeikokugo-2023/"
+    ]
+  },
+  "exam_format": {
+    "num_daimon": 3,
+    "minutes": 90,
+    "minutes_basis": "河合塾",
+    "points_total": 100,
+    "points": null,
+    "points_basis": "問題PDFは掲載期限切れ。2025・2026 と同じ 40・30・30 と推定(未確認)",
+    "total_lines": 32
+  },
+  "daimon": [
+    {
+      "common_with_bunkei": true,
+      "points": null,
+      "genre_note": "河合塾は大問分析で『随筆』、総括で『評論』。Z会『演劇論(評論)』。公式『論説文』",
+      "text_chars": null,
+      "text_chars_basis": null,
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "文理共通。理系は文系の問四がなく 4 問、合計 14 行(前年 15 行)",
+      "note": "本文は前年より約半ページ減(河合塾)",
+      "no": 1,
+      "kind": "現代文",
+      "source": {
+        "author": "福田恆存",
+        "title": "芸術とはなにか",
+        "year": 1950,
+        "note": "出典名は予備校"
+      },
+      "genre": "評論",
+      "era": "1950",
+      "theme": "演劇は観客とともにその場で『為される』ものだという考えから、映画と演劇の違い、ものまねを見る側と見せる側の違いを論じ、芸術の営みの中で皆が孤独に陥っていると述べる",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "演劇についての筆者の考えを理解し、ドラマが『為されるもの』という表現の内容を適切かつ明確に表現する",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "理由説明",
+          "prompt_form": "なぜか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "映画と演劇の違いについての考えを理解し、ある呼吸が映画では『不可能』だと考える理由を説明する",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "理由説明",
+          "prompt_form": "なぜか(主張の根拠)",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "ものまねを見せられる側と見せる側の違いを把握し、主張の根拠を明確に説明する",
+          "memo": ""
+        },
+        {
+          "no": 4,
+          "q_type": "筆者の考え",
+          "prompt_form": "どういうことか",
+          "condition": "本文全体を踏まえて",
+          "lines": 5,
+          "chars_est": 125,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "芸術の営みで皆が『孤独におちいっている』とする考えを、本文全体を踏まえて十全に説明する",
+          "memo": "Z会は難度が高いとする"
+        }
+      ],
+      "official_intent": "論説文における表現と議論の展開を適切に理解する力",
+      "source_basis": [
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": null,
+      "genre_note": "",
+      "text_chars": null,
+      "text_chars_basis": null,
+      "waka": "本文のみ",
+      "kanbun": "なし",
+      "memo": "理系独自。追悼文。歌集への言及はあるが和歌の解釈は問わない(Z会)",
+      "note": "",
+      "no": 2,
+      "kind": "現代文",
+      "source": {
+        "author": "福永武彦",
+        "title": "小山わか子さんの歌",
+        "year": 1949,
+        "note": "公式は『同じ療養所にいた筆者が、結核で亡くなった歌人を追悼した文章』と記す"
+      },
+      "genre": "随筆",
+      "era": "1949",
+      "theme": "亡くなった療養所の仲間の歌集を読み、死者を忘れないことと、他者を自分のうちに持ちながら自己を失わずに生きることを考える",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "理由説明",
+          "prompt_form": "なぜか",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "『忘却が死者の最大の敵』と言える理由を、生者における死者の記憶のありようから説明する",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか(二つの事柄の関係)",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "自分の問題の不安と他者の問題の不安という二つがどう結びつくか、その関係を説明する",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "後段と関連させて(公式)",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "やや難",
+          "intent": "他者を自己のうちに持つことが自己を希薄にしないとはどういうことかを、後段の歌集の所感と関連させて説明する",
+          "memo": ""
+        }
+      ],
+      "official_intent": "歌集を読んで筆者が感じたこと・考えたことを正確に読み取り、設問に応じて的確に説明する力",
+      "source_basis": [
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": null,
+      "genre_note": "河合塾・Z会『随筆(江戸後期)』。考証随筆",
+      "text_chars": 600,
+      "text_chars_basis": "河合塾(約600字)",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "条件付き現代語訳(指示語・比喩を明らかに)は作問で再利用しやすい型。和歌なし(前年は和歌あり)",
+      "note": "本文の要旨は出題意図と予備校の記述からの推定(本文は未見)",
+      "no": 3,
+      "kind": "古文",
+      "source": {
+        "author": "松岡行義",
+        "title": "後松日記",
+        "year": null,
+        "note": "作者名は公式出題意図の表記"
+      },
+      "genre": "随筆",
+      "era": "江戸後期",
+      "theme": "江戸時代の標準的な論説的文章。ある事柄についての筆者の主張を、比喩や指示語を交えて展開する",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "古文説明",
+          "prompt_form": "なぜか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "傍線部の意味を理解したうえで、本文で展開される主張を読み解き、適切に説明する",
+          "memo": "直後だけでなく後続の内容も含める(Z会)"
+        },
+        {
+          "no": 2,
+          "q_type": "現代語訳",
+          "prompt_form": "現代語訳せよ",
+          "condition": "指示語と比喩の内容を明らかにして",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "基本古語・文法に基づき、指示語や比喩の内容を明らかにして的確な現代語に置き換える",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "古文説明",
+          "prompt_form": "どういうことか",
+          "condition": "本文全体を踏まえて",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "本文全体の論理展開を踏まえ、傍線部の内容を分かりやすく説明する",
+          "memo": ""
+        }
+      ],
+      "official_intent": "江戸時代の標準的なレベルの論説的文章を題材に、文法・古語の知識に基づく正確な現代語訳と論旨の把握・説明",
+      "source_basis": [
+        "公式出題意図",
+        "予備校分析"
+      ]
+    }
+  ],
+  "overall_note": "現代文 2 題(評論・追悼の随筆)+古文 1 題。解答欄は 14+9+9=32 行(約 800 字)。問題 PDF は掲載期限切れ。全体に例年並(河合塾)。古文は近世の考証随筆で、条件付き現代語訳が出た。"
+}

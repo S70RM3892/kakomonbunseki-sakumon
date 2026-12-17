@@ -1,0 +1,196 @@
+{
+  "year": 2021,
+  "reiwa": 3,
+  "source_basis": "予備校分析のみ(Z会)",
+  "sources": {
+    "problems": null,
+    "intent": null,
+    "page": null,
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2021/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 4,
+    "minutes": 120,
+    "minutes_note": "120分(通説)",
+    "points_total": 150,
+    "points": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "points_note": "通説(未確認)",
+    "booklet": null
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "人文",
+      "sub_field": "文学",
+      "theme": "フィクションの効用",
+      "text_source": null,
+      "words": 570,
+      "words_source": "Z会 約570 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "難しい表現を含む"
+        }
+      ],
+      "difficulty": "標準",
+      "difficulty_source": "Z会(標準的な語彙で読みやすい)",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "科学",
+      "sub_field": "科学史",
+      "theme": "同時代の批評家の評価から読み解く、ダーウィン『種の起源』が影響力を持った背景",
+      "text_source": null,
+      "words": 720,
+      "words_source": "Z会 約720 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "下線部が長く構造が取りにくい"
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "同上"
+        }
+      ],
+      "difficulty": "やや難",
+      "difficulty_source": "Z会の記述から作成者が判定",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "一歩踏み出す勇気の大切さ",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [
+        "日本語独特の言い回し"
+      ],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "IV",
+      "kind": "会話文の空所補充(英作文)",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "対話文(テーマは資料に記載なし)",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "(1)〜(3)",
+          "type": "会話文空所補充",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": "空所 3 か所、各空所の語数と使う語の一部を指定",
+      "conditions": [],
+      "official_intent": "",
+      "memo": "2018 年度以来の空所補充型。語の指定と空所ごとの語数指定は初(Z会)",
+      "note": ""
+    }
+  ],
+  "overall_note": "分量増加・やや難(Z会)。下線部和訳中心に戻った年(Wikibooks も同旨)。"
+}

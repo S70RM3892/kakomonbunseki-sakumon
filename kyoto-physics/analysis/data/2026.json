@@ -1,0 +1,210 @@
+{
+  "year": 2026,
+  "reiwa": 8,
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_4M101-498690230bfe76e4a71b55f989601037.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_4_M101-0d8d15ec0534bc363a9803616a9f7815.pdf"
+  },
+  "source_basis": "公式問題PDF+出題意図",
+  "exam_format": {
+    "num_problems": 3,
+    "points_total": 100,
+    "points_each": "冊子に記載なし",
+    "pages": "1-17(6は白紙)",
+    "time_note": "冊子に記載なし。理科2科目180分は受験界で既知の値(未確認)"
+  },
+  "problems": [
+    {
+      "sub_fields": [
+        "電磁気"
+      ],
+      "novel_context": [],
+      "num_choice_blanks": 2,
+      "num_figures": 5,
+      "graph_or_drawing": [
+        "問4 衝突後の物体Fの軌道(例つき)"
+      ],
+      "beyond_items": [],
+      "hard_blanks": [
+        "問3",
+        "問4"
+      ],
+      "key_answers": {
+        "オ": "√(2Mgh/(M+m))",
+        "問1": "M²h/(M+m)²",
+        "コ": "QBR/m",
+        "問2": "w=V, V1=v",
+        "問3": "mM(w−u)²/{2g(M+m)}",
+        "ス": "(v−V)²/{2(v²+V²)}",
+        "問4": "半径R/2、Pの下側に中心の時計回りの円"
+      },
+      "note": "",
+      "problem": "I",
+      "field": "力学",
+      "theme": "斜面台からすべり出た物体と、鉛直磁場中で円運動する帯電物体の衝突",
+      "stages": [
+        "(1) 固定/可動の斜面台、摩擦の有無で3通り、問1 逆向きの台を登る高さ",
+        "(2) 一様磁場中の円運動",
+        "(3) 弾性衝突ではね返る/合体する、問4 軌道の作図"
+      ],
+      "num_blanks": 14,
+      "num_questions": 4,
+      "answer_types": {
+        "空欄(式)": 12,
+        "空欄(選択)": 2,
+        "問(導出)": 3,
+        "問(説明)": 0,
+        "問(図示)": 1,
+        "問(答のみ)": 0
+      },
+      "max_level": "L0",
+      "abilities": [
+        "立式",
+        "文字式処理",
+        "向きの判断"
+      ],
+      "difficulty": "標準",
+      "difficulty_reason": "各段は定番。問3・問4で前の結果の使い回しと作図の向きに注意が要る",
+      "answer_status": "自力で解いた、未照合",
+      "official_intent": "運動量と力学的エネルギーの保存の連立、ローレンツ力と向心力、重心系または反発係数での衝突、条件が変わったときの軌道の作図"
+    },
+    {
+      "sub_fields": [
+        "力学"
+      ],
+      "novel_context": [],
+      "num_choice_blanks": 4,
+      "num_figures": 5,
+      "graph_or_drawing": [
+        "問1 変位Yの時間変化"
+      ],
+      "beyond_items": [
+        {
+          "concept": "磁場から受ける力で枠が単振動する設定(微小角でOLに垂直な成分をy方向とみなす)",
+          "kind": "近似の指示",
+          "level": "L1",
+          "how_given": "冒頭で sinα≒α、本文で成分の近似を指示",
+          "used_in": "ヌ・ル・ヲ"
+        },
+        {
+          "concept": "sin²ωt=(1−cos2ωt)/2 による平均電力",
+          "kind": "式の提示",
+          "level": "L1",
+          "how_given": "本文で与える",
+          "used_in": "ヨ・タ"
+        }
+      ],
+      "hard_blanks": [
+        "ト",
+        "ヌ",
+        "ヲ",
+        "カ"
+      ],
+      "key_answers": {
+        "ハ": "dI_D/ℓ",
+        "ト": "2πMω²d(d+ℓ)/(μI_Dℓ)",
+        "ヌ": "−I_L B",
+        "ル": "I_L Bℓ²/2",
+        "ヲ": "π√(M/(I_L B))",
+        "カ": "大きさBωℓ²(符号は要照合)",
+        "タ": "πV0²/(Rω)",
+        "レ": "③"
+      },
+      "note": "",
+      "problem": "II",
+      "field": "電磁気",
+      "theme": "ターンテーブル上の導体と直線電流の磁場で、つり合い・円運動・単振動・発電を順に起こす",
+      "stages": [
+        "(1) 一様磁場中の2本の導体と力のモーメント",
+        "(2) 直線電流の磁場と枠の円運動(向心力)",
+        "(3) 一様磁場中の枠の単振動、問1 Y-tグラフ",
+        "(4) 回転による誘導起電力とジュール熱"
+      ],
+      "num_blanks": 17,
+      "num_questions": 1,
+      "answer_types": {
+        "空欄(式)": 13,
+        "空欄(選択)": 4,
+        "問(導出)": 0,
+        "問(説明)": 0,
+        "問(図示)": 1,
+        "問(答のみ)": 0
+      },
+      "max_level": "L1",
+      "abilities": [
+        "向きの判断",
+        "立式",
+        "近似"
+      ],
+      "difficulty": "やや難",
+      "difficulty_reason": "立体の装置を3方向の図から把握し、電流・力・回転の向きを何度も判断する",
+      "answer_status": "自力で解いた、未照合(選択ロ・ヘ・チは図の読み取り依存)",
+      "official_intent": "電流が磁場から受ける力と力のモーメント、直線電流の磁場、向心力から電流、微小角のベクトル分解、力−距離図の面積、単振動の半周期、誘導起電力・電力・ジュール熱"
+    },
+    {
+      "sub_fields": [
+        "力学"
+      ],
+      "novel_context": [],
+      "num_choice_blanks": 1,
+      "num_figures": 3,
+      "graph_or_drawing": [
+        "問2 P-xグラフ(P1〜P4の値つき)"
+      ],
+      "beyond_items": [
+        {
+          "concept": "断熱過程で T V^(γ−1) 一定",
+          "kind": "式の提示",
+          "level": "L1",
+          "how_given": "問1で与える",
+          "used_in": "問1"
+        }
+      ],
+      "hard_blanks": [
+        "問2",
+        "せ",
+        "問3"
+      ],
+      "key_answers": {
+        "い": "nRT/(P0S−mg)−2L",
+        "問1": "(P0S−mg)L{2(3/2)^γ−3}/(γ−1)",
+        "お": "P0+ρg(z+x+L)",
+        "か": "(P0+ρgL)S/g",
+        "こ": "9ρgL²S/2",
+        "し": "−7ρgL²S/2",
+        "せ": "⑦",
+        "問3": "吸熱18ρgL²S、仕事ρgL²S、効率1/18"
+      },
+      "note": "",
+      "problem": "III",
+      "field": "熱",
+      "theme": "可動壁のある容器を液体に沈め、液面と温度で4過程のサイクルを作る",
+      "stages": [
+        "(1) 大気中でのつり合いと定圧加熱、問1 断熱圧縮の仕事",
+        "(2) 液体中の圧力と温度の範囲",
+        "(3) 4過程のサイクル、問2 P-xグラフ、問3 熱効率"
+      ],
+      "num_blanks": 14,
+      "num_questions": 3,
+      "answer_types": {
+        "空欄(式)": 13,
+        "空欄(選択)": 1,
+        "問(導出)": 2,
+        "問(説明)": 0,
+        "問(図示)": 1,
+        "問(答のみ)": 0
+      },
+      "max_level": "L1",
+      "abilities": [
+        "立式",
+        "グラフ読解",
+        "文字式処理"
+      ],
+      "difficulty": "標準",
+      "difficulty_reason": "計算は台形の面積。ストッパーで止まる定積の段をグラフに正しく描けるかで差",
+      "answer_status": "自力で解いた、未照合(数値はchecks/check_2025_2026.pyで確認)",
+      "official_intent": "状態方程式とつり合い、第一法則、断熱と仕事の符号、液体の圧力、サイクルの表現、グラフからの仕事と吸熱・排熱、熱効率"
+    }
+  ],
+  "overall_note": "I力学+電磁気、II電磁気、III熱。未習モデルは軽く(L1まで)、図示の答えが3つと増えた。装置の把握と向きの判断が勝負"
+}

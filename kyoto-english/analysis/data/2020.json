@@ -1,0 +1,186 @@
+{
+  "year": 2020,
+  "reiwa": 2,
+  "source_basis": "予備校分析のみ(Z会)",
+  "sources": {
+    "problems": null,
+    "intent": null,
+    "page": null,
+    "secondary": [
+      "https://www.zkai.co.jp/kyodai-exam/bunseki/eigo-2020/"
+    ]
+  },
+  "exam_format": {
+    "num_problems": 4,
+    "minutes": 120,
+    "minutes_note": "120分(通説)",
+    "points_total": 150,
+    "points": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "points_note": "通説(未確認)",
+    "booklet": null
+  },
+  "problems": [
+    {
+      "no": "I",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "科学",
+      "sub_field": "動物行動学",
+      "theme": "動物の認知能力",
+      "text_source": null,
+      "words": 560,
+      "words_source": "Z会 約560 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "内容説明",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(3)",
+          "type": "下線部和訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": "構文は前年より容易で、難語の推測が差になった"
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "II",
+      "kind": "長文読解",
+      "points": 50,
+      "points_basis": "推定",
+      "field": "人文",
+      "sub_field": "歴史",
+      "theme": "アメリカ先住民の歴史",
+      "text_source": null,
+      "words": 630,
+      "words_source": "Z会 約630 語",
+      "questions": [
+        {
+          "q": "(1)",
+          "type": "内容説明(第 2・第 4 段落に基づく)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        },
+        {
+          "q": "(2)",
+          "type": "内容説明(下線部の理由)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "和訳なし・説明 2 問だけ",
+      "note": ""
+    },
+    {
+      "no": "III",
+      "kind": "和文英訳",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "モノがないからこそ大切にする",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "和文英訳",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "",
+      "note": ""
+    },
+    {
+      "no": "IV",
+      "kind": "自由英作文",
+      "points": 25,
+      "points_basis": "推定",
+      "field": null,
+      "sub_field": "",
+      "theme": "奨学金制度への問い合わせ(架空の場面設定)",
+      "text_source": null,
+      "words": null,
+      "words_source": "",
+      "questions": [
+        {
+          "q": "全文",
+          "type": "自由英作文(問い合わせ型)",
+          "focus": [],
+          "limit": null,
+          "basis": "Z会",
+          "note": ""
+        }
+      ],
+      "difficulty": null,
+      "difficulty_source": "",
+      "jp_chars": null,
+      "jp_sentences": null,
+      "jp_features": [],
+      "prompt_lang": null,
+      "word_limit": null,
+      "conditions": [],
+      "official_intent": "",
+      "memo": "京大初の問い合わせ型(Z会)。語数は資料に記載なし",
+      "note": ""
+    }
+  ],
+  "overall_note": "説明問題が最も多かった年(I・II で説明 4、和訳 1)。IV は場面設定つきの問い合わせ文。"
+}

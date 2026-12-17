@@ -1,0 +1,238 @@
+{
+  "year": 2025,
+  "reiwa": 7,
+  "sources": {
+    "problems": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_1M02-014a5ec6260390419b8db9eef789e7b8.pdf",
+    "intent": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR07_eqdocumentsR07_1M02-abbb253d55c81f849b054e0e39f4e2fd.pdf",
+    "prep": [
+      "https://www.kawai-juku.ac.jp/nyushi/honshi/25/k01-32c.pdf",
+      "https://www.keinet.ne.jp/learning/univ/1280.html"
+    ]
+  },
+  "exam_format": {
+    "num_daimon": 3,
+    "minutes": 90,
+    "minutes_basis": "河合塾(問題冊子の表紙に時間の記載なし)",
+    "points_total": 100,
+    "points": [
+      40,
+      30,
+      30
+    ],
+    "points_basis": "公式問題PDF(表紙「100点満点」、各大問冒頭の配点)",
+    "total_lines": 29
+  },
+  "daimon": [
+    {
+      "common_with_bunkei": true,
+      "points": 40,
+      "genre_note": "",
+      "text_chars": 2300,
+      "text_chars_basis": "冊子から概算(本文 3 ページ)",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "文理共通。理系は文系の問五がない。合計 12 行(河合塾 2025)",
+      "note": "河合塾 2026 の総括は 2025 の大問一を 14 行とする。ここでは 2025 年版の分析(2+3+3+4=12)を採用",
+      "no": 1,
+      "kind": "現代文",
+      "source": {
+        "author": "中井久夫",
+        "title": "現代社会に生きること",
+        "year": 1964,
+        "note": "冊子に「一部改変」"
+      },
+      "genre": "随筆",
+      "era": "1964",
+      "theme": "1960 年代の急速な都市化が、自然との直接の関わりや見知らぬ他人との交感を奪い、人の心に目に見えない影響を与えていることを、かつての都市や友人の体験談と対比して考える",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "かつての都市を『かわいらしいもの』と表現した意図を、都市についての叙述を手がかりに説明する",
+          "memo": "比喩的な形容の中身を開く"
+        },
+        {
+          "no": 2,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "筆者の『都市化』の捉え方を踏まえ、『疎外』の語が人間と自然の関係の何を表すかを説明する",
+          "memo": "河合塾は『心情説明』と分類。キーワード(疎外)の意味を本文で定義し直す"
+        },
+        {
+          "no": 3,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "『大地の感覚』の意味と、それと『自己の存在』との関係についての考察をまとめる",
+          "memo": "二つの概念の関係を書く"
+        },
+        {
+          "no": 4,
+          "q_type": "筆者の考え",
+          "prompt_form": "〜を受けとめてどのように考えているか",
+          "condition": "",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "友人の言葉への『同感』を基にした筆者の考察の理路をたどり、全体を表現する",
+          "memo": "引用された他者の発言 → 筆者の一般化"
+        }
+      ],
+      "official_intent": "都市化が人間の心に及ぼす見えざる影響を考察した文章について、論点に沿った理解と、明晰で統御された表現力を問う",
+      "source_basis": [
+        "公式問題PDF",
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": 30,
+      "genre_note": "",
+      "text_chars": 1500,
+      "text_chars_basis": "冊子から概算(本文 2 ページ弱)",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "理系独自。エピソード中心の随筆で心情・関係を問う。評論ではない年もある",
+      "note": "",
+      "no": 2,
+      "kind": "現代文",
+      "source": {
+        "author": "佐野洋子",
+        "title": "友だちは無駄である",
+        "year": null,
+        "note": "あとがき(出題意図)"
+      },
+      "genre": "随筆",
+      "era": null,
+      "theme": "入院した友人とのやりとりなどの思い出を通じて、役に立たない時間を分け合うことこそが友情であり、無駄なものが人を育てると気づく",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "心情説明",
+          "prompt_form": "『私』はどういうことを了解したのか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "著者の経験した状況とその時感じたことを読み取り、友人との関係を踏まえて著者が了解したことを説明する",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "内容説明",
+          "prompt_form": "どういうことか",
+          "condition": "",
+          "lines": 3,
+          "chars_est": 75,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "二人のやりとりから出来事を把握し、関係を踏まえてその意味を表現する",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "理由説明",
+          "prompt_form": "なぜか",
+          "condition": "",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "『感謝したい気持ち』に至った経緯を踏まえ、そう感じた理由を具体的に説明する",
+          "memo": "最終問=本文後半の一般論(無駄の価値)まで入れる"
+        }
+      ],
+      "official_intent": "友人を持つことや、一見無駄なものごとの意味を考える文章の、文章特有の論理や感覚を丁寧に捉え、表現する",
+      "source_basis": [
+        "公式問題PDF",
+        "公式出題意図",
+        "予備校分析"
+      ]
+    },
+    {
+      "common_with_bunkei": false,
+      "points": 30,
+      "genre_note": "",
+      "text_chars": 520,
+      "text_chars_basis": "河合塾(約520字)",
+      "waka": "なし",
+      "kanbun": "なし",
+      "memo": "宣長は 2024 に続き 2 年連続(『玉勝間』は理系で 2013 にも出たとの一覧あり、未照合)。訳 2+説明 1、合計 7 行と少なめ",
+      "note": "",
+      "no": 3,
+      "kind": "古文",
+      "source": {
+        "author": "本居宣長",
+        "title": "玉勝間",
+        "year": null,
+        "note": "一編全文(出題意図)。注 4 つ"
+      },
+      "genre": "随筆",
+      "era": "江戸中期",
+      "theme": "仮名遣いの誤りを笑う風潮を戒めつつ、学ぶ者は先人の書に頼るだけでなく自分で確かめるべきだ、という学問の姿勢を説く",
+      "questions": [
+        {
+          "no": 1,
+          "q_type": "現代語訳",
+          "prompt_form": "現代語訳せよ",
+          "condition": "",
+          "lines": 1,
+          "chars_est": 25,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "単語の区切りと各語の意味を理解できているか",
+          "memo": ""
+        },
+        {
+          "no": 2,
+          "q_type": "古文説明",
+          "prompt_form": "〜と対比しつつ説明せよ",
+          "condition": "本文の別の事柄と対比して",
+          "lines": 4,
+          "chars_est": 100,
+          "lines_basis": "河合塾",
+          "difficulty": "標準",
+          "intent": "文章の展開を把握し、筆者が示す対立的な捉え方を読み取って分かりやすく説明する",
+          "memo": ""
+        },
+        {
+          "no": 3,
+          "q_type": "現代語訳",
+          "prompt_form": "現代語訳せよ",
+          "condition": "",
+          "lines": 2,
+          "chars_est": 50,
+          "lines_basis": "河合塾",
+          "difficulty": "やや易",
+          "intent": "直訳では文意が伝わりにくい箇所で、適切な補充や言い換えができるか",
+          "memo": ""
+        }
+      ],
+      "official_intent": "仮名遣いの学習を主なトピックに、学問の望ましい姿勢を論じた文章から、主張と根拠を読み取り、現代語訳・説明できるか",
+      "source_basis": [
+        "公式問題PDF",
+        "公式出題意図",
+        "予備校分析"
+      ]
+    }
+  ],
+  "overall_note": "現代文 2 題(随筆 2)+古文 1 題、配点 40・30・30。解答欄は 12+10+7=29 行(約 730 字)で 4 年間で最少。全体に例年並(河合塾)。大問二はエピソード型の随筆で心情を問う。古文は近世の学問論(宣長)。漢文・和歌なし。"
+}
